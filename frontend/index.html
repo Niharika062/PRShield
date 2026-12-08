@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PRShield — Pull Request Bug Risk Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen">
+  <div class="max-w-6xl mx-auto px-6 py-8">
+    <!-- Header & API Controls -->
+    <header class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-800 pb-6">
+      <div>
+        <span class="text-xs uppercase tracking-widest text-indigo-400 font-semibold">PRShield UI</span>
+        <h1 class="text-3xl font-bold mt-1">PRShield Risk Console</h1>
+        <p class="text-slate-400 text-sm mt-1">Pre-merge bug-risk scoring & commit/PR inspection dashboard</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-3">
+        <input id="api-url" type="text" value="http://127.0.0.1:8000"
+          class="w-56 rounded-lg bg-slate-900 border border-slate-700 px-3 py-1.5 text-xs text-slate-200 focus:outline-none focus:border-indigo-500"
+          placeholder="Backend API Base URL" />
+        <label class="flex items-center gap-2 text-xs bg-slate-900 border border-slate-700 px-3 py-1.5 rounded-lg cursor-pointer">
+          <input id="use-mock" type="checkbox" checked class="rounded border-slate-600 text-indigo-500" />
+          <span>Mock Mode</span>
+        </label>
+      </div>
+    </header>
+
+    <!-- Status Banner -->
+    <div id="status-banner" class="mt-4 px-4 py-2.5 rounded-lg text-xs bg-indigo-500/10 border border-indigo-500/30 text-indigo-200">
+      Running in <strong>Mock Mode</strong>. Uncheck <strong>Mock Mode</strong> once your backend API is ready.
+    </div>
+
+    <!-- Summary Cards -->
+    <section class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-6">
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
+        <div class="text-xs text-slate-400">Analyzed Items</div>
+        <div id="stat-total" class="text-2xl font-bold mt-1">0</div>
+      </div>
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
+        <div class="text-xs text-slate-400">High Risk (≥70%)</div>
+        <div id="stat-high" class="text-2xl font-bold text-rose-400 mt-1">0</div>
+      </div>
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
+        <div class="text-xs text-slate-400">Medium Risk (40–69%)</div>
+        <div id="stat-med" class="text-2xl font-bold text-amber-400 mt-1">0</div>
+      </div>
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
+        <div class="text-xs text-slate-400">Low Risk (<40%)</div>
+        <div id="stat-low" class="text-2xl font-bold text-emerald-400 mt-1">0</div>
+      </div>
+    </section>
+
+    <!-- Main Workspace -->
+    <main class="grid grid-cols-1 lg:grid-cols-3 gap-6 mt-6">
+      <!-- Scorer Form -->
+      <section class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+        <h2 class="text-lg font-semibold mb-4">Score a PR or Commit</h2>
+        <form id="predict-form" class="space-y-3.5">
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">PR / Commit Summary</label>
+            <input id="summary" type="text" value="Refactor request context and error handler" required
+              class="w-full rounded-lg bg-slate-950 border border-slate-700 px-3 py-2 text-sm focus:outline-none focus:border-indigo-500" />
+          </div>
+          <div class="grid grid-cols-3 gap-2.5">
+            <div>
+              <label class="block text-xs text-slate-400 mb-1">Files Changed</label>
+              <input id="files_changed" type="number" min="1" value="5" required
+                class="w-full rounded-lg bg-slate-950 border border-slate-700 px-3 py-2 text-sm focus:outline-none focus:border-indigo-500" />
+            </div>
+            <div>
+              <label class="block text-xs text-slate-400 mb-1">Lines Added</label>
+              <input id="lines_added" type="number" min="0" value="145" required
+                class="w-full rounded-lg bg-slate-950 border border-slate-700 px-3 py-2 text-sm focus:outline-none focus:border-indigo-500" />
+            </div>
+            <div>
+              <label class="block text-xs text-slate-400 mb-1">Lines Deleted</label>
+              <input id="lines_deleted" type="number" min="0" value="32" required
+                class="w-full rounded-lg bg-slate-950 border border-slate-700 px-3 py-2 text-sm focus:outline-none focus:border-indigo-500" />
+            </div>
+          </div>
+          <label class="flex items-center gap-2 text-sm text-slate-300 pt-1">
+            <input id="tests_changed" type="checkbox" class="rounded border-slate-700 bg-slate-950 text-indigo-500" />
+            Tests modified in this change
+          </label>
+          <button type="submit"
+            class="w-full py-2.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 font-medium text-sm transition">
+            Predict Bug Risk
+          </button>
+        </form>
+
+        <div class="mt-5 p-4 rounded-lg bg-slate-950 border border-slate-800">
+          <div class="text-xs text-slate-400">Risk Score</div>
+          <div id="score-value" class="text-3xl font-bold text-amber-400 mt-1">--%</div>
+          <div id="score-note" class="text-xs text-slate-400 mt-1">Submit a change to evaluate bug risk</div>
+        </div>
+      </section>
+
+      <!-- Table & CSV Loader -->
+      <section class="lg:col-span-2 bg-slate-900 border border-slate-800 rounded-xl p-5">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <h2 class="text-lg font-semibold">Commits & Pull Requests</h2>
+          <div class="flex flex-wrap items-center gap-2">
+            <label class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-medium cursor-pointer">
+              Load CSV
+              <input id="csv-input" type="file" accept=".csv" class="hidden" />
+            </label>
+            <button id="sync-btn" type="button"
+              class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-medium">
+              Sync Backend
+            </button>
+            <select id="filter-risk" class="rounded-lg bg-slate-950 border border-slate-700 px-3 py-1.5 text-xs">
+              <option value="all">All Risk Levels</option>
+              <option value="high">High (≥70%)</option>
+              <option value="medium">Medium (40–69%)</option>
+              <option value="low">Low (<40%)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-sm">
+            <thead class="text-xs uppercase text-slate-400 border-b border-slate-800">
+              <tr>
+                <th class="py-2 pr-3">ID</th>
+                <th class="py-2 pr-3">Message / Summary</th>
+                <th class="py-2 pr-3">Churn</th>
+                <th class="py-2">Risk</th>
+              </tr>
+            </thead>
+            <tbody id="table-body" class="divide-y divide-slate-800/70"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    let records = [
+      { id: "33850c0", message: "Initial checkin of stuff that exists so far.", added: 984, deleted: 0, risk: 82 },
+      { id: "b15ad39", message: "Added setup.py and README", added: 36, deleted: 0, risk: 22 },
+      { id: "4ec7d2a", message: "Started working on documentation.", added: 641, deleted: 9, risk: 46 },
+      { id: "3b36bef", message: "Improved documentation, added contextmanager", added: 198, deleted: 28, risk: 61 }
+    ];
+
+    const apiUrlEl = document.getElementById("api-url");
+    const useMockEl = document.getElementById("use-mock");
+    const bannerEl = document.getElementById("status-banner");
+    const filterEl = document.getElementById("filter-risk");
+
+    function setBanner(html, isInfo = true) {
+      bannerEl.className = isInfo
+        ? "mt-4 px-4 py-2.5 rounded-lg text-xs bg-indigo-500/10 border border-indigo-500/30 text-indigo-200"
+        : "mt-4 px-4 py-2.5 rounded-lg text-xs bg-amber-500/10 border border-amber-500/30 text-amber-200";
+      bannerEl.innerHTML = html;
+    }
+
+    function updateStats() {
+      document.getElementById("stat-total").textContent = records.length;
+      document.getElementById("stat-high").textContent = records.filter(r => r.risk >= 70).length;
+      document.getElementById("stat-med").textContent = records.filter(r => r.risk >= 40 && r.risk < 70).length;
+      document.getElementById("stat-low").textContent = records.filter(r => r.risk < 40).length;
+    }
+
+    function renderTable() {
+      const mode = filterEl.value;
+      const rows = records.filter(r => {
+        if (mode === "high") return r.risk >= 70;
+        if (mode === "medium") return r.risk >= 40 && r.risk < 70;
+        if (mode === "low") return r.risk < 40;
+        return true;
+      });
+
+      document.getElementById("table-body").innerHTML = rows.map(r => {
+        const badge = r.risk >= 70
+          ? "bg-rose-500/15 text-rose-300 border-rose-500/30"
+          : r.risk >= 40
+          ? "bg-amber-500/15 text-amber-300 border-amber-500/30"
+          : "bg-emerald-500/15 text-emerald-300 border-emerald-500/30";
+        return `
+          <tr>
+            <td class="py-2.5 pr-3 font-mono text-xs text-indigo-300">${r.id}</td>
+            <td class="py-2.5 pr-3 text-slate-200">${r.message}</td>
+            <td class="py-2.5 pr-3 text-xs text-slate-400">+${r.added} / -${r.deleted}</td>
+            <td class="py-2.5">
+              <span class="px-2.5 py-0.5 rounded-full text-xs border ${badge}">${r.risk}%</span>
+            </td>
+          </tr>`;
+      }).join("");
+
+      updateStats();
+    }
+
+    function displayScore(pct, note) {
+      const el = document.getElementById("score-value");
+      el.textContent = `${pct}%`;
+      el.className = `text-3xl font-bold mt-1 ${
+        pct >= 70 ? "text-rose-400" : pct >= 40 ? "text-amber-400" : "text-emerald-400"
+      }`;
+      document.getElementById("score-note").textContent = note;
+    }
+
+    function mockRisk(files, added, deleted, tests) {
+      const score = 16 + files * 4.5 + (added + deleted) * 0.07 - (tests ? 14 : 0);
+      return Math.max(5, Math.min(95, Math.round(score)));
+    }
+
+    document.getElementById("predict-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const payload = {
+        summary: document.getElementById("summary").value.trim(),
+        files_changed: Number(document.getElementById("files_changed").value),
+        lines_added: Number(document.getElementById("lines_added").value),
+        lines_deleted: Number(document.getElementById("lines_deleted").value),
+        tests_changed: document.getElementById("tests_changed").checked
+      };
+
+      let pct;
+      let note;
+
+      if (useMockEl.checked) {
+        pct = mockRisk(payload.files_changed, payload.lines_added, payload.lines_deleted, payload.tests_changed);
+        note = "Mock score — switch off Mock Mode to call backend /predict";
+      } else {
+        try {
+          const base = apiUrlEl.value.trim().replace(/\/$/, "");
+          const res = await fetch(`${base}/predict`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload)
+          });
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          const data = await res.json();
+          const raw = typeof data.risk_score === "number" ? data.risk_score : 0.5;
+          pct = raw <= 1 ? Math.round(raw * 100) : Math.round(raw);
+          note = data.reason || "Scored by PRShield backend";
+          setBanner(`Connected to <strong>${base}</strong>`, true);
+        } catch (err) {
+          setBanner(`Backend request failed (${err.message}). Enable <strong>Mock Mode</strong> or verify backend URL/CORS.`, false);
+          return;
+        }
+      }
+
+      displayScore(pct, note);
+      records.unshift({
+        id: `PR-${Math.floor(100 + Math.random() * 900)}`,
+        message: payload.summary || "Scored change",
+        added: payload.lines_added,
+        deleted: payload.lines_deleted,
+        risk: pct
+      });
+      renderTable();
+    });
+
+    document.getElementById("sync-btn").addEventListener("click", async () => {
+      if (useMockEl.checked) {
+        renderTable();
+        setBanner("Refreshed <strong>Mock Mode</strong> records.", true);
+        return;
+      }
+      try {
+        const base = apiUrlEl.value.trim().replace(/\/$/, "");
+        const res = await fetch(`${base}/commits`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        if (Array.isArray(data)) {
+          records = data.map((d, idx) => ({
+            id: d.hash || d.id || `ROW-${idx + 1}`,
+            message: d.message || d.summary || "No message",
+            added: Number(d.lines_added ?? d.added ?? 0),
+            deleted: Number(d.lines_deleted ?? d.deleted ?? 0),
+            risk: Math.round(((d.risk_score ?? d.risk ?? 0.3) <= 1 ? (d.risk_score ?? d.risk ?? 0.3) * 100 : (d.risk_score ?? d.risk ?? 30)))
+          }));
+          renderTable();
+          setBanner(`Synced ${records.length} items from <strong>${base}/commits</strong>`, true);
+        }
+      } catch (err) {
+        setBanner(`Could not sync from backend (${err.message}).`, false);
+      }
+    });
+
+    document.getElementById("csv-input").addEventListener("change", (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        const lines = String(reader.result).split(/\r?\n/).filter(Boolean);
+        if (lines.length < 2) return;
+        const headers = lines[0].split(",").map(h => h.trim().toLowerCase());
+        const idx = (name, alt) => {
+          const i = headers.indexOf(name);
+          return i !== -1 ? i : headers.indexOf(alt);
+        };
+        const hCol = idx("hash", "id");
+        const mCol = idx("message", "summary");
+        const aCol = idx("lines_added", "added");
+        const dCol = idx("lines_deleted", "deleted");
+        const bCol = idx("buggy", "risk");
+
+        const parsed = lines.slice(1).map((line, i) => {
+          const cols = line.split(",");
+          const rawRisk = bCol !== -1 ? Number(cols[bCol]) : NaN;
+          const added = aCol !== -1 ? Number(cols[aCol]) || 0 : 0;
+          const deleted = dCol !== -1 ? Number(cols[dCol]) || 0 : 0;
+          const risk = Number.isNaN(rawRisk)
+            ? mockRisk(1, added, deleted, false)
+            : rawRisk <= 1 ? Math.round(rawRisk * 100) : Math.round(rawRisk);
+          return {
+            id: (hCol !== -1 && cols[hCol]) ? cols[hCol].trim() : `C-${i + 1}`,
+            message: (mCol !== -1 && cols[mCol]) ? cols[mCol].trim() : "Commit entry",
+            added,
+            deleted,
+            risk
+          };
+        });
+
+        if (parsed.length) {
+          records = parsed.slice(0, 100);
+          renderTable();
+          setBanner(`Loaded <strong>${file.name}</strong> (${records.length} rows).`, true);
+        }
+      };
+      reader.readAsText(file);
+    });
+
+    useMockEl.addEventListener("change", () => {
+      setBanner(
+        useMockEl.checked
+          ? "Running in <strong>Mock Mode</strong>."
+          : `Live mode pointing to <strong>${apiUrlEl.value.trim()}</strong>.`,
+        true
+      );
+    });
+
+    filterEl.addEventListener("change", renderTable);
+    renderTable();
+  </script>
+</body>
+</html>
