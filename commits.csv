@@ -1,0 +1,101 @@
+hash,author,date,message,files_changed,lines_added,lines_deleted,tests_changed,is_fix,buggy
+33850c0,Armin Ronacher,2010-04-06 13:12:57+02:00,Initial checkin of stuff that exists so far.,15,984,0,False,False,1
+b15ad39,Armin Ronacher,2010-04-06 13:23:18+02:00,Added setup.py and README,2,36,0,False,False,1
+4ec7d2a,Armin Ronacher,2010-04-06 16:02:14+02:00,Started working on documentation.,9,641,9,False,False,1
+44b42e0,Armin Ronacher,2010-04-06 16:16:34+02:00,Added a README file for MiniTwit.,1,21,0,False,False,0
+3b36bef,Armin Ronacher,2010-04-08 19:03:15+02:00,"Improved documentation, added a contextmanager for request binding",4,198,28,False,False,1
+4aa7621,Armin Ronacher,2010-04-09 01:32:39+02:00,Updated documentation.  Starting to look pretty good,6,359,4,False,False,0
+625eba4,Armin Ronacher,2010-04-09 12:49:01+02:00,Heavily improved quickstart section.,1,224,0,False,False,0
+4edec48,Armin Ronacher,2010-04-09 13:13:39+02:00,Added installation docs,1,98,1,False,False,0
+727c701,Armin Ronacher,2010-04-09 13:40:05+02:00,And finished documentation for most parts.,5,199,4,False,False,0
+a9d4ea8,Armin Ronacher,2010-04-09 13:46:12+02:00,Flashing -> patterns documentation,2,86,68,False,False,0
+7d6b8e9,Armin Ronacher,2010-04-09 13:56:47+02:00,Documented non-decorator uses of registation.,1,31,5,False,False,1
+3d719f3,Armin Ronacher,2010-04-10 15:49:15+02:00,"Added docs, fixed some bugs I introduced last commit",13,808,10,False,True,0
+9dfab58,Armin Ronacher,2010-04-10 16:00:13+02:00,Updated README,1,14,1,False,False,0
+8e9bd5f,Armin Ronacher,2010-04-10 16:01:14+02:00,Fixed a typo,1,1,1,False,True,0
+4e1b3e1,Armin Ronacher,2010-04-10 17:26:49+02:00,set secret key :),1,3,0,False,False,0
+05f36c7,Armin Ronacher,2010-04-11 02:20:10+02:00,Heavily improved documentation,10,486,44,False,False,1
+1fff3e5,Armin Ronacher,2010-04-11 02:42:13+02:00,Fixed a doc display bug and setup.py workaround for dev version.,3,10,8,False,True,0
+574e81f,Armin Ronacher,2010-04-11 02:46:44+02:00,Fixed a bug in setup.py,2,5,2,False,True,0
+df929c6,Armin Ronacher,2010-04-11 02:58:13+02:00,further improved documentation,1,24,0,False,False,0
+8171da8,Armin Ronacher,2010-04-11 03:16:42+02:00,Described HTTP methods,1,57,0,False,False,0
+85ca089,Armin Ronacher,2010-04-11 03:18:36+02:00,might -> must,1,3,2,False,False,0
+4e7aa9e,Armin Ronacher,2010-04-11 03:22:26+02:00,Linked HTTP,1,11,8,False,False,0
+4671429,Armin Ronacher,2010-04-11 03:41:01+02:00,Added a security section to the foreword and a footnote to the g,4,48,3,False,False,0
+d78b04a,Armin Ronacher,2010-04-11 03:43:15+02:00,Footnotes are 100% in width,1,1,0,False,False,0
+6a3a046,Armin Ronacher,2010-04-11 03:53:38+02:00,Another doc improvement,1,5,1,False,False,0
+0b8e01b,Armin Ronacher,2010-04-11 04:00:17+02:00,Linked escape,1,3,0,False,False,0
+03168a5,Armin Ronacher,2010-04-11 17:58:45+02:00,Removed the useless apishowcase example,7,30,89,False,False,0
+f2dc38c,Armin Ronacher,2010-04-11 18:45:06+02:00,Added tests for minitwit.  Testing with Flask is awesome,4,153,4,True,False,0
+ef524f2,Armin Ronacher,2010-04-11 18:47:32+02:00,No need for the closing import,1,0,1,True,False,0
+03148db,Armin Ronacher,2010-04-11 19:18:40+02:00,Added testing documentation,3,41,12,False,False,0
+2f5a4f8,Armin Ronacher,2010-04-12 00:14:59+02:00,Doc updates and typo fixes,4,127,11,True,True,0
+51c9829,moraes,2010-04-12 08:15:35+08:00,Fixed couple of errors in docs.,3,4,4,False,True,0
+36071ca,Justin Quick,2010-04-12 22:55:48+08:00,added in example tornado and gevent usage for flask integration,1,39,0,False,False,0
+a01e8b4,Armin Ronacher,2010-04-12 19:52:18+02:00,Fixed a documentation error and implemented template context processors.,1,28,4,False,True,0
+de03143,Armin Ronacher,2010-04-12 20:19:16+02:00,Added some basic tests for flask itself,1,74,0,True,False,0
+4affede,Armin Ronacher,2010-04-12 20:39:52+02:00,Testing URL generation,1,8,0,True,False,0
+959b5df,Armin Ronacher,2010-04-13 01:08:52+02:00,Flask can depend on Jinja2 and Werkzeug now that they are relased.,1,2,3,False,False,0
+a427285,Armin Ronacher,2010-04-13 01:42:31+02:00,Improved Flask README regarding Jinja2 and Werkzeug,1,4,4,False,False,0
+8009bd9,Armin Ronacher,2010-04-14 02:17:55+02:00,Fixed the mod_wsgi docs. Thanks Graham,1,1,1,False,True,0
+08f1f0d,Armin Ronacher,2010-04-14 02:42:12+02:00,Added more Flask tests,5,197,82,True,False,0
+ca520fb,Armin Ronacher,2010-04-14 14:11:00+02:00,"Static files are active in the WSGI app now, not just the server.",3,15,5,True,False,0
+2d9bb69,Armin Ronacher,2010-04-14 15:16:38+02:00,Flask now runs without the presence of pkg_resources as well.,1,24,3,False,False,1
+c33675f,Armin Ronacher,2010-04-14 16:44:29+02:00,Added mini blogging application as Flask example.,7,241,0,True,False,0
+fc94599,Armin Ronacher,2010-04-14 16:47:53+02:00,Removed useless imports and added README,2,26,2,False,False,0
+1d8432e,Armin Ronacher,2010-04-14 17:08:38+02:00,Can't believe I forgot that future import.,1,1,0,False,False,0
+c4f5c2f,Armin Ronacher,2010-04-14 17:09:34+02:00,Fixed a typo,1,1,1,False,True,0
+1246f40,Armin Ronacher,2010-04-15 02:21:46+02:00,First part of the tutorial.  Many explanations missing but it's a start.,9,394,14,False,False,0
+6dd92ae,Armin Ronacher,2010-04-16 02:03:45+02:00,Beefed up the tutorial,7,306,92,True,False,0
+40e0024,Armin Ronacher,2010-04-16 02:14:54+02:00,Added screenshot of the debugger to Flask docs.  Flask now runs from the,3,16,2,False,True,0
+7b50150,Armin Ronacher,2010-04-16 02:27:37+02:00,Preserve the request context in debug mode.,1,11,7,False,True,0
+fb2d2e4,Armin Ronacher,2010-04-16 11:03:16+02:00,request_init -> before_request and request_shutdown -> after_request,6,30,29,True,False,0
+26f86b1,Armin Ronacher,2010-04-16 12:21:31+02:00,Restructured documentation a bit.,2,213,8,False,False,0
+b608785,Armin Ronacher,2010-04-16 12:23:46+02:00,Recentered README,1,3,3,False,False,0
+61d07b8,Armin Ronacher,2010-04-16 12:29:52+02:00,Added note about decorators to becomingbig.,1,4,1,False,False,0
+f54c4fd,Armin Ronacher,2010-04-16 13:15:44+02:00,Fixed wording for circular imports,1,1,1,False,True,0
+6418551,Armin Ronacher,2010-04-16 13:29:01+02:00,More typo fixes,2,5,4,False,True,0
+7c9303b,Armin Ronacher,2010-04-16 13:31:48+02:00,More typo fixes,1,2,2,False,True,0
+6d556ac,Armin Ronacher,2010-04-16 13:42:47+02:00,"added coming soon to parts of the docs, linked scoped_session",2,16,2,False,False,0
+5348eff,Armin Ronacher,2010-04-16 13:45:52+02:00,fixed headers,1,2,2,False,True,0
+855e7e9,Armin Ronacher,2010-04-16 14:12:31+02:00,Added license file,1,31,0,False,False,0
+f769e15,Armin Ronacher,2010-04-16 14:17:24+02:00,Added website sources,2,56,0,False,False,0
+aae5de7,Armin Ronacher,2010-04-16 14:20:02+02:00,-x on files,2,0,0,False,False,0
+0bb8b4f,Armin Ronacher,2010-04-16 14:24:12+02:00,Beefed up setup.py,1,50,0,False,False,0
+8605cc3,Armin Ronacher,2010-04-16 14:25:24+02:00,ignore dist folder,1,1,0,False,False,0
+9fbf9a0,Armin Ronacher,2010-04-16 14:32:59+02:00,head is 0.2-dev,1,1,1,False,False,0
+791cdb2,Armin Ronacher,2010-04-16 14:33:12+02:00,Fixed capitalization on website,1,2,2,False,True,0
+5310fc3,Armin Ronacher,2010-04-17 14:10:47+02:00,Session falls back to a dummy object now if secret_key is missing.,2,34,3,True,False,0
+b9cae35,Armin Ronacher,2010-04-17 14:24:12+02:00,Reordered deployment docs,1,127,126,False,False,0
+74862dc,Armin Ronacher,2010-04-17 14:30:28+02:00,Added makefile target for website and doc updating.,1,6,0,False,False,0
+0b9c2b5,Armin Ronacher,2010-04-17 14:32:52+02:00,removed refactoring leftover,1,0,1,False,False,0
+fe6c279,Armin Ronacher,2010-04-17 18:14:42+02:00,Synched tagline :),1,1,2,False,False,0
+325dfa2,Armin Ronacher,2010-04-17 20:52:37+02:00,Larger fonts in the docs,3,40,16,False,False,0
+b4cd70d,Armin Ronacher,2010-04-18 03:07:08+02:00,Updated website,3,47,0,False,False,0
+42dd94b,Armin Ronacher,2010-04-18 03:08:16+02:00,Fixed title.,1,1,1,False,True,0
+bcf347f,Armin Ronacher,2010-04-18 13:15:00+02:00,New style for the documentation.  Looks more like the website now.,15,601,569,True,False,0
+88ea383,Armin Ronacher,2010-04-18 13:17:21+02:00,Less flashy color for highlights.,1,4,0,False,False,0
+fdf4d79,Armin Ronacher,2010-04-18 13:19:57+02:00,Normalized line heights.,2,3,2,False,False,0
+764b4e4,Armin Ronacher,2010-04-18 13:29:21+02:00,dirhtml > html for websites,1,1,1,False,False,0
+123a1ad,Armin Ronacher,2010-04-18 13:35:40+02:00,Breaking docs up into smaller pieces,8,443,445,False,False,0
+42a46ed,Armin Ronacher,2010-04-18 13:58:48+02:00,Fixed homepage links,1,4,4,False,True,0
+63593d2,Armin Ronacher,2010-04-18 14:39:27+02:00,removed unused import,1,0,1,False,False,0
+ab54924,Armin Ronacher,2010-04-18 14:56:08+02:00,Fixed a font name.,1,2,2,False,True,0
+190059c,Armin Ronacher,2010-04-18 15:44:06+02:00,Added support for macro pulling and documented certain design decisions.,6,187,1,True,False,0
+bf52a17,Armin Ronacher,2010-04-18 16:29:41+02:00,Removed useless code,2,0,2,True,False,0
+1309038,Armin Ronacher,2010-04-18 17:32:23+02:00,updated README,1,5,3,False,False,0
+94cf620,Armin Ronacher,2010-04-18 18:29:55+02:00,Updated SQLAlchemy docs.,1,92,2,False,False,0
+1007761,Armin Ronacher,2010-04-18 18:40:52+02:00,Added troubleshooting section to the tutorial,1,6,0,False,False,0
+3491465,Armin Ronacher,2010-04-18 20:43:18+02:00,No sudo for windows users.,1,2,1,False,False,0
+0770f5c,Armin Ronacher,2010-04-18 23:37:03+02:00,Removed two unused imports.,1,2,3,False,False,0
+73a47a0,Armin Ronacher,2010-04-18 23:42:11+02:00,Removed unused stuff from minitwit and fixed a bug.,1,1,3,False,True,0
+ce18d45,Armin Ronacher,2010-04-19 02:22:59+02:00,Added WTForms documentation.,6,115,10,False,False,0
+976e792,Armin Ronacher,2010-04-19 02:24:02+02:00,Added links for SQLAlchemy and WTForms.,2,8,0,False,False,0
+56675b3,Armin Ronacher,2010-04-19 02:25:31+02:00,Fixed indentation of an example.,1,6,8,False,True,0
+166f5ed,Armin Ronacher,2010-04-19 02:28:05+02:00,Forgot to link the website.,1,2,1,False,False,0
+8489994,Armin Ronacher,2010-04-19 02:45:44+02:00,Corrected order of the tutorial,1,1,1,False,False,0
+a50a87c,Armin Ronacher,2010-04-19 10:37:10+02:00,ScriptName -> ScriptAlias,1,1,1,False,False,0
+c64a4e0,Armin Ronacher,2010-04-19 11:23:44+02:00,Break up deployment docs into separate documents.,7,318,308,False,False,0
+6e2be6a,Armin Ronacher,2010-04-19 15:39:07+02:00,Added JSON Support and started working on jQuery docs,7,254,9,True,False,0
+a99e408,Armin Ronacher,2010-04-19 15:59:16+02:00,Finished jQuery example documentation.,3,119,13,False,False,0
+f878919,Armin Ronacher,2010-04-19 16:01:14+02:00,With -> with in headline,1,1,1,False,False,0

@@ -1,0 +1,1501 @@
+hash,author,date,message,files_changed,lines_added,lines_deleted,tests_changed,author_experience,prev_changes,is_fix,buggy
+33850c0,Armin Ronacher,2010-04-06 13:12:57+02:00,Initial checkin of stuff that exists so far.,15,984,0,False,0,0,False,1
+b15ad39,Armin Ronacher,2010-04-06 13:23:18+02:00,Added setup.py and README,2,36,0,False,1,0,False,1
+4ec7d2a,Armin Ronacher,2010-04-06 16:02:14+02:00,Started working on documentation.,9,641,9,False,2,3,False,1
+44b42e0,Armin Ronacher,2010-04-06 16:16:34+02:00,Added a README file for MiniTwit.,1,21,0,False,3,0,False,0
+3b36bef,Armin Ronacher,2010-04-08 19:03:15+02:00,"Improved documentation, added a contextmanager for request binding",4,198,28,False,4,6,False,1
+4aa7621,Armin Ronacher,2010-04-09 01:32:39+02:00,Updated documentation.  Starting to look pretty good,6,359,4,False,5,9,False,0
+625eba4,Armin Ronacher,2010-04-09 12:49:01+02:00,Heavily improved quickstart section.,1,224,0,False,6,1,False,0
+4edec48,Armin Ronacher,2010-04-09 13:13:39+02:00,Added installation docs,1,98,1,False,7,1,False,0
+727c701,Armin Ronacher,2010-04-09 13:40:05+02:00,And finished documentation for most parts.,5,199,4,False,8,11,False,0
+a9d4ea8,Armin Ronacher,2010-04-09 13:46:12+02:00,Flashing -> patterns documentation,2,86,68,False,9,4,False,0
+7d6b8e9,Armin Ronacher,2010-04-09 13:56:47+02:00,Documented non-decorator uses of registation.,1,31,5,False,10,4,False,1
+3d719f3,Armin Ronacher,2010-04-10 15:49:15+02:00,"Added docs, fixed some bugs I introduced last commit",13,808,10,False,11,10,True,0
+9dfab58,Armin Ronacher,2010-04-10 16:00:13+02:00,Updated README,1,14,1,False,12,1,False,0
+8e9bd5f,Armin Ronacher,2010-04-10 16:01:14+02:00,Fixed a typo,1,1,1,False,13,4,False,0
+4e1b3e1,Armin Ronacher,2010-04-10 17:26:49+02:00,set secret key :),1,3,0,False,14,4,False,0
+05f36c7,Armin Ronacher,2010-04-11 02:20:10+02:00,Heavily improved documentation,10,486,44,False,15,26,False,1
+1fff3e5,Armin Ronacher,2010-04-11 02:42:13+02:00,Fixed a doc display bug and setup.py workaround for dev version.,3,10,8,False,16,4,True,0
+574e81f,Armin Ronacher,2010-04-11 02:46:44+02:00,Fixed a bug in setup.py,2,5,2,False,17,8,True,1
+df929c6,Armin Ronacher,2010-04-11 02:58:13+02:00,further improved documentation,1,24,0,False,18,7,False,0
+8171da8,Armin Ronacher,2010-04-11 03:16:42+02:00,Described HTTP methods,1,57,0,False,19,8,False,0
+85ca089,Armin Ronacher,2010-04-11 03:18:36+02:00,might -> must,1,3,2,False,20,9,False,0
+4e7aa9e,Armin Ronacher,2010-04-11 03:22:26+02:00,Linked HTTP,1,11,8,False,21,10,False,0
+4671429,Armin Ronacher,2010-04-11 03:41:01+02:00,Added a security section to the foreword and a footnote to the g,4,48,3,False,22,18,False,0
+d78b04a,Armin Ronacher,2010-04-11 03:43:15+02:00,Footnotes are 100% in width,1,1,0,False,23,4,False,0
+6a3a046,Armin Ronacher,2010-04-11 03:53:38+02:00,Another doc improvement,1,5,1,False,24,12,False,0
+0b8e01b,Armin Ronacher,2010-04-11 04:00:17+02:00,Linked escape,1,3,0,False,25,13,False,0
+03168a5,Armin Ronacher,2010-04-11 17:58:45+02:00,Removed the useless apishowcase example,7,30,89,False,26,11,False,0
+f2dc38c,Armin Ronacher,2010-04-11 18:45:06+02:00,Added tests for minitwit.  Testing with Flask is awesome,4,153,4,True,27,14,False,1
+ef524f2,Armin Ronacher,2010-04-11 18:47:32+02:00,No need for the closing import,1,0,1,True,28,1,False,0
+03148db,Armin Ronacher,2010-04-11 19:18:40+02:00,Added testing documentation,3,41,12,False,29,19,False,0
+2f5a4f8,Armin Ronacher,2010-04-12 00:14:59+02:00,Doc updates and typo fixes,4,127,11,True,30,10,False,0
+51c9829,moraes,2010-04-12 08:15:35+08:00,Fixed couple of errors in docs.,3,4,4,False,0,13,False,0
+36071ca,Justin Quick,2010-04-12 22:55:48+08:00,added in example tornado and gevent usage for flask integration,1,39,0,False,0,2,False,0
+a01e8b4,Armin Ronacher,2010-04-12 19:52:18+02:00,Fixed a documentation error and implemented template context processors.,1,28,4,False,31,9,True,0
+de03143,Armin Ronacher,2010-04-12 20:19:16+02:00,Added some basic tests for flask itself,1,74,0,True,32,0,False,0
+4affede,Armin Ronacher,2010-04-12 20:39:52+02:00,Testing URL generation,1,8,0,True,33,1,False,0
+959b5df,Armin Ronacher,2010-04-13 01:08:52+02:00,Flask can depend on Jinja2 and Werkzeug now that they are relased.,1,2,3,False,34,3,False,0
+a427285,Armin Ronacher,2010-04-13 01:42:31+02:00,Improved Flask README regarding Jinja2 and Werkzeug,1,4,4,False,35,2,False,0
+8009bd9,Armin Ronacher,2010-04-14 02:17:55+02:00,Fixed the mod_wsgi docs. Thanks Graham,1,1,1,False,36,3,False,0
+08f1f0d,Armin Ronacher,2010-04-14 02:42:12+02:00,Added more Flask tests,5,197,82,True,37,2,False,1
+ca520fb,Armin Ronacher,2010-04-14 14:11:00+02:00,"Static files are active in the WSGI app now, not just the server.",3,15,5,True,38,11,False,1
+2d9bb69,Armin Ronacher,2010-04-14 15:16:38+02:00,Flask now runs without the presence of pkg_resources as well.,1,24,3,False,39,11,False,1
+c33675f,Armin Ronacher,2010-04-14 16:44:29+02:00,Added mini blogging application as Flask example.,7,241,0,True,40,0,False,1
+fc94599,Armin Ronacher,2010-04-14 16:47:53+02:00,Removed useless imports and added README,2,26,2,False,41,1,False,0
+1d8432e,Armin Ronacher,2010-04-14 17:08:38+02:00,Can't believe I forgot that future import.,1,1,0,False,42,12,False,0
+c4f5c2f,Armin Ronacher,2010-04-14 17:09:34+02:00,Fixed a typo,1,1,1,False,43,1,False,0
+1246f40,Armin Ronacher,2010-04-15 02:21:46+02:00,First part of the tutorial.  Many explanations missing but it's a start.,9,394,14,False,44,32,False,0
+6dd92ae,Armin Ronacher,2010-04-16 02:03:45+02:00,Beefed up the tutorial,7,306,92,True,45,24,False,1
+40e0024,Armin Ronacher,2010-04-16 02:14:54+02:00,Added screenshot of the debugger to Flask docs.  Flask now runs from the,3,16,2,False,46,29,True,0
+7b50150,Armin Ronacher,2010-04-16 02:27:37+02:00,Preserve the request context in debug mode.,1,11,7,False,47,14,True,1
+fb2d2e4,Armin Ronacher,2010-04-16 11:03:16+02:00,request_init -> before_request and request_shutdown -> after_request,6,30,29,True,48,34,False,1
+26f86b1,Armin Ronacher,2010-04-16 12:21:31+02:00,Restructured documentation a bit.,2,213,8,False,49,14,False,0
+b608785,Armin Ronacher,2010-04-16 12:23:46+02:00,Recentered README,1,3,3,False,50,3,False,0
+61d07b8,Armin Ronacher,2010-04-16 12:29:52+02:00,Added note about decorators to becomingbig.,1,4,1,False,51,1,False,0
+f54c4fd,Armin Ronacher,2010-04-16 13:15:44+02:00,Fixed wording for circular imports,1,1,1,False,52,6,False,0
+6418551,Armin Ronacher,2010-04-16 13:29:01+02:00,More typo fixes,2,5,4,False,53,9,False,0
+7c9303b,Armin Ronacher,2010-04-16 13:31:48+02:00,More typo fixes,1,2,2,False,54,3,False,0
+6d556ac,Armin Ronacher,2010-04-16 13:42:47+02:00,"added coming soon to parts of the docs, linked scoped_session",2,16,2,False,55,11,False,0
+5348eff,Armin Ronacher,2010-04-16 13:45:52+02:00,fixed headers,1,2,2,False,56,9,False,0
+855e7e9,Armin Ronacher,2010-04-16 14:12:31+02:00,Added license file,1,31,0,False,57,0,False,0
+f769e15,Armin Ronacher,2010-04-16 14:17:24+02:00,Added website sources,2,56,0,False,58,0,False,0
+aae5de7,Armin Ronacher,2010-04-16 14:20:02+02:00,-x on files,2,0,0,False,59,2,False,0
+0bb8b4f,Armin Ronacher,2010-04-16 14:24:12+02:00,Beefed up setup.py,1,50,0,False,60,4,False,0
+8605cc3,Armin Ronacher,2010-04-16 14:25:24+02:00,ignore dist folder,1,1,0,False,61,2,False,0
+9fbf9a0,Armin Ronacher,2010-04-16 14:32:59+02:00,head is 0.2-dev,1,1,1,False,62,5,False,0
+791cdb2,Armin Ronacher,2010-04-16 14:33:12+02:00,Fixed capitalization on website,1,2,2,False,63,2,False,0
+5310fc3,Armin Ronacher,2010-04-17 14:10:47+02:00,Session falls back to a dummy object now if secret_key is missing.,2,34,3,True,64,19,False,1
+b9cae35,Armin Ronacher,2010-04-17 14:24:12+02:00,Reordered deployment docs,1,127,126,False,65,4,False,0
+74862dc,Armin Ronacher,2010-04-17 14:30:28+02:00,Added makefile target for website and doc updating.,1,6,0,False,66,1,False,0
+0b9c2b5,Armin Ronacher,2010-04-17 14:32:52+02:00,removed refactoring leftover,1,0,1,False,67,17,False,0
+fe6c279,Armin Ronacher,2010-04-17 18:14:42+02:00,Synched tagline :),1,1,2,False,68,4,False,0
+325dfa2,Armin Ronacher,2010-04-17 20:52:37+02:00,Larger fonts in the docs,3,40,16,False,69,11,False,0
+b4cd70d,Armin Ronacher,2010-04-18 03:07:08+02:00,Updated website,3,47,0,False,70,0,False,0
+42dd94b,Armin Ronacher,2010-04-18 03:08:16+02:00,Fixed title.,1,1,1,False,71,1,False,0
+bcf347f,Armin Ronacher,2010-04-18 13:15:00+02:00,New style for the documentation.  Looks more like the website now.,15,601,569,True,72,30,False,0
+88ea383,Armin Ronacher,2010-04-18 13:17:21+02:00,Less flashy color for highlights.,1,4,0,False,73,8,False,0
+fdf4d79,Armin Ronacher,2010-04-18 13:19:57+02:00,Normalized line heights.,2,3,2,False,74,13,False,0
+764b4e4,Armin Ronacher,2010-04-18 13:29:21+02:00,dirhtml > html for websites,1,1,1,False,75,2,False,0
+123a1ad,Armin Ronacher,2010-04-18 13:35:40+02:00,Breaking docs up into smaller pieces,8,443,445,False,76,22,False,0
+42a46ed,Armin Ronacher,2010-04-18 13:58:48+02:00,Fixed homepage links,1,4,4,False,77,5,False,0
+63593d2,Armin Ronacher,2010-04-18 14:39:27+02:00,removed unused import,1,0,1,False,78,18,False,0
+ab54924,Armin Ronacher,2010-04-18 14:56:08+02:00,Fixed a font name.,1,2,2,False,79,10,False,0
+190059c,Armin Ronacher,2010-04-18 15:44:06+02:00,Added support for macro pulling and documented certain design decisions.,6,187,1,True,80,41,False,1
+bf52a17,Armin Ronacher,2010-04-18 16:29:41+02:00,Removed useless code,2,0,2,True,81,4,False,0
+1309038,Armin Ronacher,2010-04-18 17:32:23+02:00,updated README,1,5,3,False,82,5,False,0
+94cf620,Armin Ronacher,2010-04-18 18:29:55+02:00,Updated SQLAlchemy docs.,1,92,2,False,83,1,False,0
+1007761,Armin Ronacher,2010-04-18 18:40:52+02:00,Added troubleshooting section to the tutorial,1,6,0,False,84,1,False,0
+3491465,Armin Ronacher,2010-04-18 20:43:18+02:00,No sudo for windows users.,1,2,1,False,85,4,False,0
+0770f5c,Armin Ronacher,2010-04-18 23:37:03+02:00,Removed two unused imports.,1,2,3,False,86,20,False,0
+73a47a0,Armin Ronacher,2010-04-18 23:42:11+02:00,Removed unused stuff from minitwit and fixed a bug.,1,1,3,False,87,9,True,0
+ce18d45,Armin Ronacher,2010-04-19 02:22:59+02:00,Added WTForms documentation.,6,115,10,False,88,28,False,0
+976e792,Armin Ronacher,2010-04-19 02:24:02+02:00,Added links for SQLAlchemy and WTForms.,2,8,0,False,89,3,False,0
+56675b3,Armin Ronacher,2010-04-19 02:25:31+02:00,Fixed indentation of an example.,1,6,8,False,90,2,False,0
+166f5ed,Armin Ronacher,2010-04-19 02:28:05+02:00,Forgot to link the website.,1,2,1,False,91,3,False,0
+8489994,Armin Ronacher,2010-04-19 02:45:44+02:00,Corrected order of the tutorial,1,1,1,False,92,1,False,0
+a50a87c,Armin Ronacher,2010-04-19 10:37:10+02:00,ScriptName -> ScriptAlias,1,1,1,False,93,5,False,0
+c64a4e0,Armin Ronacher,2010-04-19 11:23:44+02:00,Break up deployment docs into separate documents.,7,318,308,False,94,19,False,0
+6e2be6a,Armin Ronacher,2010-04-19 15:39:07+02:00,Added JSON Support and started working on jQuery docs,7,254,9,True,95,35,False,1
+a99e408,Armin Ronacher,2010-04-19 15:59:16+02:00,Finished jQuery example documentation.,3,119,13,False,96,2,False,0
+f878919,Armin Ronacher,2010-04-19 16:01:14+02:00,With -> with in headline,1,1,1,False,97,2,False,0
+3d32017,Armin Ronacher,2010-04-19 17:03:08+02:00,Added instructions about how to run the latest development version.,1,38,0,False,98,6,False,0
+07e515b,Armin Ronacher,2010-04-19 17:05:24+02:00,Leaving -> living ....,1,2,2,False,99,7,False,0
+ade4905,Armin Ronacher,2010-04-19 18:51:04+02:00,Fixed a security problem caused by changed simplejson semantics.,4,16,2,True,100,39,True,1
+36f105c,Armin Ronacher,2010-04-19 18:56:12+02:00,Removed possible bashism. source -> .,1,7,3,False,101,8,False,0
+3088a93,unknown,2010-04-20 00:29:56+08:00,"Make it easier to associate a rule, endpoint and view_function",2,33,3,True,0,30,False,1
+5acc491,cgrinds,2010-04-20 01:11:58+08:00,Refactored the @route decorator to use the new add_url_rule method.,1,3,2,False,0,24,False,0
+95750b3,Armin Ronacher,2010-04-19 23:49:02+02:00,Documented some routing converter possibilities.,3,36,6,True,102,42,False,1
+06ec917,Armin Ronacher,2010-04-19 23:54:38+02:00,"Only escape backslashes if they follow ""<"" in JSON dumping for",1,1,1,False,103,26,False,1
+50a3313,Armin Ronacher,2010-04-20 01:35:22+02:00,Fixed typo in form docs,1,1,1,False,104,4,False,0
+4ff9493,Armin Ronacher,2010-04-20 01:37:51+02:00,POST -> post in HTML,1,1,1,False,105,5,False,0
+a7ff9db,Chris Edgemon,2010-04-19 23:25:51-05:00,Proofreading the documentation,8,58,58,True,0,23,False,0
+9f0b242,Armin Ronacher,2010-04-20 10:51:36+02:00,The testsuite skips JSON tests now is not available and runs the example,1,22,1,True,106,9,False,1
+1404a85,Armin Ronacher,2010-04-20 11:22:20+02:00,Fixed WTForms example.,1,3,3,False,107,6,False,0
+715f64d,Armin Ronacher,2010-04-20 13:01:10+02:00,Some more documentation updates.,2,32,12,False,108,31,False,0
+3a1e518,Armin Ronacher,2010-04-20 13:29:54+02:00,Fixed typo and added AUTHORS file and license text to docs.,5,47,11,False,109,43,False,0
+268302f,Armin Ronacher,2010-04-20 14:22:34+02:00,Changed link to license.,1,1,1,False,110,6,False,0
+9f6bc93,Armin Ronacher,2010-04-20 15:12:16+02:00,Fixed XSS problem by escaping all slashes in JSON.,2,13,1,True,111,39,True,1
+3c821a0,florentx,2010-04-20 18:40:58+02:00,Fix typos and remove unused import.,6,15,14,False,0,63,False,0
+75057bb,florentx,2010-04-20 18:44:54+02:00,Slightly faster _tojson_filter.,1,9,10,False,1,31,False,0
+eae44e4,florentx,2010-04-20 18:48:49+02:00,Typo in README,1,2,2,False,2,6,False,0
+af3b73f,Armin Ronacher,2010-04-20 19:03:18+02:00,Tiny refactoring,1,5,9,False,112,32,False,0
+3053fcd,Armin Ronacher,2010-04-20 20:01:00+02:00,Make the example tests pass on Windows.,3,37,17,True,113,9,False,0
+f6b9efc,Armin Ronacher,2010-04-20 20:03:03+02:00,Added missing os import.,1,2,1,True,114,5,False,0
+260b4df,Armin Ronacher,2010-04-20 20:21:01+02:00,"Added changelog, restructured docs a bit.",3,35,4,False,115,15,False,0
+00f87f6,Armin Ronacher,2010-04-20 21:44:52+02:00,flask uses 127.0.0.1 as host by default now. stupid chrome.,2,3,16,False,116,51,False,0
+9cf2ea2,Armin Ronacher,2010-04-20 21:45:36+02:00,Documented hostname change.,1,1,0,False,117,1,False,0
+5876a8f,cgrinds,2010-04-21 02:33:32+08:00,Merge more upstream changes,1,14,18,False,1,10,False,0
+9d340ad,florentx,2010-04-20 22:46:36+02:00,"Fix a doc oversight, and revert 5876a8fd.",2,3,2,True,3,40,True,0
+c0d3b6c,florentx,2010-04-20 22:53:38+02:00,Merge.,0,0,0,False,4,0,False,0
+7cf5a9b,florentx,2010-04-21 00:40:43+02:00,"Use a tuple to store _flashes, and simplify the flask.Request class.",1,3,7,False,5,35,False,0
+b6e7330,florentx,2010-04-21 01:23:09+02:00,Use setdefault() because it sets session.modified correctly.,2,14,2,True,6,47,False,0
+f014ce2,florentx,2010-04-21 04:46:36+08:00,"Fix a doc oversight, and revert 5876a8fd.",2,3,2,True,7,44,True,0
+3eacc1d,florentx,2010-04-21 06:40:43+08:00,"Use a tuple to store _flashes, and simplify the flask.Request class.",1,3,7,False,8,38,False,0
+dbe0df7,florentx,2010-04-21 07:23:09+08:00,Use setdefault() because it sets session.modified correctly.,2,14,2,True,9,51,False,1
+7e80195,Armin Ronacher,2010-04-21 10:37:05+02:00,Added florentx to the AUTHORS file,1,1,0,False,118,1,False,0
+d73be4b,Armin Ronacher,2010-04-21 17:57:25+02:00,Merge branch 'florentx-fork',0,18,14,False,119,0,False,0
+3261357,Armin Ronacher,2010-04-21 18:39:25+02:00,Removed website from main branch.  Makes no sense to be there,6,0,131,False,120,16,False,0
+1cb75df,Armin Ronacher,2010-04-21 18:39:51+02:00,Add leftovers from website branch to gitignore,1,1,0,False,121,3,False,0
+ebb07a0,Armin Ronacher,2010-04-21 21:10:57+02:00,Better English.,1,1,1,False,122,19,False,0
+be15340,Armin Ronacher,2010-04-21 21:47:45+02:00,Added mailinglist link to the README,1,5,0,False,123,7,False,0
+dc3f13d,Armin Ronacher,2010-04-23 12:17:12+02:00,Corrected validator usage in the wtforms docs.,1,5,3,False,124,7,False,0
+88f671a,Armin Ronacher,2010-04-23 16:04:54+02:00,Another try for #12,1,42,0,False,125,40,False,0
+a862ead,Armin Ronacher,2010-04-23 16:30:04+02:00,Warn on None responses.,2,20,1,True,126,54,False,1
+444e642,Armin Ronacher,2010-04-23 16:44:49+02:00,extended URL generation,1,24,16,False,127,42,False,1
+e0148a0,Armin Ronacher,2010-04-23 17:01:20+02:00,"Basic module support is working, but does not look very nice.",2,66,14,True,128,57,False,1
+5c52fe9,Armin Ronacher,2010-04-23 17:10:22+02:00,Added request/response processing based on modules.,2,44,6,True,129,59,False,1
+2f181e1,Armin Ronacher,2010-04-23 17:16:59+02:00,Removed unused package_name attribute,1,1,2,False,130,45,False,0
+67f4b0f,Armin Ronacher,2010-04-24 17:07:16+02:00,Modules are now instanciated with the package name.,2,96,73,True,131,62,False,1
+c0a9f5d,Armin Ronacher,2010-04-24 17:35:25+02:00,Documentation update for the flask module support.,2,87,6,False,132,58,False,0
+ef34638,Armin Ronacher,2010-04-24 17:46:06+02:00,Updated docs for external server information.,2,22,9,False,133,21,False,0
+5144d3b,Armin Ronacher,2010-04-24 17:47:24+02:00,Merge branch 'master' into module-support,0,42,10,False,134,0,False,0
+0da39c7,Armin Ronacher,2010-04-24 18:30:38+02:00,More documentation updates :),2,129,0,False,135,51,False,0
+0c54d0a,Armin Ronacher,2010-04-24 20:36:06+02:00,Added pattern for file uploads.,1,1,0,False,136,3,False,0
+c21caa5,Armin Ronacher,2010-04-24 20:38:50+02:00,Merge branch 'master' into module-support,0,1,0,False,137,0,False,0
+85d4307,Armin Ronacher,2010-04-25 03:46:42+02:00,Added missing file (fileupload docs),1,158,0,False,138,0,False,0
+58fa088,Armin Ronacher,2010-04-25 03:46:42+02:00,Added missing file (fileupload docs),1,158,0,False,139,1,False,0
+a9bb965,Sebastien Estienne,2010-04-25 03:44:11+08:00,add a decorator to add custom template filter,2,48,0,True,0,66,False,1
+5c9ef2c,Sebastien Estienne,2010-04-25 17:39:19+08:00,the template_filter now expects the parentheses,2,4,17,True,1,68,False,1
+4395e94,Sebastien Estienne,2010-04-25 20:44:24+08:00,add tests for template_filter using a real template,2,24,0,True,2,19,False,1
+36e2429,Armin Ronacher,2010-04-25 14:54:33+02:00,Merge branch 'master' into module-support,0,59,0,False,140,0,False,0
+3ac4ec6,Armin Ronacher,2010-04-25 17:05:25+02:00,Beefed up PDF docs.  They actually look like something now.,6,130,60,False,141,21,False,0
+d22428b,Armin Ronacher,2010-04-25 17:08:44+02:00,Updated Makefile to also upload and build pdf docs.,1,4,1,False,142,4,False,0
+606b006,Armin Ronacher,2010-04-25 17:25:16+02:00,Fixed at least one build warning by renaming files.,4,5,3,False,143,23,False,0
+f419937,Armin Ronacher,2010-04-25 17:33:56+02:00,License after API docs,1,11,11,False,144,1,False,0
+41de129,Armin Ronacher,2010-04-25 17:34:31+02:00,Merge branch 'master' into module-support,0,136,61,False,145,0,False,0
+4559e4f,Armin Ronacher,2010-04-25 18:55:01+02:00,Added docs on caching and decorators.,3,164,0,False,146,4,False,0
+13933ee,Armin Ronacher,2010-04-25 20:31:22+02:00,Merge branch 'master' into module-support,0,164,0,False,147,0,False,0
+2ba88ee,unknown,2010-04-26 09:51:02+08:00,Fixed simple typo,1,1,1,False,1,8,False,0
+36717b0,Armin Ronacher,2010-04-27 14:32:09+02:00,Added support for long running sessions.  This closes #16.,4,62,5,True,148,89,False,1
+3149385,Armin Ronacher,2010-05-02 11:32:14+02:00,Fixed typo in flask quickstart docs. This fixes #21,1,1,1,False,149,21,False,0
+f1603d3,Armin Ronacher,2010-05-02 11:36:42+02:00,Docs mention query args now.  This fixes #20,2,10,1,False,150,74,True,0
+a9284af,Armin Ronacher,2010-05-02 11:38:40+02:00,Fixed typo in tutorial.  This fixes #19,1,4,5,True,151,1,False,0
+8d49440,Armin Ronacher,2010-05-02 11:45:40+02:00,Added example for context bound objects to the testing docs.  This fixes #18,1,19,0,True,152,8,False,0
+a7266ff,Armin Ronacher,2010-05-02 12:08:17+02:00,Added @templated decorator to the patterns.,1,49,0,False,153,1,False,0
+eeb0e94,Armin Ronacher,2010-05-02 12:09:31+02:00,Fixed merging confict,0,147,13,False,154,0,False,0
+7e1db59,Armin Ronacher,2010-05-02 12:11:04+02:00,Added module support to templated decorator.,1,6,5,False,155,2,False,0
+75461c1,Armin Ronacher,2010-05-02 19:10:44+02:00,Added _external support to url_for,3,7,1,True,156,76,False,1
+36f659b,Armin Ronacher,2010-05-02 19:12:00+02:00,Merge branch 'master' into module-support,0,6,1,False,157,0,False,0
+d0eefb0,Armin Ronacher,2010-05-03 12:22:27+02:00,Added link to snippets website to the patterns docs.,1,3,0,False,158,5,False,0
+9248a7b,Armin Ronacher,2010-05-03 13:07:30+02:00,None responses fail properly now.  This fixes #24,1,1,4,False,159,54,True,0
+ce53d10,Armin Ronacher,2010-05-03 13:08:00+02:00,Merge branch 'master' into module-support,0,4,4,False,160,0,False,0
+dffb3d0,Armin Ronacher,2010-05-03 14:39:16+02:00,Removed useless import and adapted tests,2,3,4,True,161,77,False,1
+f345af8,Armin Ronacher,2010-05-03 19:58:07+02:00,Use unicode in SQLAlchemy pattern.,1,3,3,False,162,4,False,0
+9da5795,Armin Ronacher,2010-05-03 20:00:42+02:00,Merge branch 'master' into module-support,0,6,7,False,163,0,False,0
+67fc465,florentx,2010-05-04 01:38:25+08:00,"Fix typo, remove useless import, limit lines to 79 columns.",2,12,9,True,10,79,False,1
+720bede,Armin Ronacher,2010-05-03 20:04:38+02:00,Merge branch 'master' into module-support,0,12,9,False,164,0,False,0
+bc0c055,Armin Ronacher,2010-05-04 11:23:01+02:00,Added OpenID example,9,390,0,False,165,0,False,0
+a921aef,Armin Ronacher,2010-05-04 11:41:54+02:00,Fixed late binding of url_prefix.  This fixes #29.,2,10,1,True,166,81,True,1
+a76aabc,Armin Ronacher,2010-05-04 11:42:12+02:00,Merge branch 'master' into module-support,0,390,0,False,167,0,False,0
+f6da77e,Armin Ronacher,2010-05-04 11:43:19+02:00,Fixed URL examples.  This fixes #30.,1,2,2,False,168,13,False,0
+7f83790,Armin Ronacher,2010-05-04 11:45:37+02:00,Merge branch 'master' into module-support,0,2,2,False,169,0,False,0
+745638e,Armin Ronacher,2010-05-04 11:51:07+02:00,Added missing decorators for module wide context processors.,2,41,2,True,170,83,False,1
+b93ec14,Armin Ronacher,2010-05-04 16:41:04+02:00,Documented module changes in CHANGES,1,2,0,False,171,3,False,0
+da8f88a,Armin Ronacher,2010-05-06 13:32:52+02:00,"Removed OpenID example, that's now in flaskext.openid anyways.",9,0,390,False,172,9,False,0
+de909b3,Armin Ronacher,2010-05-07 11:59:12+02:00,Merge branch 'master' into module-support,0,0,390,False,173,0,False,0
+34e3d64,Armin Ronacher,2010-05-07 20:16:00+02:00,"Removed theme, this is now refactored to an external reusable theme.",3,2,352,False,174,18,False,0
+4156bd4,Armin Ronacher,2010-05-07 20:23:38+02:00,added theme submodule,2,4,0,False,175,0,False,0
+2d87e9b,Armin Ronacher,2010-05-10 11:27:42+02:00,Added support for send_file,4,161,2,True,176,103,False,1
+5bb2b55,Armin Ronacher,2010-05-10 11:35:43+02:00,Explicitly set the pygments style for the PDF,1,2,0,False,177,7,False,0
+f80e1d3,Armin Ronacher,2010-05-12 01:02:20+02:00,Added note on send_file security.,1,7,0,False,178,60,False,0
+9fa4f94,Armin Ronacher,2010-05-12 01:04:35+02:00,Merge branch 'master' into module-support,0,177,355,False,179,0,False,1
+b0ab127,Armin Ronacher,2010-05-12 01:29:25+02:00,Added logo with new slogan,6,106,132,False,180,21,False,0
+e0fa5ae,Armin Ronacher,2010-05-12 01:30:10+02:00,Updated README as well.,1,1,1,False,181,8,False,0
+07581b2,Armin Ronacher,2010-05-12 01:32:29+02:00,HEAD is 0.5-dev,2,6,1,False,182,14,False,0
+f4269b1,Armin Ronacher,2010-05-12 02:06:40+02:00,Updated logo in the PDF docs,1,0,0,False,183,1,False,0
+e409bc7,Armin Ronacher,2010-05-12 02:34:22+02:00,Fixed typo,1,1,1,False,184,61,False,0
+93a8ca0,Ron DuPlain,2010-05-12 09:18:42+08:00,Fixed some minor typos throughout docs.,5,17,17,False,0,45,False,0
+a5a41d4,Zhao Xiaohong,2010-05-13 14:42:03+08:00,Fix typo.,1,1,1,False,0,62,False,0
+693e444,Zhao Xiaohong,2010-05-13 15:22:03+08:00,Fix typo.,1,2,2,False,1,63,False,0
+35ed617,Armin Ronacher,2010-05-17 00:37:55+02:00,Added support for flashing categories.,3,60,4,True,185,98,False,1
+931dcc4,Armin Ronacher,2010-05-17 01:41:57+02:00,Fixed a doc bug and added distribtue docs.,5,202,1,False,186,85,True,0
+b18560f,Armin Ronacher,2010-05-17 01:51:16+02:00,s/will//,1,1,1,False,187,1,False,0
+c6e6792,Armin Ronacher,2010-05-17 02:01:23+02:00,Added MANIFEST.in.  This fixes #39,1,4,0,False,188,0,False,0
+8c26bec,Armin Ronacher,2010-05-17 12:10:45+02:00,Added links to downloadable docs in the docs,1,5,0,False,189,3,False,0
+e7f67e1,Armin Ronacher,2010-05-17 16:06:30+02:00,Added logging support.,3,132,10,True,190,102,False,1
+ea5e654,Armin Ronacher,2010-05-17 22:46:35+02:00,Added a documentation chapter about logging,9,307,11,True,191,137,False,1
+267f5f5,Armin Ronacher,2010-05-17 23:14:50+02:00,Added a pattern for custom error pages.,3,80,0,False,192,8,False,0
+54c3df6,Armin Ronacher,2010-05-17 23:21:22+02:00,Fixed a doc config error,1,2,2,False,193,9,True,0
+7bb0e33,Armin Ronacher,2010-05-18 01:31:51+02:00,Changed target audience section,1,7,5,False,194,5,False,0
+b26aeba,Armin Ronacher,2010-05-18 01:41:42+02:00,Fixed a testcase,1,2,1,True,195,30,True,1
+e84140a,Armin Ronacher,2010-05-18 01:41:07+02:00,Started working on config support,1,39,11,False,196,68,False,0
+c4cac0a,Armin Ronacher,2010-05-18 02:36:50+02:00,Improved configuration support.,3,124,10,True,197,115,False,0
+395ff81,Stephane Wirtel,2010-05-18 16:57:26+08:00,Fix typo.,1,2,2,False,0,2,False,0
+e52f073,Armin Ronacher,2010-05-18 18:02:28+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,2,2,False,198,0,False,0
+854e0e2,Armin Ronacher,2010-05-18 18:05:05+02:00,Fixed some documentation issues. This fixes #41.,3,9,3,False,199,22,False,0
+a5421c2,Kenneth Reitz,2010-05-19 10:13:31+08:00,Added documentation for Gunicorn,1,15,0,False,0,1,False,0
+cbcd15c,Armin Ronacher,2010-05-24 08:38:28+02:00,Beefed up latex output.  Unfortunately parts look ugly.,7,98,44,False,200,106,False,0
+aa65412,Armin Ronacher,2010-05-24 09:03:08+02:00,Added part style,1,36,0,False,201,2,False,0
+664c64e,Armin Ronacher,2010-05-24 09:04:24+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,15,0,False,202,0,False,0
+cc8332e,Armin Ronacher,2010-05-24 15:08:35+02:00,Added troubleshooting infos. This fixes #44,5,80,5,False,203,9,False,0
+9d98ad5,Armin Ronacher,2010-05-24 15:24:17+02:00,Documented redirect behaviour. Fixes #42,1,33,0,False,204,25,False,0
+ef0dc18,Armin Ronacher,2010-05-24 18:37:48+02:00,"Added interactive Python docs, fixed part style.",8,215,81,True,205,142,True,1
+6c095de,Armin Ronacher,2010-05-25 08:17:55+02:00,Fixed docstring.  This fixes #45,1,2,2,False,206,72,True,0
+133920c,Marian Sigler,2010-05-25 01:58:10+08:00,Fix typo in docs.,1,1,1,False,0,13,False,0
+7829e6e,Marian Sigler,2010-05-25 05:07:09+08:00,quickstart docs: Use a real value for secret_key to better illustrate how a secret key should look.,1,1,1,False,1,26,False,0
+9d19b77,Armin Ronacher,2010-05-26 14:49:01+02:00,Added lazyloading pattern and explicit chapter links in tutorial.,15,147,3,True,207,46,False,1
+58285b6,Armin Ronacher,2010-05-26 14:50:20+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,2,2,False,208,0,False,0
+1264c45,Armin Ronacher,2010-05-26 15:19:08+02:00,Document ways to generate secret keys.  This fixes #47.,1,13,0,False,209,27,False,0
+74d458b,Armin Ronacher,2010-05-26 15:30:06+02:00,Added versionadded for logger,1,2,0,False,210,73,False,0
+8d356d7,Armin Ronacher,2010-05-27 12:17:07+02:00,Fixed a build error and added a touch icon,4,4,4,False,211,19,True,0
+e432d83,Armin Ronacher,2010-05-27 13:30:54+02:00,Fixed stuff I broke,1,0,1,False,212,12,True,0
+68278fd,Armin Ronacher,2010-05-18 01:41:07+02:00,Started working on config support,1,39,11,False,213,74,False,0
+4d16486,Armin Ronacher,2010-05-18 02:36:50+02:00,Improved configuration support.,3,124,10,True,214,125,False,1
+35fd6eb,Armin Ronacher,2010-05-27 13:31:22+02:00,Use uppercase for config and support any object.,2,40,31,True,215,110,False,1
+672eaf7,Armin Ronacher,2010-05-27 13:34:56+02:00,Merge branch 'config-support' of github.com:mitsuhiko/flask into config-support,0,1,1,False,216,0,False,1
+99c6287,Armin Ronacher,2010-05-27 13:54:40+02:00,appengine -> app engine,3,5,5,False,217,4,False,0
+78fc994,Armin Ronacher,2010-05-27 13:55:36+02:00,Merge branch 'master' into config-support,0,5,5,False,218,0,False,0
+182ee31,Armin Ronacher,2010-05-27 17:42:01+02:00,Added chapter about config,5,183,8,False,219,104,False,1
+02b916d,Armin Ronacher,2010-05-27 17:55:57+02:00,Added appfactory pattern,2,74,0,False,220,9,False,0
+dfecc86,Armin Ronacher,2010-05-27 21:17:25+02:00,Ported examples over to new config. documented upgrading,17,122,39,True,221,74,False,0
+ce6e4cb,Armin Ronacher,2010-05-28 01:18:29+02:00,"0.5 is 0.3 now, why skip numbers?",9,17,17,False,222,135,False,0
+d29a976,Armin Ronacher,2010-05-28 01:25:19+02:00,HEAD is 0.4dev,1,6,1,False,223,11,False,0
+4ca1d0a,Armin Ronacher,2010-05-28 01:25:35+02:00,update setup.py,1,1,1,False,224,10,False,0
+6913dc1,Armin Ronacher,2010-05-28 01:30:46+02:00,Added missing changelog entry,1,1,0,False,225,12,False,0
+6cb0855,Armin Ronacher,2010-05-28 21:06:39+02:00,Fixed an error reporting bug with flask.Config.from_envvar,3,29,1,True,226,127,True,1
+9959ddd,Armin Ronacher,2010-05-28 21:07:06+02:00,Removed some unused code,1,0,5,False,227,80,False,0
+dba42ae,Armin Ronacher,2010-05-28 21:07:28+02:00,Added missing message,1,1,0,False,228,14,False,0
+8e4bcaf,Armin Ronacher,2010-05-28 21:21:28+02:00,Fixed build process,2,10,1,False,229,16,False,0
+63caf6e,Georg Brandl,2010-05-30 01:53:08+08:00,Fix some typos.,1,3,3,False,0,3,False,0
+a224fec,Georg Brandl,2010-05-30 02:06:12+08:00,More typo fixes.,9,24,24,True,1,88,False,0
+7a4b608,Simon Sapin,2010-05-31 22:19:42+08:00,"Add Module.app_errorhandler, like Flask.errorhandler.",2,34,1,True,0,117,True,1
+50bca8c,Armin Ronacher,2010-05-31 17:38:05+02:00,Updated AUTHORS file and added missing versionadded,3,14,0,False,230,100,False,0
+a6617f4,Armin Ronacher,2010-05-31 17:50:31+02:00,Documented _request_ctx_stack. This fixes #57,1,10,0,False,231,20,False,0
+707b307,Armin Ronacher,2010-05-31 17:53:10+02:00,use setup.py test. This fixes #56,2,10,2,False,232,19,True,1
+ee69fb5,Armin Ronacher,2010-05-31 21:14:27+02:00,Added document about extension development,3,278,1,False,233,13,False,0
+216472b,Dag Odenhall,2010-06-02 03:38:17+08:00,Fix missing plural in documentation,1,1,1,False,0,4,False,0
+33e7f2b,Armin Ronacher,2010-06-02 18:04:49+02:00,Invoke after_request on exceptions as well. This fixes #59,2,45,0,True,234,120,True,1
+b4d576b,Armin Ronacher,2010-06-02 18:05:40+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,1,1,False,235,0,False,0
+9373608,Armin Ronacher,2010-06-02 18:32:23+02:00,Documented changes in after_request handlers.,1,3,0,False,236,17,False,0
+bc00fd1,Armin Ronacher,2010-06-03 15:26:07+02:00,Added support for deferred context cleanup. test_client users can now access the context locals after the actual request if the client is used with a with-block. This fixes #59.,5,111,3,True,237,172,True,1
+9983e84,Armin Ronacher,2010-06-03 16:21:23+02:00,Fixed after_request handlers being called twice in some cases and improved logging system,3,51,24,True,238,143,True,1
+1ffa295,Armin Ronacher,2010-06-03 16:25:15+02:00,Added message that setup.py develop is required to build the docs,1,11,3,False,239,13,False,0
+f904ef2,Dag Odenhall,2010-06-05 05:23:19+08:00,Fixing typo in error handling documentation (s/changes are/chances are/),1,1,1,False,1,4,False,0
+12c2cb5,Dag Odenhall,2010-06-05 07:55:41+08:00,Typo in docs for Flask.handle_exception,1,1,1,False,2,86,False,0
+cc7876f,Dag Odenhall,2010-06-05 07:59:02+08:00,"Fix in docs for handle_exception: ""A"" before nouns pronounced with an initial consonant sound",1,1,1,False,3,87,True,0
+e67903d,Dag Odenhall,2010-06-05 08:03:37+08:00,"Fixing another article error, in handle_http_exception.",1,1,1,False,4,88,True,0
+e7a9df7,Dag Odenhall,2010-06-05 13:49:04+08:00,Typo in jQuery pattern docs,1,1,1,False,5,7,False,0
+2fb09d0,Dag Odenhall,2010-06-05 15:06:14+08:00,Another typo in jQuery pattern,1,1,1,False,6,8,False,0
+7dae84f,Merlin,2010-06-04 01:48:44+08:00,Enhanced the nginx deployment subsection of the documentation with working examples.,1,12,11,False,0,2,False,0
+88a031a,Armin Ronacher,2010-06-05 04:36:04-07:00,"Revert that change, an HTTP is correct from what I know.",1,1,1,False,240,89,False,0
+e3de5e6,Simon Sapin,2010-06-05 21:55:10+08:00,Typo in extension development docs.,1,1,1,False,1,1,False,0
+51a5add,Dag Odenhall,2010-06-06 00:27:38+08:00,Fix inconsistent capitalisation and punctuation in attribute docstrings,1,21,21,False,7,90,True,0
+06ed3e1,Dag Odenhall,2010-06-06 00:30:11+08:00,Misleading templates path example in docs for open_resource,1,1,1,False,8,91,False,0
+f5fb457,Armin Ronacher,2010-06-07 00:56:02+02:00,Added TESTING flag.  This fixes #58.,3,12,0,False,241,115,True,0
+ca0aa95,Armin Ronacher,2010-06-07 02:18:31+02:00,"Added an HTML FAQ document, first draft.",2,163,0,False,242,8,False,0
+235d693,Armin Ronacher,2010-06-07 02:29:15+02:00,Fixed tabularcolumns,2,3,1,False,243,8,False,0
+5a5a4a8,Armin Ronacher,2010-06-07 07:17:45+02:00,Applied leafstorm's html5faq patch,2,118,74,False,244,5,False,0
+d02d01a,Armin Ronacher,2010-06-07 07:40:03+02:00,Fixed an rst error,1,1,1,False,245,3,False,0
+1762ea5,Armin Ronacher,2010-06-07 07:58:10+02:00,Fixed link for good,2,2,2,False,246,12,False,0
+54d22f1,Simon Sapin,2010-06-07 15:21:30+08:00,"Typo fix.  That is what was meant, right?",1,1,1,False,2,5,False,0
+9ecb9ed,florentx,2010-06-07 16:27:44+08:00,Typos,3,3,4,False,11,45,False,0
+3e2a211,Armin Ronacher,2010-06-07 21:53:36+02:00,into -> Into,1,2,2,False,247,7,False,0
+223d44d,Armin Ronacher,2010-06-07 21:53:58+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,3,4,False,248,0,False,0
+41f5ad9,Armin Ronacher,2010-06-07 21:54:56+02:00,added images,2,0,0,False,249,0,False,0
+540eca1,jgraeme,2010-06-10 18:07:14+01:00,Fix some typos in the docs,4,9,9,False,0,19,False,0
+33a035b,Armin Ronacher,2010-06-10 23:06:54+02:00,Added security document,3,138,1,False,250,102,False,0
+52f38bb,Armin Ronacher,2010-06-10 23:20:16+02:00,Fixed a broken sentence,1,2,2,False,251,1,False,0
+20c2e53,Armin Ronacher,2010-06-11 01:37:35+02:00,Alcoholified placeholders,2,6,6,True,252,106,False,0
+ea72e27,Armin Ronacher,2010-06-14 18:11:52+02:00,Fixed a broken example,1,1,1,False,253,5,False,0
+f66c252,Andre Wobst,2010-06-15 07:00:17+08:00,typo,1,1,1,False,0,6,False,0
+387be22,Armin Ronacher,2010-06-17 19:01:32+02:00,Added unicode chapter to the docs.  This fixes #67,2,82,0,False,254,10,False,0
+e429b69,Armin Ronacher,2010-06-17 19:05:24+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,1,1,False,255,0,False,0
+03c4bb4,Simon Sapin,2010-06-18 03:16:35+08:00,Typo fix.,1,1,1,False,3,1,False,0
+7083b35,florentx,2010-06-18 09:59:20+02:00,Typo.,1,2,2,False,12,2,False,0
+d44b127,Armin Ronacher,2010-06-18 16:53:38+02:00,Use a custom logger subclass that uses DEBUG level if in debug mode,2,12,5,True,256,135,True,1
+fe35105,Armin Ronacher,2010-06-18 17:03:31+02:00,Updated design decisions.  This fixes #63,2,23,0,False,257,26,False,0
+7698c3f,Armin Ronacher,2010-06-18 17:10:31+02:00,This will become 0.4,1,4,4,False,258,22,False,0
+1592c53,Armin Ronacher,2010-06-18 17:13:32+02:00,Fixed a MANIFEST issue,1,2,0,False,259,2,False,0
+528ae04,Armin Ronacher,2010-06-18 17:14:43+02:00,HEAD is 0.5-dev,2,6,1,False,260,35,False,1
+b3f342e,Armin Ronacher,2010-06-19 13:49:01+02:00,"Updated license, relicensed logo under debian-ish license",2,48,0,False,261,0,False,0
+7503fc8,Armin Ronacher,2010-06-19 17:17:50+02:00,Added upgrading notes,4,65,24,False,262,16,False,0
+c68cf83,Armin Ronacher,2010-06-22 12:06:41-07:00,Workaround for zip setups for appengine.,1,3,0,False,263,96,False,0
+cf29877,Matt Campbell,2010-06-26 12:04:26+08:00,docs/index.rst: Make alt text more informative.,1,1,1,False,0,20,False,0
+14fde07,Matt Campbell,2010-06-26 12:14:45+08:00,Copy edited the front page of the documentation.,1,6,6,False,1,21,False,0
+f3dd3da,Matt Campbell,2010-06-26 13:27:59+08:00,Copy edited and partially rewrote the foreword.,2,54,54,False,2,19,False,0
+f5e5330,Matt Campbell,2010-06-26 14:39:16+08:00,Edited the installation guide.,1,67,72,False,3,15,False,0
+4a0c044,Armin Ronacher,2010-06-26 03:07:19-07:00,Added Matt Campell,1,1,0,False,264,4,False,0
+67f3f1b,Matt Campbell,2010-06-26 22:43:14+08:00,Track the docs/_themes directory,1,1,0,False,4,10,False,0
+824c10c,Christopher Grebs,2010-06-27 17:37:04+08:00,Added MongoKit pattern and fixed typo in sqlalchemy pattern,1,133,0,False,0,0,False,0
+b5db6bf,Christopher Grebs,2010-06-27 17:38:39+08:00,now really pushed the fix in sqlalchemy pattern,2,2,1,False,1,16,False,0
+87c2c79,Christopher Grebs,2010-06-27 22:03:43+08:00,fixed mongokit pattern to show how the flask way to configure hostname and port,1,17,6,False,2,1,False,0
+5ede530,Adam Zapletal,2010-06-28 11:10:07+08:00,"Minor tutorial documentation fixes (grammar, etc)",2,16,16,False,0,7,False,0
+505c530,Adam Zapletal,2010-06-28 11:24:37+08:00,"Minor testing documentation fixes (grammar, etc)",1,6,6,True,1,13,False,0
+ee5eafa,Adam Zapletal,2010-06-28 11:43:44+08:00,"Error Handling documentation fixes (grammar, etc)",1,17,16,False,2,6,False,0
+2475411,Adam Zapletal,2010-06-28 11:49:50+08:00,"Minor config documentation fixes (grammar, etc)",1,7,7,False,3,4,False,0
+4ed7a92,Adam Zapletal,2010-06-28 11:52:32+08:00,"Minor sqlite3 documentation fixes (grammar, etc)",1,4,4,False,4,2,False,0
+55040d3,Armin Ronacher,2010-06-28 00:13:48-07:00,Added Adam Zapletal and Christopher Grebs to AUTHORs file.,1,2,0,False,265,5,False,0
+f195d92,Armin Ronacher,2010-06-29 01:13:40+02:00,Added proper subdomain support,4,38,2,True,266,167,False,1
+7ea1b80,Armin Ronacher,2010-06-29 01:32:02+02:00,Documented missing attributes.  This fixes #71,1,15,1,False,267,98,True,0
+bcd746e,Armin Ronacher,2010-06-29 01:36:06+02:00,Added another testcase for subdomain support,1,11,0,True,268,42,False,1
+9373a71,Armin Ronacher,2010-06-29 15:25:20+02:00,improved _request_ctx_stack docs,1,30,0,False,269,22,False,0
+881aa3a,Armin Ronacher,2010-06-29 15:59:55+02:00,Fixed an rst syntax error,1,1,1,False,270,23,False,0
+f5d2d32,Armin Ronacher,2010-06-30 09:49:04+02:00,Mention virtualenv in mod_wsgi deployment docs,1,16,0,False,271,5,False,0
+e753222,Armin Ronacher,2010-07-01 00:19:32+02:00,Fixed a broken example in the docs,1,4,1,False,272,31,False,0
+d0357b4,Armin Ronacher,2010-07-01 01:22:46+02:00,Added links to Flask-WTF and Flask-SQLAlchemy.  This fixes #73,2,24,1,False,273,15,False,0
+bc662a5,Armin Ronacher,2010-07-01 01:45:39+02:00,Added a section about unicode and editors.  This fixes #74,2,27,1,False,274,13,False,0
+3ab318a,Armin Ronacher,2010-07-01 12:56:34+02:00,Explained Flask constructor better.  This fixes #70,2,34,1,False,275,131,True,0
+a154c87,Armin Ronacher,2010-07-02 19:45:26+02:00,Documented exception catching behaviour.  This fixes #75,1,10,0,False,276,100,True,0
+ee16a68,Justin Quick,2010-07-02 14:19:26-04:00,out with the old,1,0,1573,False,1,101,False,0
+d0dc89e,Justin Quick,2010-07-02 14:20:58-04:00,"in with the new. i have the bits in places where i think they should be, now i just need to work on the import scheme layout",8,1574,0,False,2,0,False,1
+c4f64c1,Justin Quick,2010-07-02 15:10:32-04:00,working import layout for module,9,78,47,False,3,8,False,1
+1a69c7d,Justin Quick,2010-07-02 15:11:02-04:00,look for json module in the right place. all tests ,1,3,3,True,4,43,False,0
+b2c7efd,Marcus Fredriksson,2010-07-02 00:26:41+08:00,Typo,1,1,1,False,0,102,False,0
+7599046,Armin Ronacher,2010-07-04 11:16:24+02:00,Started working on refactoring Jinja integration,5,54,8,True,277,205,False,1
+10fff18,Armin Ronacher,2010-07-04 11:16:43+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,1,1,False,278,0,False,0
+81148db,Armin Ronacher,2010-07-04 11:20:45+02:00,Merged in changes from justquick,0,834,828,False,279,0,False,0
+8798b4b,Armin Ronacher,2010-07-04 11:25:26+02:00,Merged in changes from master by hand,3,37,12,True,280,49,False,1
+dd59d72,Armin Ronacher,2010-07-04 11:26:34+02:00,Ported a typo fix from master,1,1,1,False,281,3,False,1
+4f8ee8f,Armin Ronacher,2010-07-04 11:35:20+02:00,"Added missing comments, fixed setup.py and made tests pass",10,103,12,False,282,31,True,0
+88d9315,Armin Ronacher,2010-07-04 11:37:39+02:00,We should now have the same public API as before,2,3,1,False,283,30,False,0
+d0c6ad7,Armin Ronacher,2010-07-04 11:56:08+02:00,Added support for conditional responses to send_file,3,36,5,False,284,35,False,0
+532347d,Armin Ronacher,2010-07-04 12:06:29+02:00,phased out shared data middleware in flask for send_file,2,23,12,False,285,10,False,1
+fedc06c,Armin Ronacher,2010-07-04 12:14:00+02:00,dropped pkg_resources,3,5,21,False,286,40,False,0
+15012af,Armin Ronacher,2010-07-04 12:48:37+02:00,Refactored static folder registration,3,60,19,False,287,17,False,1
+a38dcd5,Armin Ronacher,2010-07-04 13:42:00+02:00,Added support for loading templates from modules,3,72,30,False,288,20,False,1
+a3c9494,Armin Ronacher,2010-07-04 13:49:58+02:00,Moved templating stuff into a separate module,4,79,62,False,289,23,False,1
+665fa2a,Armin Ronacher,2010-07-04 14:01:56+02:00,More refactoring and moving stuff around,3,15,14,False,290,15,False,0
+d67a36c,Armin Ronacher,2010-07-04 14:12:29+02:00,Added a testcase for the improved module support,9,45,2,True,291,51,False,1
+f694456,Armin Ronacher,2010-07-04 14:13:30+02:00,Documented changes,1,1,0,False,292,29,False,0
+31d3596,florentx,2010-07-04 19:02:27+08:00,Fix typos,2,7,8,False,13,15,False,0
+b551f15,Armin Ronacher,2010-07-04 14:17:29+02:00,Restored 2.5 compatibility{,2,4,0,False,293,13,False,0
+f4d8f85,Armin Ronacher,2010-07-04 14:17:52+02:00,Merge branch 'module' of github.com:mitsuhiko/flask into module,0,7,8,False,294,0,False,0
+2b00ec4,Armin Ronacher,2010-07-04 14:19:17+02:00,Small cleanups,2,4,4,False,295,22,False,0
+362cf49,Armin Ronacher,2010-07-04 14:20:20+02:00,Documented the create_jinja_loader removal,1,2,0,False,296,30,False,0
+9e1111c,Armin Ronacher,2010-07-04 17:21:13+02:00,Fixed JSON availability test.  This fixes #77,1,6,2,False,297,6,True,0
+bca1acf,Armin Ronacher,2010-07-04 19:57:53+02:00,Rewrote becoming big and foreword,2,82,66,False,298,15,False,0
+80eb6cf,Armin Ronacher,2010-07-04 20:00:23+02:00,Switched to relative imports in the package,6,21,21,False,299,40,False,1
+51a89bf,Armin Ronacher,2010-07-04 20:07:03+02:00,Restored 2.5 compatibility and actual fix for the json problem,4,9,4,False,300,25,True,1
+f1cde5b,Armin Ronacher,2010-07-04 20:11:54+02:00,Added more versionadded directives,2,24,0,False,301,22,False,0
+8945a97,Armin Ronacher,2010-07-04 20:36:34+02:00,fixed possible security problem in module branch,2,22,1,True,302,59,True,1
+09e7b5e,Armin Ronacher,2010-07-04 20:40:58+02:00,Added a chapter for 0.5 in upgrading.rst,1,24,0,False,303,3,False,0
+b710986,Armin Ronacher,2010-07-04 22:57:49+02:00,Removed circular dependency by going over a proxy.  This is the better solution anyway,1,2,6,False,304,13,False,0
+ac13def,Armin Ronacher,2010-07-05 10:23:35+02:00,"Re-added support for folder with static files, refactored static file sending",6,36,10,True,305,94,False,1
+c34b03e,Armin Ronacher,2010-07-05 10:25:51+02:00,Documented send_from_directory,3,12,0,False,306,70,False,0
+df3f894,Armin Ronacher,2010-07-05 10:31:18+02:00,Added separate module for testing,4,44,23,True,307,31,False,1
+e5d8202,Armin Ronacher,2010-07-05 10:32:06+02:00,Added a docstring,1,5,0,True,308,1,False,0
+77e2fbf,Armin Ronacher,2010-07-05 10:37:44+02:00,Added a separate logging module,3,46,16,True,309,20,False,1
+56796f0,Armin Ronacher,2010-07-05 11:06:29+02:00,More doc changes regarding foreword,1,11,10,False,310,9,False,0
+da514b3,Armin Ronacher,2010-07-06 10:42:36+02:00,Respect the domain for the session cookie.  This fixes #79,2,19,2,True,311,68,True,1
+60e143e,Armin Ronacher,2010-07-06 10:43:38+02:00,Documented change regarding the session cookie domain policy in the CHANGES,1,2,1,False,312,32,False,0
+77743a5,Armin Ronacher,2010-07-06 12:33:39+02:00,Some documentation improvements,2,49,1,False,313,17,False,0
+b7c0e56,Armin Ronacher,2010-07-06 14:42:43+02:00,Added a chapter on configuration options,1,67,0,False,314,6,False,0
+34fcd19,Armin Ronacher,2010-07-06 16:07:13+02:00,Added chapter about fabric based deployments,5,219,2,False,315,30,False,0
+5dd4e9f,Armin Ronacher,2010-07-06 16:10:49+02:00,Fixed a typo,1,1,1,False,316,1,False,0
+4c937be,Armin Ronacher,2010-07-06 16:25:44+02:00,Preparing for release,1,1,1,False,317,33,False,0
+3f7ab17,Armin Ronacher,2010-07-06 16:28:47+02:00,HEAD is 0.6-dev,2,6,1,False,318,48,False,0
+98ea657,Armin Ronacher,2010-07-06 19:10:08+02:00,Preparing for a 0.5.1 bugfix release,1,1,1,False,319,15,True,0
+596ae0c,Armin Ronacher,2010-07-06 19:11:51+02:00,Updated changelog,1,10,2,False,320,35,False,0
+0a93c55,Armin Ronacher,2010-07-06 19:24:50+02:00,Fixed a template lookup error,3,26,11,True,321,89,True,1
+b004324,Armin Ronacher,2010-07-06 19:26:37+02:00,merged with 0.5-maintenance,0,34,12,False,322,0,False,0
+16e4d5a,florentx,2010-07-07 02:07:11+08:00,Various typos.,6,7,8,False,14,47,False,0
+f1a6fbe,Armin Ronacher,2010-07-06 20:28:48+02:00,send_from_directory > SharedDataMiddleware,1,15,8,False,323,4,False,0
+0198313,Thomas Schranz,2010-07-08 00:10:29+08:00,added workaround for json on Google AppEngine,1,6,1,False,0,16,False,0
+f3b6d94,Armin Ronacher,2010-07-07 09:19:41-07:00,added Thomas Schranz to AUTHORS,1,1,0,False,324,6,False,0
+d12d732,Armin Ronacher,2010-07-12 18:04:10+02:00,Reverse order of execution of post-request handlers.  This fixes #82,4,44,2,True,325,113,True,1
+a532568,Armin Ronacher,2010-07-12 18:05:16+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,7,1,False,326,0,False,0
+5e1b103,Armin Ronacher,2010-07-12 23:04:24+02:00,Added support for automagic OPTIONS,7,74,18,True,327,174,False,1
+6e52355,Armin Ronacher,2010-07-12 23:58:43+02:00,tiny performance improvement,1,2,2,False,328,6,False,0
+ed16ae2,Armin Ronacher,2010-07-13 23:14:53+02:00,Always register URL rules.  This fixes #81,3,13,8,False,329,80,True,0
+aa3d839,Armin Ronacher,2010-07-13 23:30:29+02:00,"Config is now available in templates, context processors no longer override keys",5,47,1,True,330,127,False,1
+85ff63c,Armin Ronacher,2010-07-13 23:52:55+02:00,Emit correct date.  In theory,2,12,1,True,331,73,False,1
+f8f8463,Armin Ronacher,2010-07-14 02:50:41+02:00,Documented cookie problem for #80,1,19,0,False,332,8,False,0
+b1790cc,Armin Ronacher,2010-07-14 10:47:57+02:00,Added MAX_CONTENT_LENGTH config key,4,18,1,False,333,82,False,1
+f5b8c08,Armin Ronacher,2010-07-15 14:35:02+02:00,endpoint is optional for modules.  This fixes #86,4,35,7,True,334,113,True,1
+4aeb445,Armin Ronacher,2010-07-15 14:35:44+02:00,Documented change,1,3,0,False,335,42,False,0
+54ebd88,Armin Ronacher,2010-07-15 14:39:49+02:00,Documented MAX_CONTENT_LENGTH in the file upload docs and linked to Flask-Uploads,1,20,7,False,336,5,False,0
+bc8e021,Armin Ronacher,2010-07-15 15:42:27+02:00,Added a note on references to static folders,1,15,0,False,337,9,False,0
+e84ca8e,Armin Ronacher,2010-07-15 15:43:17+02:00,Clearified that,1,5,0,False,338,10,False,0
+793a56b,Armin Ronacher,2010-07-15 17:01:04+02:00,Added the pocoo styleguide to the documentation,2,201,0,False,339,13,False,0
+1202996,Armin Ronacher,2010-07-15 18:10:26+02:00,Fixed a template loading bug,1,6,9,False,340,6,True,0
+c83b555,Armin Ronacher,2010-07-15 18:11:38+02:00,Improved styleguide docs,1,1,1,False,341,1,False,0
+82b143f,Armin Ronacher,2010-07-15 20:03:58+02:00,Changelog entry for 0.5.2,1,8,0,False,342,43,False,0
+dbb3620,Armin Ronacher,2010-07-15 21:22:11+02:00,Fixed an rst error,2,3,2,False,343,16,False,0
+b4b2f42,Ron DuPlain,2010-07-16 01:18:20+08:00,Warn about SQL injection in the tutorial.,1,7,0,False,1,4,False,0
+70dc2b6,Armin Ronacher,2010-07-16 13:14:54+02:00,Removed useless script reference.  This fixes #87,2,4,6,False,344,8,False,0
+e20534d,Armin Ronacher,2010-07-16 13:16:18+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,7,0,False,345,0,False,0
+6fc1492,Armin Ronacher,2010-07-17 11:36:16+02:00,Added make_response,5,65,1,True,346,155,False,1
+90b8df3,Armin Ronacher,2010-07-17 13:10:50+02:00,Fixed paren in docstring,1,1,1,False,347,22,True,0
+a59dfe4,Armin Ronacher,2010-07-17 14:02:02+02:00,Added missing template,1,1,0,True,348,0,False,0
+e0712b4,Armin Ronacher,2010-07-17 14:39:28+02:00,Added support for signals,10,212,4,True,349,195,False,1
+c360f00,Armin Ronacher,2010-07-17 15:25:53+02:00,Added signal documentation,3,208,0,False,350,41,False,0
+91e9632,Armin Ronacher,2010-07-17 15:26:35+02:00,Moved wsgi_app down to a more logical location,1,41,41,False,351,28,False,1
+a3a72e2,Armin Ronacher,2010-07-17 15:39:24+02:00,Added middlewares to quickstart.  This fixes #88,3,22,2,False,352,71,True,0
+e500838,Armin Ronacher,2010-07-17 15:41:05+02:00,Added docs on use_evalex.  This fixes #90,1,5,0,False,353,30,True,0
+b6cae02,Armin Ronacher,2010-07-17 15:53:32+02:00,Removed useless instanciation,1,0,1,False,354,1,False,0
+405d449,Armin Ronacher,2010-07-17 15:56:58+02:00,Documented more changes,2,4,1,False,355,77,False,0
+3ebc97a,Armin Ronacher,2010-07-17 16:02:21+02:00,Fixed a typo in quickstart,1,1,1,False,356,36,False,0
+97d2a19,Armin Ronacher,2010-07-17 16:05:06+02:00,Added fallback for docs,1,14,0,False,357,15,False,1
+5d011c3,Armin Ronacher,2010-07-17 16:12:21+02:00,Fixed fallback,1,1,0,False,358,16,True,0
+2b10313,Armin Ronacher,2010-07-17 17:09:01+02:00,Fixed command,1,1,1,False,359,17,True,0
+05519a8,Armin Ronacher,2010-07-17 17:19:10+02:00,Fixing submodules,1,1,0,False,360,13,False,0
+2a0e71f,Armin Ronacher,2010-07-17 17:22:10+02:00,Fixed a typo in an example in the docs,1,1,1,False,361,1,False,0
+fd06bcf,Armin Ronacher,2010-07-18 00:51:20+02:00,Added notes on 3.x,1,5,0,False,362,16,False,0
+4a2d2ba,Armin Ronacher,2010-07-18 01:30:28+02:00,Added templating docs.  This basically fixes #92,4,200,1,False,363,55,False,0
+0d9b634,Armin Ronacher,2010-07-18 10:30:58+02:00,Fixed two typos in the pattern documentation.  Thanks Ricky de Laveaga,2,2,2,False,364,11,False,0
+27d28dc,Armin Ronacher,2010-07-18 20:43:50+02:00,Added Session again to the public API because existing code might import it,1,1,0,False,365,11,False,0
+2912ff6,Armin Ronacher,2010-07-18 20:44:07+02:00,Added some whitespace,1,1,0,False,366,2,False,0
+cd48332,Armin Ronacher,2010-07-18 20:57:02+02:00,Rewrote parts of the foreword and becoming big section,2,40,34,False,367,18,False,0
+9991cfa,Armin Ronacher,2010-07-18 21:02:56+02:00,Added notes for Python 3,1,24,0,False,368,11,False,0
+8837678,Armin Ronacher,2010-07-18 21:06:46+02:00,Changed extensiondev docs,1,10,2,False,369,3,False,0
+e269c8e,Armin Ronacher,2010-07-18 21:07:45+02:00,Removed unused LICENSE file.  The doc license is covered by the project's LICENSE file,1,0,28,False,370,1,False,0
+cb660cd,Armin Ronacher,2010-07-18 21:08:58+02:00,Fixed a typo in the html faq,1,1,1,False,371,8,False,0
+559d281,Armin Ronacher,2010-07-18 21:58:18+02:00,Expanded the security docs to mention unquoted attributes as dangerous,2,26,1,False,372,16,False,0
+c0abdc4,Armin Ronacher,2010-07-18 22:01:11+02:00,Interlinked design docs better,2,9,0,False,373,19,False,0
+3b0eb0f,Armin Ronacher,2010-07-20 10:12:58+01:00,Added notes on proxies,2,63,18,False,374,30,False,0
+c5b1755,Armin Ronacher,2010-07-20 13:48:13+01:00,Added testcase for modified URL encodings,1,15,0,True,375,58,False,1
+0510867,Armin Ronacher,2010-07-20 15:05:01+01:00,Documented blinker 1.1 changes,1,21,4,False,376,3,False,0
+80268a4,Armin Ronacher,2010-07-20 15:05:10+01:00,Documented proxy fix,2,36,0,False,377,20,True,0
+b49afa2,Armin Ronacher,2010-07-20 15:09:51+01:00,Removed temp subscription contextmanager in blinker tests to support upcoming api improvements better,1,8,2,True,378,59,False,1
+7680d52,Armin Ronacher,2010-07-23 13:29:21+01:00,Added support for subdomain bound modules,4,35,2,True,379,152,False,1
+dcf5dff,Armin Ronacher,2010-07-23 14:58:51+01:00,Updatd an intersphinx link,1,1,2,False,380,19,False,0
+3adc9de,Armin Ronacher,2010-07-23 14:59:10+01:00,Updated docs for extension approval process,1,40,0,False,381,4,False,0
+66c1395,Armin Ronacher,2010-07-23 15:21:08+01:00,Fixed wording,1,2,2,False,382,5,False,0
+f4bfae6,Armin Ronacher,2010-07-23 15:41:39+01:00,Added flaskext tester,1,97,0,True,383,0,False,0
+cb79b58,Armin Ronacher,2010-07-23 15:41:58+01:00,Added ali to authors,1,1,0,False,384,7,False,0
+b2fb224,Armin Ronacher,2010-07-23 15:42:33+01:00,Fixed a word in the docs,1,1,1,False,385,6,False,0
+6311452,Armin Ronacher,2010-07-23 17:49:03+01:00,good -> bad,1,1,1,True,386,4,False,0
+a7d83a9,Armin Ronacher,2010-07-25 14:59:31+02:00,Approved extensions must not be GPL,1,2,3,False,387,7,False,0
+a993a31,Ali Afshar,2010-07-25 18:45:10+08:00,Removed unused import,1,1,1,False,0,8,False,0
+3a80ecc,Armin Ronacher,2010-07-25 17:33:45+02:00,Improved script for automatic extension testing,2,216,33,True,388,11,False,1
+fee5bda,Armin Ronacher,2010-07-25 17:34:47+02:00,Code cleanup,2,1,3,False,389,56,False,1
+498db01,Armin Ronacher,2010-07-25 17:34:55+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,1,1,False,390,0,False,0
+312dfb4,Armin Ronacher,2010-07-25 18:51:28+02:00,Mentioned zip_safe,1,2,0,False,391,8,False,0
+9de61ea,Armin Ronacher,2010-07-25 18:51:36+02:00,Reviewed all extensions and wrote down notes.,3,270,0,False,392,0,False,0
+4c5c644,Armin Ronacher,2010-07-25 18:56:14+02:00,Renamed rejected to unlisted,1,0,0,False,393,0,False,0
+2401d86,Armin Ronacher,2010-07-25 19:00:00+02:00,Fixed formatting,3,47,47,False,394,3,False,0
+c6f55b5,Armin Ronacher,2010-07-25 19:02:02+02:00,Consistency,2,8,8,False,395,4,False,0
+385e674,Armin Ronacher,2010-07-25 19:44:08+02:00,Reviewed 0.9.1 :),1,1,1,False,396,3,False,0
+e3f440d,Armin Ronacher,2010-07-25 23:19:00+02:00,Approved Flask-Creole,1,12,0,False,397,4,False,0
+54c126e,Armin Ronacher,2010-07-25 23:25:15+02:00,"Removed Flask-Creole from the listed file, it's in approved already",1,0,12,False,398,2,False,0
+d455135,Armin Ronacher,2010-07-25 23:46:24+02:00,Added a workaround for py.test,1,11,2,True,399,2,False,0
+63a37b7,Armin Ronacher,2010-07-26 00:36:09+02:00,Improved extension test runner,1,23,5,True,400,3,False,0
+140fc45,Armin Ronacher,2010-07-26 00:59:41+02:00,Added another workaround.  the extension tester is now a pile of hacks,1,4,0,True,401,4,False,0
+8bd8b01,Armin Ronacher,2010-07-26 02:30:52+02:00,Small fixes in the extension tester,1,5,2,True,402,5,True,0
+4ab21cd,Armin Ronacher,2010-07-26 02:30:58+02:00,Approved Flask-Genshi,1,10,0,False,403,5,False,0
+c468ad0,Armin Ronacher,2010-07-26 02:37:16+02:00,Forgot to unlist flask-genshi,1,0,13,False,404,3,False,0
+6aeb6a0,Armin Ronacher,2010-07-26 02:52:05+02:00,Added standard dep on py because some extensions might use py.test and the default available version is on the wrong python path,1,3,1,True,405,6,False,0
+89ed7e6,Armin Ronacher,2010-07-26 13:20:46+02:00,Approved Flask-Script,2,16,16,False,406,10,False,0
+27ce5cc,Armin Ronacher,2010-07-26 16:02:36+02:00,Added another rule to the approval list.  2.5-2.7 compatibility,1,2,0,False,407,9,False,0
+3da165f,Armin Ronacher,2010-07-26 17:14:17+02:00,Fixed typo,1,1,1,False,408,10,False,0
+2594602,Armin Ronacher,2010-07-26 17:14:25+02:00,Approved Flask-CouchDB,2,12,16,False,409,12,False,0
+c18f032,Armin Ronacher,2010-07-27 01:29:21+02:00,Added a tox-test command that runs Flask tests with tox,3,9,0,False,410,16,False,0
+28f7c19,Armin Ronacher,2010-07-27 14:10:42+02:00,Approved WTF and Testing,2,22,33,False,411,14,False,0
+5cadd9d,Armin Ronacher,2010-07-27 14:38:59+02:00,Picked codename for 0.6,1,1,1,False,412,48,False,0
+16b101e,Armin Ronacher,2010-07-27 14:40:21+02:00,HEAD is 0.7-dev,2,7,1,False,413,65,False,0
+3e297e8,Armin Ronacher,2010-07-27 17:15:20+02:00,Approved Flask-Themes and Flask-Uploads,2,22,22,False,414,16,False,0
+750c3a0,Armin Ronacher,2010-07-27 18:46:29+02:00,Added artwork to MANIFEST.in,1,1,0,False,415,3,False,0
+3561a39,Aku Kotkavuo,2010-07-28 05:27:10+08:00,Made one sentence easier to parse in docs/foreword,1,2,2,False,0,14,False,0
+4cd5201,Ronny Pfannschmidt,2010-07-26 14:45:05+08:00,"use custom tox file named tox-flask-test.ini, dont delete the real tox.ini",1,3,5,True,0,7,False,0
+0906f7d,florentx,2010-07-28 00:19:47+08:00,Typos.,2,6,7,False,15,16,False,0
+8a14a87,Armin Ronacher,2010-07-28 01:26:15+02:00,Added the upcoming bugfix release to the mainbranches CHANGES,1,4,0,False,416,50,False,0
+dbf55de,Armin Ronacher,2010-07-28 01:25:08+02:00,Fixed an issue where the default `OPTIONS` response was,3,33,4,True,417,146,True,1
+8e7d291,Armin Ronacher,2010-07-28 01:28:31+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,11,14,False,418,0,False,0
+738c66e,Armin Ronacher,2010-07-28 01:32:39+02:00,Fixed submodules.  Once again -.-,1,1,0,False,419,15,False,0
+43ae651,Aku Kotkavuo,2010-07-28 07:10:31+08:00,Proofread docs/quickstart,1,79,82,False,1,38,False,0
+952967f,Armin Ronacher,2010-07-28 01:39:25+02:00,"In 0.7, make_default_options_response is a public API",2,12,2,False,420,87,False,0
+ed1b34c,Armin Ronacher,2010-07-29 11:03:56+02:00,Approved Flask-Mail,1,11,0,False,421,10,False,0
+8019186,Stephane Wirtel,2010-07-29 18:51:54+08:00,Remove an unused function,1,1,1,False,1,24,False,0
+778e44e,Armin Ronacher,2010-07-30 00:03:06+02:00,Improved error message for configuration files,2,17,1,True,422,64,True,1
+138faab,Armin Ronacher,2010-07-30 00:03:25+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,1,1,False,423,0,False,0
+d09aa37,Armin Ronacher,2010-07-30 10:51:14+02:00,Approved Flask-XML-RPC,2,11,9,False,424,19,False,0
+ff2786d,jgraeme,2010-08-03 00:07:10+08:00,Fix some typos in the docs,8,16,16,False,1,84,False,0
+549af62,jgraeme,2010-08-03 00:18:19+08:00,Fix some typos in the docstrings,4,8,8,False,2,83,False,0
+f52f4fd,Priit Laes,2010-08-01 15:04:09+08:00,Added initial version of 'setup.py audit',1,39,2,False,0,17,False,1
+c900256,Armin Ronacher,2010-08-03 12:15:15+02:00,Various pyflakes fixes,3,15,14,True,425,83,True,1
+d17b6d7,Armin Ronacher,2010-08-03 12:17:36+02:00,Fixed a refacotring error in the docs.  This fixes #100,1,2,2,True,426,14,False,0
+faa1c71,Armin Ronacher,2010-08-07 13:02:53+02:00,Request local objects now fail properly with a RuntimeError.  This fixes #105,4,26,5,True,427,126,True,1
+fda1467,Armin Ronacher,2010-08-07 13:36:39+02:00,Deprecated send_file etag support and mimetype guessing for file-like objects.  This fixes #104,4,116,32,True,428,153,True,1
+a354c39,Armin Ronacher,2010-08-07 13:37:43+02:00,Fixed a typo,1,1,1,False,429,9,False,0
+c41a1cd,Armin Ronacher,2010-08-07 13:38:26+02:00,Another typo fix,1,1,1,False,430,2,False,0
+38107c7,Armin Ronacher,2010-08-07 13:41:06+02:00,Fixed a wrong import path in the documentation.  Fixes #102,1,2,2,False,431,8,False,0
+a3a8439,Armin Ronacher,2010-08-09 15:16:02+02:00,normpath is now used before loading templates,4,14,0,True,432,131,False,1
+9a21c34,Armin Ronacher,2010-08-10 22:55:30+02:00,Added another testcase,1,10,1,True,433,67,False,1
+6b5ba14,Armin Ronacher,2010-08-10 23:10:55+02:00,Added a missing is,1,1,1,False,434,4,False,0
+a3f78af,Armin Ronacher,2010-08-13 23:37:57+02:00,Improved the templated decorator in the documentation as recommended by Thadeus Burgess on the mailinglist,1,5,1,False,435,3,False,0
+36a421b,Zhao Xiaohong,2010-08-15 10:52:11+08:00,Fixed template_rendered example in signal documentation.,1,3,3,False,2,4,False,0
+0566abc,Armin Ronacher,2010-08-18 20:10:47+02:00,Fixed testing example,1,1,1,True,436,15,False,0
+780bcf3,Armin Ronacher,2010-08-18 21:56:54+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,3,3,False,437,0,False,0
+d903f55,Armin Ronacher,2010-08-18 21:58:04+02:00,s/sdist/dist/.  This fixes #106,1,1,1,False,438,2,False,0
+6fca662,Heungsub Lee,2010-08-20 15:29:13+08:00,Fix the 108th issue.,1,2,1,False,0,15,True,1
+2a73bbc,Armin Ronacher,2010-08-20 11:16:18+02:00,Added testcase.  This fixes #108,3,14,0,True,439,68,True,1
+6e3dd9b,Armin Ronacher,2010-08-20 11:20:09+02:00,Added a changelog entry for #108,1,2,0,False,440,56,False,0
+c62422c,agentultra,2010-09-10 03:33:20+08:00,Updated documentation on packaging patterns,1,16,0,False,0,11,False,0
+eb67242,Armin Ronacher,2010-09-10 11:01:58-07:00,Fixed a typo in a docstring in app.py,1,1,1,False,441,37,False,0
+1e4e578,Armin Ronacher,2010-09-12 13:18:08-07:00,Added the extensions dictionary on the application,1,16,0,False,442,38,False,0
+216478f,Ron DuPlain,2010-10-06 09:47:48+08:00,docs: Finished sentence on Notes on Proxies.,1,2,2,False,2,29,False,0
+6875a05,Ron DuPlain,2010-10-06 14:05:35+08:00,Fixed small typos in docs. Added a cross-ref.,19,27,27,False,3,97,False,0
+085faf2,Ron DuPlain,2010-10-06 14:06:46+08:00,First pass to reword security doc for word flow.,1,21,21,False,4,6,False,0
+325b960,agentultra,2010-10-06 21:55:42+08:00,Small change to the packages documentation example for clarity,1,6,1,False,1,12,False,0
+1d2a308,Armin Ronacher,2010-10-19 09:09:55+02:00,merged,2,7,0,True,443,66,False,0
+405c299,Jeff Weber,2010-10-18 23:51:14-04:00,Updated from_pyfile so its dynamic module creation uses the imp module instead of type.,1,2,1,False,0,3,False,0
+5ecf01d,Armin Ronacher,2010-10-19 09:10:12+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,56,51,False,444,0,False,0
+88883aa,Pedro Algarvio,2010-10-21 20:31:13+01:00,Fix for Flask's ticket 126. A proper environment is now built to use,2,26,0,True,0,108,True,1
+1f6321a,Nick Walker,2010-10-11 19:07:31-07:00,clarified description of templates directory,1,2,2,False,0,2,False,0
+a327452,Pedro Algarvio,2010-10-22 16:13:35+01:00,Better handling for `test_request_context` don't just append the port.,3,132,7,True,1,113,False,1
+d4c44a7,Dag Odenhall,2010-10-25 15:38:39+02:00,BaseConverter is in werkzeug.routing,1,1,1,False,9,41,False,0
+94a7312,Daniel Haaker,2010-10-29 10:55:10+02:00,Add missing semicolon to test,2,2,2,True,0,21,False,1
+d8f521e,Daniel Haaker,2010-10-28 22:41:27+02:00,Add missing period,1,1,1,False,1,6,False,0
+ce4f81f,Daniel Haaker,2010-10-28 22:30:07+02:00,Correct capitalization SQLite,1,1,1,False,2,2,False,0
+693b3b7,Daniel Haaker,2010-10-28 22:22:17+02:00,Tricker -> trickier,1,1,1,False,3,17,False,0
+6017763,Daniel Haaker,2010-10-28 22:10:50+02:00,There is no database abstraction layer,1,1,1,False,4,15,False,0
+1c24b62,Francisco Souza,2010-10-31 01:55:06-02:00,Minor on docs (fixes #133),1,2,2,False,0,5,False,0
+4f1b086,Daniel D. Beck,2010-10-30 20:55:41-04:00,Fixed: incorrect indentation level for session's permanent attribute,1,5,5,False,0,30,False,0
+67f483b,doobeh,2010-11-03 12:10:44-07:00,Typo.,1,1,1,False,0,7,False,0
+858806d,Georg Brandl,2010-11-08 18:02:39+01:00,Hint for positioning file pointer correctly before calling send_file().,1,3,1,False,2,27,False,0
+2ac1b7d,Armin Ronacher,2010-11-19 13:25:45+01:00,Fixed a documentation error.  This fixes #143,1,10,3,False,445,6,False,0
+ed517c7,Jason Davies,2010-11-13 11:28:42+00:00,Minor spelling fixes,3,17,17,False,0,78,False,0
+8569dfe,Armin Ronacher,2010-11-29 08:57:38+01:00,Added a PROPAGATE_EXCEPTIONS flag,4,54,2,True,446,184,False,1
+1640679,Armin Ronacher,2010-12-01 17:22:55+01:00,Updated examples to work with pypy which has a incomplete sqlite3 in 1.4.  Also disable a euc-kr test that does not work on pypy,3,14,2,True,447,91,False,1
+4b65c7e,Armin Ronacher,2010-12-06 03:16:13+01:00,Added the ability to override the test client's class.  This fixes #148,1,15,3,False,448,43,True,0
+fb88d9d,Armin Ronacher,2010-12-07 22:08:46+01:00,Whitespace nazi was here,1,1,1,False,449,44,False,0
+ed70b42,Armin Ronacher,2010-12-23 14:15:18+01:00,Make sure that windows servers do not allow downloading arbitrary files,1,11,1,False,450,28,False,0
+b92120b,Armin Ronacher,2010-12-23 14:18:14+01:00,Documented security fix in changelog,1,3,0,False,451,60,False,0
+11c66be,Armin Ronacher,2010-12-23 14:23:33+01:00,Added testcase for an issue that may exist on windows,1,15,0,True,452,73,True,1
+4c76607,Armin Ronacher,2010-12-31 15:21:46+01:00,Released 0.6.1,1,1,1,False,453,61,False,0
+9ae4eba,Daniel Gerber,2011-01-06 16:43:49+01:00,fix subdomain for static rule on registering module,1,1,1,False,0,16,True,0
+24c1713,Armin Ronacher,2011-01-13 22:18:49+01:00,Improved documentation for model registration,1,9,0,False,454,7,False,0
+402f12b,Armin Ronacher,2011-01-14 00:29:37+01:00,"We do not support 2.4, not even with CGI :)",2,1,4,False,455,24,False,0
+07688d7,Ivo Danihelka,2011-01-16 13:26:34+01:00,Fixed 'schemal' doc typo.,1,1,1,False,0,29,False,0
+99be2ec,Armin Ronacher,2011-01-16 17:13:25+01:00,Flask no longer internally depends on rules being added through the add_url_rule function,3,23,1,True,456,181,False,1
+7afd49c,Dag Odenhall,2011-01-12 10:35:44+01:00,Pattern documentation for favicons,2,56,0,False,10,13,False,0
+4a45345,Dag Odenhall,2011-01-12 10:38:20+01:00,Fix typo in send_file docs,1,1,1,False,11,30,False,0
+384ad21,Dag Odenhall,2011-01-10 02:13:39+01:00,Typo in docs,1,1,1,False,12,31,False,0
+8a73097,mvantellingen,2011-01-23 19:52:27+01:00,Add unittests for the endpoint decorator,1,45,0,True,0,75,False,1
+b0ca7e5,mvantellingen,2011-01-23 13:31:02+01:00,Implement the endpoint decorator. This allows you to easily map views to endpoints when using the werkzeug routing.,3,46,0,False,1,68,False,0
+785e94b,Armin Ronacher,2011-01-24 13:50:14+01:00,Added changelog entry and entry into authors file,2,4,0,False,457,71,False,0
+4228d72,Armin Ronacher,2011-01-24 13:51:06+01:00,No reference for favicon,1,0,2,False,458,1,False,0
+94f90bc,fmw,2011-02-04 13:01:13+01:00,updated docs on FastCGI deployment with Lighty,1,27,14,False,0,4,False,0
+0bf777e,Armin Ronacher,2011-02-05 17:41:02+01:00,"Do not use Date, use Last-Modified. This fixes #164",2,4,6,False,459,95,True,0
+6562f2e,Armin Ronacher,2011-02-06 11:56:55+01:00,Fixed line numbers for flask pdf,1,1,1,False,460,5,False,0
+8ed051d,Armin Ronacher,2011-02-10 21:43:13+01:00,Fixed a terrible wrong part in the module documentation,1,10,7,False,461,13,False,0
+09a06ab,Jerry Baker,2010-11-03 07:38:48-04:00,Updated 'declarative' link in docs/patterns/sqlalchemy.rst,1,1,1,False,0,8,False,0
+1643e5c,Sean Reifschneider,2011-02-06 14:14:51-07:00,Fixing a word usage issue in docs.,1,1,1,False,0,47,True,0
+b49de85,Baiju M,2011-02-20 10:50:38+05:30,Link to issue tracker,1,1,0,False,0,5,False,0
+00c5b7a,Armin Ronacher,2011-02-21 21:56:37+01:00,added create_jinja_loader,3,23,1,True,462,189,False,1
+4141afa,matt swanson,2011-03-13 15:32:19-09:00,fixing cross-reference links on API doc page,1,10,10,False,0,32,False,0
+6bdde49,matt swanson,2011-03-13 15:47:14-09:00,fixing cross-referenced links on testing page,1,2,2,True,1,17,False,0
+4046d3b,matt swanson,2011-03-13 15:47:40-09:00,fixing cross-referenced links on fileupload patterns page,1,4,4,False,2,8,False,0
+15ae224,matt swanson,2011-03-13 15:47:57-09:00,fixing cross-referenced links on quickstart page,1,3,3,False,3,40,False,0
+5764f3a,matt swanson,2011-03-13 15:48:19-09:00,fixing cross-referenced links on jquery patterns page,1,1,1,False,4,11,False,0
+da00160,Sam Anderson,2011-03-13 19:26:40-04:00,Fixed some small typos in the documentation.,5,8,8,False,0,47,False,0
+b3fc9eb,mvantellingen,2011-03-11 15:33:35+01:00,Open the session after the request context is pushed on the stack instead of in the constructor. This allows you to access the request context in a custom open_session method.,1,8,3,False,2,8,False,0
+5cc40f4,Aaron Kavlie,2011-03-14 10:36:33-04:00,silent option added to 'from_pyfile' to mirror 'from_envvar'.,1,8,3,False,0,4,False,0
+fa98177,Aaron Kavlie,2011-03-14 10:41:22-04:00,Test passes.,2,3,1,True,1,82,False,1
+45b97d1,Armin Ronacher,2011-03-14 14:19:12-04:00,Started work on app dispatch docs,2,79,0,False,463,14,False,0
+34a4947,Armin Ronacher,2011-03-14 14:21:28-04:00,Documented some changes in config handling.,2,4,0,False,464,72,False,0
+235369f,Armin Ronacher,2011-03-14 14:21:44-04:00,Removed unnecessary import,1,0,1,False,465,7,False,0
+3deae1b,Drew Vogel,2011-03-09 12:31:39-06:00,Clarified language related to avoiding circular imports.,1,4,4,False,0,14,False,0
+04e70bd,Matt Chisholm,2011-03-14 13:00:34-04:00,Add teardown_request decorator. Fixes issue #174,4,136,4,True,0,196,True,1
+f58c989,matt swanson,2011-03-13 17:18:19-09:00,fixing some wording issues on the testing page,1,54,57,True,5,18,False,0
+fbd4886,Armin Ronacher,2011-03-14 16:13:58-04:00,Implemented flask.has_request_context(),5,48,0,True,466,201,False,1
+60de3f2,Armin Ronacher,2011-03-14 16:44:58-04:00,Updated appdispatch pattern,1,94,18,False,467,1,False,0
+c1c20ac,Matt Dawson,2011-03-14 19:23:56-04:00,Modify extensionsdev documentation.,1,82,47,False,0,14,False,0
+1a7f579,Aaron Kavlie,2011-03-14 23:32:33-04:00,Improved botched docstring wording for silent failure.,1,2,2,False,2,8,False,0
+43cf3f3,Armin Ronacher,2011-03-15 11:25:17-04:00,Improved wording,1,1,1,False,468,2,False,0
+97efffa,Armin Ronacher,2011-03-15 11:47:59-04:00,Enable deprecation warnings,1,4,0,True,469,80,False,1
+dd75cc9,Armin Ronacher,2011-03-15 12:07:32-04:00,Merge branch 'appdispatch-docs',0,159,0,False,470,0,False,0
+6758179,Aaron Kavlie,2011-03-14 23:32:33-04:00,Improved botched docstring wording for silent failure.,1,2,2,False,3,9,False,0
+fd0862c,Armin Ronacher,2011-03-15 12:20:30-04:00,Merge remote branch 'mattd/extensions-docs',0,82,47,False,471,0,False,0
+4c8c503,Armin Ronacher,2011-03-18 09:00:24+01:00,break line,1,3,1,False,472,50,False,0
+0da56d7,Armin Ronacher,2011-03-18 09:15:28+01:00,deprecated init_jinja_globals,4,88,16,True,473,233,False,1
+5910ef8,Armin Ronacher,2011-03-18 09:16:33+01:00,Lock loader creation,1,2,2,False,474,33,False,0
+1446614,Armin Ronacher,2011-03-18 09:30:56+01:00,Added deprecation warnings for modules,2,47,4,True,475,134,False,1
+a06cd0a,Armin Ronacher,2011-03-19 03:28:39+01:00,Started work on implementing blueprint based template loading,4,93,22,True,476,155,False,1
+0ecc686,Armin Ronacher,2011-04-17 19:03:06+02:00,Fixed a typo,1,1,1,False,477,34,False,0
+a2225bf,Noufal Ibrahim,2011-03-28 17:01:21+05:30,Added a note on actually starting the application,1,8,1,False,0,7,False,0
+709ecef,Rémy Roy,2011-03-30 22:58:41-04:00,Updating documentation for app.after_request decorator.,1,4,1,False,0,54,False,0
+0e4cd2e,Kanak Kshetri,2011-03-31 15:53:17-04:00,Fixed a typo that was preventing second code block from appearing in a code block,1,1,1,False,0,3,False,0
+7ed3196,Simon Sapin,2011-04-04 16:53:04+02:00,Add safe_join: returns the filename used by send_from_directory.,3,30,8,False,4,82,False,1
+3c7b5a6,Armin Ronacher,2011-04-18 16:48:40+02:00,Changelog entry,1,1,0,False,478,70,False,0
+1dd8396,streety,2011-04-18 02:49:31-07:00,Change to match headers in https://github.com/mitsuhiko/werkzeug/blob/master/werkzeug/contrib/fixers.py,1,1,1,False,0,4,False,0
+d8fcd42,Armin Ronacher,2011-04-18 23:19:59+02:00,Whitespace normalization,2,2,1,True,479,120,False,0
+e774e3a,Armin Ronacher,2011-04-18 23:20:24+02:00,Switch params and example,1,4,5,False,480,37,False,0
+a4ea315,Armin Ronacher,2011-04-25 16:01:58+02:00,Better error messages,1,3,2,False,481,55,True,0
+0171177,Armin Ronacher,2011-04-25 16:02:35+02:00,Document that None skips in query strings.  This fixes #224,1,2,1,False,482,38,True,0
+9d84a34,Aaron Kavlie,2011-04-27 14:25:34-07:00,Merge remote-tracking branch 'upstream/master' into issue_198,0,292,62,False,4,0,False,0
+c6e4d74,Aaron Kavlie,2011-04-27 14:28:07-07:00,A couple of corrections to the example fabfile.,1,5,5,False,5,3,False,0
+15c937b,Ron DuPlain,2011-05-01 16:36:51-04:00,Remove ctx.bind() from doc. It doesn't exist.,1,0,9,False,5,56,False,0
+e3d577c,Armin Ronacher,2011-05-07 15:28:05-07:00,Merge pull request #228 from akavlie/master,0,5,5,False,483,0,False,0
+74514fc,Ronny Pfannschmidt,2011-05-08 11:31:52+02:00,"the import order note was meant to be bold, not cursive",1,1,1,False,1,15,False,0
+19dfe5f,Armin Ronacher,2011-05-08 03:32:31-07:00,Merge pull request #230 from RonnyPfannschmidt/docs,0,1,1,False,484,0,False,0
+8b974eb,Ron DuPlain,2011-05-12 12:54:56-04:00,Note to use debug=False for third-party debuggers.,1,5,0,False,6,41,False,0
+57920a5,Sharoon Thomas,2011-05-17 11:41:12-04:00,Prevent pop if flashes not in session to avoid modification to session fixes #227,1,2,1,False,0,39,True,0
+ea77d5e,Ron DuPlain,2011-05-19 09:14:53-04:00,Touch up docs according to user feedback.,2,4,4,False,7,52,False,0
+41952d2,Steve Romanow,2011-05-18 18:16:48-04:00,respect request charset,1,7,1,False,0,10,False,1
+d90765b,Armin Ronacher,2011-05-24 16:29:46+02:00,Added testcase for json encoding parameter support,1,12,0,True,485,85,False,1
+2a81c8a,Armin Ronacher,2011-05-24 16:30:08+02:00,Documented change,1,2,0,False,486,71,False,0
+9c00f8b,Armin Ronacher,2011-05-24 16:31:46+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,13,17,False,487,0,False,0
+7242abc,Armin Ronacher,2011-05-24 16:34:41+02:00,Extend the logging from the dynamically set logger class.  This fixes #234,1,2,1,False,488,2,True,0
+f2f8062,Armin Ronacher,2011-05-24 07:41:27-07:00,Merge pull request #232 from sharoonthomas/master,0,2,1,False,489,0,False,0
+34e6933,Armin Ronacher,2011-05-24 16:42:06+02:00,Documented change in flashing,1,2,0,False,490,72,False,0
+e3f2dd8,Armin Ronacher,2011-05-27 15:59:11+02:00,Added a test for content length behavior,1,16,0,True,491,86,False,1
+e71a5ff,Armin Ronacher,2011-05-27 20:10:53+02:00,Started work on new request dispatching.  Unittests not yet updated,11,436,153,True,492,245,False,1
+ba6bf23,Armin Ronacher,2011-05-27 20:12:20+02:00,Updated tests,1,13,33,True,493,88,False,1
+a9fc040,Armin Ronacher,2011-05-27 20:21:41+02:00,Updated documentation to use teardown request where appropriate,4,45,40,False,494,32,False,0
+115d31d,Armin Ronacher,2011-05-27 20:29:03+02:00,More documentation updates,3,53,1,False,495,142,False,0
+b51ecd7,Armin Ronacher,2011-05-27 20:29:47+02:00,Updated examples,2,4,6,False,496,21,False,0
+086ecdb,Armin Ronacher,2011-05-28 15:11:48+02:00,Better reraising of exceptions,3,37,2,False,497,90,False,0
+673fa18,Armin Ronacher,2011-05-28 15:14:07+02:00,Merge branch 'new-request-dispatching' into blueprints,0,689,266,False,498,0,False,0
+7a08331,Armin Ronacher,2011-05-29 15:54:58+02:00,Latest iteration of the blueprint code.  Far from being done,8,304,274,True,499,240,False,1
+f7e71b5,Armin Ronacher,2011-05-29 18:55:06+02:00,Register most stuff only once,2,26,17,False,500,62,False,0
+5da1fc2,Armin Ronacher,2011-05-29 19:52:10+02:00,Started work on URL value preprocessors,2,81,1,False,501,64,False,1
+4d6cd1a,Armin Ronacher,2011-05-29 19:56:16+02:00,URL building should work in theory,2,15,0,False,502,104,False,0
+db28217,Armin Ronacher,2011-05-29 20:05:39+02:00,"Fixed a bug, view_args not values",2,2,1,False,503,79,True,0
+8017feb,Simon Sapin,2011-05-30 15:06:32+02:00,Don't fail for unicode filenames with send_file(add_etags=True),1,4,1,False,5,42,False,0
+9beee51,Simon Sapin,2011-05-30 21:32:01+02:00,Clarify in docs that the SERVER_NAME config can also take a port number.,1,3,2,False,6,16,False,0
+c7ff139,Ron DuPlain,2011-05-30 12:45:07-07:00,Merge pull request #238 from SimonSapin/doc-SERVER_NAME-fix,0,3,2,False,8,0,False,0
+0baa480,Simon Sapin,2011-06-02 23:29:31+02:00,Merge branch 'master' of https://github.com/mitsuhiko/flask,0,3,2,False,7,0,False,0
+aaa24fc,Armin Ronacher,2011-06-05 09:12:41+02:00,Merge branch 'master' into blueprints,0,3,2,False,504,0,False,0
+f5ec995,Armin Ronacher,2011-06-05 10:27:15+02:00,Added blueprint specific error handling,4,182,12,True,505,232,True,1
+1f31ec4,Armin Ronacher,2011-06-05 10:32:00+02:00,Added documentation in update document for new error handling,2,36,0,False,506,78,True,0
+cb604e3,Ron DuPlain,2011-06-05 04:38:24-04:00,Approve Frozen-Flask.,1,11,0,False,9,12,False,0
+6dae36f,Armin Ronacher,2011-06-05 13:19:28+02:00,Started work on an upgrade script for blueprints,2,178,4,False,507,43,False,0
+5e91b0c,Armin Ronacher,2011-06-05 13:52:40+02:00,Import and some usage rewriting.,1,65,1,False,508,1,False,1
+479e242,Armin Ronacher,2011-06-05 13:53:40+02:00,"Direct rewrites are unnecessary, constructor calls are enough",1,2,3,False,509,2,False,0
+6d072f0,Armin Ronacher,2011-06-05 14:31:17+02:00,Better control over template rendering calls,1,100,17,False,510,3,False,0
+670d2bc,Armin Ronacher,2011-06-05 14:31:33+02:00,Added test project I use for testing,2,31,0,True,511,0,False,0
+cbfacd8,Armin Ronacher,2011-06-05 14:32:33+02:00,Added disclaimer,1,5,0,False,512,4,False,0
+a05f470,Armin Ronacher,2011-06-05 14:33:29+02:00,Merge branch 'master' into blueprints,0,11,0,False,513,0,False,0
+10104e9,Armin Ronacher,2011-06-05 14:37:33+02:00,app.modules -> app.blueprints,1,2,1,False,514,5,False,0
+17d1ade,Armin Ronacher,2011-06-05 14:37:57+02:00,Alternative names for app,1,1,1,False,515,6,False,1
+aa863ef,Armin Ronacher,2011-06-05 16:00:19+02:00,Don't scan the whole file contents for template detection,1,9,11,False,516,7,False,0
+9770054,Armin Ronacher,2011-06-05 16:11:17+02:00,Started documenting the upgrade script,2,37,2,False,517,21,False,0
+6094c85,Armin Ronacher,2011-06-05 16:16:13+02:00,Usage for the script,1,1,1,False,518,9,False,0
+99bb902,Armin Ronacher,2011-06-05 16:21:31+02:00,Error handler deprecation,2,12,3,True,519,11,True,0
+60bd620,Armin Ronacher,2011-06-05 16:22:44+02:00,Warning about deprecation warnings not showing,1,4,0,False,520,14,False,0
+207a790,Armin Ronacher,2011-06-05 16:26:18+02:00,Note for windows users on the upgrade script,1,7,0,False,521,15,False,0
+c9cd608,Armin Ronacher,2011-06-05 16:33:54+02:00,More upgrade notes for blueprints,1,37,0,False,522,16,False,0
+b4ffa4d,Armin Ronacher,2011-06-06 10:10:10+02:00,Allow name to be specified as the first parameter but with an explict name.,2,5,1,True,523,13,False,0
+bfd6776,Armin Ronacher,2011-06-07 15:32:44+02:00,Started documentation for blueprints,4,94,30,True,524,24,False,1
+311c244,Ron DuPlain,2011-06-07 20:45:26-04:00,Approve Flask-Login.,1,11,0,False,10,13,False,0
+3b313b1,Armin Ronacher,2011-06-08 14:02:14+02:00,Merge branch 'master' into blueprints,0,11,0,False,525,0,False,0
+2647bec,Armin Ronacher,2011-06-08 16:22:17+02:00,Added a minimal blueprint example,1,19,0,False,526,1,False,0
+20bf8ed,Ron DuPlain,2011-06-07 21:55:07-04:00,Rename teardown example to avoid confusion.,1,5,4,False,11,1,False,0
+0313c8b,Ron DuPlain,2011-06-08 08:20:42-04:00,Expand documentation on blueprints.,1,35,26,False,12,2,False,0
+3d6e3e4,Ron DuPlain,2011-06-08 10:59:32-04:00,Replace 'module' with 'blueprint' in docstrings.,1,20,20,False,13,5,False,0
+5127b8b,Merlin,2011-06-10 01:38:26-07:00,Added initial uwsgi deployment documentation for nginx; updated nginx URL in fastcgi deployment docs; added uwsgi to deployment index,3,65,1,False,1,6,False,0
+207006f,Ron DuPlain,2011-06-10 12:15:50-04:00,Touch up and integrate docs on deploying Flask.,6,145,123,False,14,27,False,0
+87234fb,Kenneth Reitz,2011-06-15 23:31:48-07:00,fixed typo,1,1,1,False,1,43,False,0
+65f9bc7,Ron DuPlain,2011-06-16 10:28:51-04:00,"Touch up (tiny) doc as requested by emiel, #244.",1,1,1,False,15,3,False,0
+59a92eb,Armin Ronacher,2011-06-16 23:52:50+02:00,Updated blueprint documentation,1,89,1,False,527,3,False,0
+abe1378,Armin Ronacher,2011-06-16 23:55:49+02:00,Chnaged a bunch of behavior in blueprints for it to be more flexible. Improved backwards compat.,6,50,54,True,528,239,False,1
+62d91d6,Armin Ronacher,2011-06-17 02:45:57+02:00,More documentation updates,2,33,2,False,529,72,False,0
+dbfa04e,Armin Ronacher,2011-06-17 03:29:31+02:00,Removed old module documentation and added some new for blueprints.,2,23,181,False,530,21,False,0
+e17e74d,Armin Ronacher,2011-06-17 03:29:40+02:00,Started work on testcases for blueprints,2,36,3,True,531,99,False,1
+37fab78,Armin Ronacher,2011-06-17 03:39:49+02:00,Added a migrated moduleapp as blueprint app,9,65,3,True,532,93,False,1
+0fcbe0a,Armin Ronacher,2011-06-17 03:42:11+02:00,render_template calls no longer need changing for blueprints.  They need new paths though :(,1,6,69,False,533,12,False,0
+5ca333e,Armin Ronacher,2011-06-17 03:42:49+02:00,Merge branch 'blueprints' of github.com:mitsuhiko/flask into blueprints,0,62,52,False,534,0,False,0
+dbb9a2e,Armin Ronacher,2011-06-17 03:45:19+02:00,Added note on templates not being updated,1,8,1,False,535,17,False,0
+8617505,Armin Ronacher,2011-06-17 20:27:25+02:00,More docstrings for blueprints.,4,40,11,False,536,92,False,0
+d62e277,Armin Ronacher,2011-06-17 21:33:31+02:00,Added pattern for url processors because the API documentation itself might not reveal much.,2,127,0,False,537,15,False,0
+7e55b50,Armin Ronacher,2011-06-17 21:53:11+02:00,Mention the TESTING flag in the docs,2,23,2,True,538,25,False,0
+d38c61f,Armin Ronacher,2011-06-17 21:58:03+02:00,More modules -> blueprints,2,8,8,False,539,22,False,0
+04f2bbc,Armin Ronacher,2011-06-20 08:27:23+02:00,Updated JSON docs,1,7,0,False,540,9,False,0
+3add9c5,Armin Ronacher,2011-06-20 08:44:02+02:00,Merge branch 'master' into blueprints,0,205,112,False,541,0,False,0
+e6b9f50,Peter Manser,2011-06-20 23:51:30+02:00,Improving documentation for loading jQuery. Now using Google CDN with fallback to local jQuery.,1,7,7,False,0,12,False,0
+c40937e,wilsaj,2011-06-21 10:05:26-05:00,"Bug fix in the documentation for Deploying with Fabric: as of Fabric 1.0, in the local() function capture=False by default, so it must be explicitly set to capture=True so it returns a python string (http://docs.fabfile.org/en/1.0.1/api/core/operations.html#fabric.operations.local)",1,1,1,False,0,4,False,0
+63a3cea,Ron DuPlain,2011-06-21 08:12:44-07:00,Merge pull request #250 from wilsaj/master,0,1,1,False,16,0,False,0
+239d9cc,Ron DuPlain,2011-06-23 08:42:27-04:00,Remove extreview .rst in favor of website listing.,3,0,287,False,17,26,False,0
+46ecc57,Armin Ronacher,2011-06-24 07:30:56-07:00,Merge pull request #237 from SimonSapin/master,0,4,1,False,542,0,False,0
+26e748c,Armin Ronacher,2011-06-25 12:24:38+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,12,296,False,543,0,False,0
+0e98a08,Armin Ronacher,2011-06-25 12:26:07+02:00,Provide ways to override the url rule,1,7,1,False,544,69,False,0
+2d946b9,Armin Ronacher,2011-06-25 12:26:13+02:00,Merge branch 'master' into blueprints,0,19,297,False,545,0,False,0
+8e928a2,Ron DuPlain,2011-06-25 14:09:37-04:00,"Document Werkzeug's run_simple for dispatch, #225.",2,18,0,False,18,6,False,0
+ab6bac1,Armin Ronacher,2011-06-26 21:34:27+02:00,Made it theoretically possible to hook into request matching,1,12,6,False,546,12,False,0
+3d14654,Armin Ronacher,2011-06-27 00:31:24+02:00,Added release script,4,144,4,False,547,104,False,1
+bffe97b,Armin Ronacher,2011-06-27 00:34:15+02:00,Added version bumping,1,12,0,False,548,1,False,0
+8232aae,Armin Ronacher,2011-06-27 00:35:38+02:00,Merge branch 'master' into blueprints,0,18,0,False,549,0,False,0
+874079b,Armin Ronacher,2011-06-27 00:45:31+02:00,It's still dev :),2,2,2,False,550,35,False,0
+85efa3f,Armin Ronacher,2011-06-27 01:04:18+02:00,Updated upgrade script to no longer change url_for that don't need to be changed,3,59,18,True,551,18,False,0
+12761bd,Jeffrey Finkelstein,2011-06-26 21:43:48-04:00,fixed pronoun gender in documentation,8,15,15,False,0,122,False,0
+c5340b1,Armin Ronacher,2011-06-26 22:58:10-07:00,Merge pull request #257 from jfinkels/master,0,15,15,False,552,0,False,0
+1c47d8a,Simon Sapin,2011-06-27 08:21:09+02:00,Fix a link in the changelog.,1,1,1,False,8,76,False,0
+ea7a172,Armin Ronacher,2011-06-27 09:20:50+02:00,Test that dotted names work.  This fixes #258,2,26,1,True,553,106,True,1
+1e75775,Armin Ronacher,2011-06-27 09:30:27+02:00,Expanded url_for docstring for blueprints,1,7,1,False,554,45,False,0
+4e47ea9,Armin Ronacher,2011-06-27 09:30:39+02:00,Merge branch 'master' into blueprints,0,15,15,False,555,0,False,0
+ccd5ced,Armin Ronacher,2011-06-27 09:40:45+02:00,Chop of ports for session cookies.  This fixes #253,2,16,1,True,556,165,True,1
+1c8097b,Armin Ronacher,2011-06-27 09:43:51+02:00,Updated Python 3 section,1,11,16,False,557,17,False,0
+7e6c70a,Ron DuPlain,2011-06-27 09:23:31-04:00,Add teardown request decorators to blueprints.,1,20,0,False,19,9,False,0
+3cecdb3,Ron DuPlain,2011-06-27 15:59:22-07:00,Merge pull request #259 from SimonSapin/docs-fix,0,1,1,False,20,0,False,0
+dcf2198,Armin Ronacher,2011-06-28 12:45:49+02:00,Added class based views,3,147,3,True,558,167,False,1
+775caf7,Armin Ronacher,2011-06-28 14:24:37+02:00,Improved cbv and added tests,1,15,5,False,559,1,False,0
+b36d7b3,Armin Ronacher,2011-06-28 14:24:54+02:00,Added class based view documentation,4,192,0,True,560,153,False,1
+81433ce,Armin Ronacher,2011-06-28 14:26:12+02:00,Added changelog entry,1,1,0,False,561,77,False,0
+b62d76a,Armin Ronacher,2011-06-28 14:28:49+02:00,Merge branch 'blueprints' of github.com:mitsuhiko/flask into blueprints,0,20,0,False,562,0,False,0
+d3b0edb,Armin Ronacher,2011-06-28 14:30:21+02:00,Merge branch 'master' into blueprints,0,1,1,False,563,0,False,0
+22d468e,Armin Ronacher,2011-06-28 14:34:07+02:00,Less annoying gender neutral forms,8,12,12,False,564,124,False,0
+97c54fd,Armin Ronacher,2011-06-28 14:36:49+02:00,Correct release date,1,1,1,False,565,78,False,0
+fb1482d,Armin Ronacher,2011-06-28 14:36:52+02:00,Bump version number to 0.7,2,2,2,False,566,37,False,0
+b64fa73,Armin Ronacher,2011-06-28 14:37:02+02:00,HEAD is 0.8-dev,2,2,2,False,567,39,False,0
+62e7f5c,Armin Ronacher,2011-06-28 14:45:11+02:00,Better uploads,1,3,3,False,568,14,False,0
+0ff7fe2,Simon Sapin,2011-06-28 06:14:39-07:00,Typo fix in code samples for Pluggable Views doc.,1,3,3,False,9,1,False,0
+ee001e1,Simon Sapin,2011-06-28 06:25:52-07:00,Add a link to pluggable views docs in the changelog.,1,1,1,False,10,79,False,0
+5afeac0,Armin Ronacher,2011-06-28 16:06:51+02:00,Fixed release script :(,1,1,1,False,569,2,True,0
+d0821ed,Armin Ronacher,2011-06-28 16:08:19+02:00,Fixed link to the upgrade script.  github changed links apparently,1,1,1,False,570,18,False,0
+284025f,Armin Ronacher,2011-06-28 07:09:03-07:00,Merge pull request #263 from SimonSapin/patch-2,0,1,1,False,571,0,False,0
+eb6549d,Armin Ronacher,2011-06-28 07:09:21-07:00,Merge pull request #262 from SimonSapin/patch-1,0,3,3,False,572,0,False,0
+e2fed6c,Armin Ronacher,2011-06-28 16:11:01+02:00,Fixed another typo,1,1,1,False,573,6,False,0
+57d9a2a,Ron DuPlain,2011-06-28 12:00:01-04:00,"Import with statement in helpers.py, #264.",1,2,0,False,21,46,False,0
+5aabc40,Armin Ronacher,2011-06-28 23:36:39+02:00,Added changelog entry,1,7,0,False,574,80,False,0
+7d4c784,Luit van Drongelen,2011-06-29 01:06:03-07:00,Missed the -w option in uWSGI deployment docs.,1,1,1,False,0,2,False,0
+c26a6dd,Armin Ronacher,2011-06-29 15:36:02+02:00,Admin -> Backend,1,1,1,False,575,4,False,0
+a101cfc,Armin Ronacher,2011-06-29 18:31:48+02:00,Worked around a werkzeug bug with redirects,3,22,0,True,576,251,True,1
+510823c,Armin Ronacher,2011-06-28 23:37:03+02:00,Bumped version number for this branch to 0.7.1,2,2,2,False,577,41,False,0
+21d4a05,Armin Ronacher,2011-06-29 18:35:11+02:00,Fixed a bug in the release script,1,1,1,False,578,3,True,1
+7e1ebae,Armin Ronacher,2011-06-29 18:37:08+02:00,Another fix for the script,1,2,2,False,579,4,True,0
+c6dbcd5,Hadley Rich,2011-06-30 22:44:28+12:00,Trivial fix for PathDispatcher example usage,1,1,1,False,0,5,False,0
+8ba6673,Armin Ronacher,2011-07-01 00:50:18+02:00,Fixed a changelog entry,1,5,4,False,580,19,False,0
+0fb2e4c,Armin Ronacher,2011-07-01 00:52:06+02:00,More invalid doc fixing,1,6,4,False,581,20,False,0
+1537266,Armin Ronacher,2011-07-01 00:56:06+02:00,Removed leftover from no longer supported blueprint template loading code.,1,0,2,False,582,13,False,0
+bd473c1,Armin Ronacher,2011-07-06 10:16:56+02:00,Fixed an issue that broke url processors for blueprints.  Added testcases,2,60,2,True,583,109,True,1
+343d8a9,Armin Ronacher,2011-07-06 10:18:03+02:00,Added changelog entry,1,8,0,False,584,82,False,0
+515e946,Armin Ronacher,2011-07-06 10:21:23+02:00,master is 0.8-dev,2,2,2,False,585,43,False,0
+f55d614,Armin Ronacher,2011-07-06 01:25:40-07:00,Merge pull request #269 from hadleyrich/master,0,1,1,False,586,0,False,0
+805276a,Armin Ronacher,2011-07-06 10:25:52+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,1,1,False,587,0,False,0
+1c05f47,Armin Ronacher,2011-07-06 10:26:59+02:00,Forgot to cherry-pick the release date for 0.7.1 in master,1,1,1,False,588,83,False,0
+de3b6ab,Armin Ronacher,2011-07-06 11:33:02+02:00,Fixed a broken sentence about blueprints.,1,2,1,False,589,7,False,0
+d63fb81,Bastian Hoyer,2011-07-06 16:07:05+02:00,small error in tutorial,1,1,1,False,0,5,False,0
+1a61b12,Armin Ronacher,2011-07-07 11:26:53+02:00,Added a row for Flask 0.8 to the changelog,1,5,0,False,590,84,False,0
+0fccfe7,Armin Ronacher,2011-07-07 11:27:22+02:00,Refactored session interface,6,59,49,False,591,237,False,1
+10c99e9,Armin Ronacher,2011-07-07 12:25:25+02:00,Added missing sessions module,1,168,0,False,592,0,False,0
+5cbfbd2,Armin Ronacher,2011-07-07 12:29:58+02:00,Documented a change in the session system,1,1,0,False,593,86,False,0
+7290981,Armin Ronacher,2011-07-07 12:31:57+02:00,More docstrings for the session mixin,1,7,0,False,594,1,False,0
+10f8dc1,Armin Ronacher,2011-07-07 13:11:32+02:00,More doc updates,1,3,1,False,595,2,False,0
+f29ec35,Armin Ronacher,2011-07-07 13:14:15+02:00,Backwards compatibility import,2,13,0,False,596,44,False,0
+20371b8,Armin Ronacher,2011-07-07 04:21:39-07:00,Merge pull request #271 from dafire/master,0,1,1,False,597,0,False,0
+deb513c,Armin Ronacher,2011-07-08 14:38:49+02:00,"The session interface is new in 0.8, not 0.7",2,2,2,False,598,44,False,0
+585bf02,Armin Ronacher,2011-07-08 19:20:40+02:00,Better session logic.,1,7,6,False,599,4,False,0
+d90b1f1,Armin Ronacher,2011-07-08 19:21:50+02:00,"Backout last change, save_cookie by itself does that",1,6,7,False,600,5,False,0
+ebb65b8,Armin Ronacher,2011-07-10 13:33:52+02:00,Removed an unnecessary import.,1,1,1,False,601,74,False,0
+99c2def,Armin Ronacher,2011-07-10 13:34:21+02:00,Added an example of how to postprocess requests in the testing docs.,1,14,0,True,602,20,False,0
+c8663e8,Armin Ronacher,2011-07-10 13:35:26+02:00,Fixed a typo in the docs.,1,1,1,True,603,21,False,0
+441c8a5,ThomasWaldmann,2011-07-10 09:25:08-07:00,fixed typo,1,1,1,False,0,1,False,0
+e140bad,ThomasWaldmann,2011-07-10 09:28:26-07:00,fixed typo,1,1,1,False,1,2,False,0
+c246074,Armin Ronacher,2011-07-10 11:20:39-07:00,Merge pull request #273 from ThomasWaldmann/patch-1,0,1,1,False,604,0,False,0
+76c8bb5,Armin Ronacher,2011-07-10 11:21:09-07:00,Merge pull request #274 from ThomasWaldmann/patch-2,0,1,1,False,605,0,False,0
+fd67963,Jesse Dubay,2011-07-11 15:25:37-07:00,typo fix: flask -> flag,1,1,1,False,0,75,False,0
+1a249e3,consigliere,2011-07-11 15:28:11-07:00,Corrected decorators to remove duplicate teardown_request() and add after_request(),1,1,1,False,0,6,False,0
+ac2915d,Armin Ronacher,2011-07-11 15:32:55-07:00,Merge pull request #276 from consigliere/patch-1,0,1,1,False,606,0,False,0
+eaba852,Armin Ronacher,2011-07-11 17:41:16-07:00,Merge pull request #275 from vreon/patch-1,0,1,1,False,607,0,False,0
+7dcf6cb,Michał Bartoszkiewicz,2011-07-12 21:51:53+02:00,Don't use deprecated flask.session in flask.ctx.,1,0,1,False,0,14,False,0
+2d78a33,Armin Ronacher,2011-07-12 13:54:55-07:00,Merge pull request #277 from embe/master,0,0,1,False,608,0,False,0
+9d899cd,Armin Ronacher,2011-07-13 14:04:23+02:00,Fixed a typo.  This closes #278,1,1,1,False,609,76,False,0
+f8b9f4d,Armin Ronacher,2011-07-13 14:04:42+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,2,3,False,610,0,False,0
+3b31df8,Armin Ronacher,2011-07-14 14:18:42+02:00,View functions can opt out of the default OPTIONS implementation,3,32,4,True,611,264,False,1
+76796c3,Armin Ronacher,2011-07-14 14:25:14+02:00,Documented view function options,2,42,0,False,612,120,False,1
+6ca321c,Armin Ronacher,2011-07-14 14:25:50+02:00,Added a versionadded,1,3,0,False,613,43,False,0
+2866ccd,Armin Ronacher,2011-07-15 18:03:48+02:00,Switch to explicit Werkzeug imports,7,17,10,True,614,181,False,0
+8d2daea,Felix Hummel,2011-07-14 21:18:53+02:00,be consistent with app.config['UPLOAD_FOLDER'],1,3,2,False,0,10,False,0
+c9a2ad2,Armin Ronacher,2011-07-16 01:16:03+02:00,Fixed a bug in list_templates,6,23,5,True,615,206,True,1
+13cddba,Ustun Ozgur,2011-07-18 06:49:53-07:00,Typo: developped -> developed,1,1,2,False,0,9,False,0
+85c496a,Armin Ronacher,2011-07-18 07:04:32-07:00,Merge pull request #281 from ustun/patch-1,0,1,2,False,616,0,False,0
+343e678,Armin Ronacher,2011-07-18 23:06:15+02:00,Fixed a typo in a docstring,1,1,1,False,617,80,False,0
+290925e,Dan Callahan,2011-07-19 16:42:11-05:00,Minor documentation typo / grammar fixes,2,2,2,False,0,49,False,0
+e8e2e93,Armin Ronacher,2011-07-19 16:20:28-07:00,Merge pull request #282 from callahad/master,0,2,2,False,618,0,False,0
+d5cfcfe,Simon Sapin,2011-07-23 11:13:30-07:00,Intersphinx link fixes.,1,4,3,False,11,81,True,0
+34c4709,Ron DuPlain,2011-07-23 11:15:01-07:00,Merge pull request #284 from SimonSapin/patch-2,0,4,3,False,22,0,False,0
+c240a1f,Ron DuPlain,2011-07-26 16:32:36-04:00,Add code organization help to tutorial doc.,1,16,0,False,23,7,False,0
+4d2c818,Armin Ronacher,2011-07-27 22:34:18+02:00,Updated docs for streaming,2,71,0,False,619,16,False,0
+79aa4ac,Armin Ronacher,2011-07-27 22:34:34+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,23,7,False,620,0,False,0
+029eebe,Armin Ronacher,2011-07-27 22:34:56+02:00,No need for the directive here.,1,2,6,False,621,1,False,0
+a7b85c9,Kenneth Reitz,2011-07-29 09:54:50-03:00,Consistent quotes,1,1,1,False,2,47,False,0
+b34b086,Armin Ronacher,2011-07-29 05:55:50-07:00,Merge pull request #288 from kennethreitz/patch-1,0,1,1,False,622,0,False,0
+153d727,Armin Ronacher,2011-07-30 02:07:31+02:00,Fixed the docs for the request object.  They were incomplete,1,16,14,False,623,44,False,0
+eba2f70,Armin Ronacher,2011-07-30 02:11:30+02:00,Clarified a sentence that no longer made sense with the new docs on request objects.,1,4,0,False,624,14,False,0
+c726e5f,Ron DuPlain,2011-07-30 11:02:36-04:00,"Fix lighttpd config, from giskard on #pocoo.",1,1,1,False,24,7,False,0
+fafcc02,Armin Ronacher,2011-08-04 16:44:42+02:00,Added a testcase for 404 errors caused by the routing system,1,12,0,True,625,102,True,1
+a070b4f,Armin Ronacher,2011-08-04 16:46:10+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,1,1,False,626,0,False,0
+5304a15,Brandon Stafford,2011-08-04 22:31:11-03:00,Add runserver.py filename to match earlier section of example,1,1,0,False,0,17,False,0
+c40a734,Ron DuPlain,2011-08-04 18:34:31-07:00,Merge pull request #293 from rascalmicro/master,0,1,0,False,25,0,False,0
+7155f11,Armin Ronacher,2011-08-05 12:35:41+02:00,Added HTTP exception trapping.  This should fix #294,4,86,8,True,627,292,True,1
+a0fd8fc,Armin Ronacher,2011-08-05 12:35:56+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,1,0,False,628,0,False,0
+afe5d3c,Armin Ronacher,2011-08-05 12:37:57+02:00,Added a missing versionadded,1,2,0,False,629,83,False,0
+a69b437,Armin Ronacher,2011-08-05 12:40:44+02:00,Cleanup for the json property,1,2,5,False,630,15,False,1
+5f367e8,Brandon Stafford,2011-08-05 11:12:21-03:00,Fix typos.,1,4,4,False,1,8,False,0
+a950f93,Armin Ronacher,2011-08-05 07:16:28-07:00,Merge pull request #297 from rascalmicro/master,0,4,4,False,631,0,False,0
+2e022cb,Armin Ronacher,2011-08-05 16:43:42+02:00,Added debughelpers.  Flask will now tell you if you forget enctype,3,65,0,False,632,106,True,1
+5e336f9,Armin Ronacher,2011-08-05 16:46:48+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,4,4,False,633,0,False,0
+17a836d,Armin Ronacher,2011-08-05 16:47:12+02:00,Better wording,1,5,5,False,634,1,False,0
+23c1dd8,Armin Ronacher,2011-08-05 16:50:02+02:00,Wording fail,1,2,2,False,635,2,False,0
+3400b78,Armin Ronacher,2011-08-05 16:51:45+02:00,Only provide that monkeypatch if all files are missing,1,1,1,False,636,17,False,0
+f3db68c,Armin Ronacher,2011-08-05 16:56:43+02:00,Added testcase for the debug behavior and explicit encoding,2,21,1,True,637,107,True,1
+ac99cd3,Armin Ronacher,2011-08-05 21:54:12+02:00,Better internal method name,2,3,3,False,638,22,False,0
+5ca17c8,Armin Ronacher,2011-08-07 01:51:02+02:00,Added a missing colon,1,1,1,False,639,5,False,0
+5500986,Armin Ronacher,2011-08-07 02:30:34+02:00,Flask in debug mode will now complain if views are attached after the first view was handled.,3,60,0,True,640,280,True,1
+02a1317,Armin Ronacher,2011-08-07 12:43:38+02:00,Added the ability to trigger functions before the first request to the application,4,74,2,True,641,294,False,1
+ae00f6d,Armin Ronacher,2011-08-07 14:15:33+02:00,Tweaked autodoc to skip :internal: methods.,3,21,3,False,642,107,False,0
+13005d7,Armin Ronacher,2011-08-07 15:23:57+02:00,Improved cookie documentation,1,32,5,False,643,48,False,0
+5b16532,Armin Ronacher,2011-08-07 16:21:58+02:00,Extended quickstart docs for the headers,1,44,0,False,644,49,False,0
+505cd66,Armin Ronacher,2011-08-08 01:26:39+02:00,Hopefully fixed release script date parsing thingy.  This fixes #299,1,3,2,False,645,5,True,0
+acac64e,Armin Ronacher,2011-08-08 21:46:53+02:00,Don't only catch BadRequest key errors but all bad request errors.,3,13,11,True,646,213,True,1
+ce70131,Armin Ronacher,2011-08-08 21:47:26+02:00,If JSON parsing fails it now issues a BadRequest exception.,4,36,4,True,647,242,True,1
+6847329,Armin Ronacher,2011-08-09 14:51:06+02:00,Flask will now give you an error in debug mode if a post request caused a redirect by the routing system.,3,68,2,True,648,202,True,1
+92c7bdd,Armin Ronacher,2011-08-09 15:16:41+02:00,Documented Request.headers,1,4,0,False,649,45,False,0
+6387661,Armin Ronacher,2011-08-09 16:16:04+02:00,Removed second mention of json.  This fixes #290,2,3,7,False,650,66,True,0
+153ecbc,Armin Ronacher,2011-08-10 13:34:58+02:00,Implemented instance paths,3,94,8,True,651,293,False,1
+187cb80,Armin Ronacher,2011-08-10 13:55:57+02:00,Documented instance root,4,78,3,False,652,254,False,0
+9af7554,Armin Ronacher,2011-08-10 13:57:30+02:00,Mention default locations for instance folders,1,12,1,False,653,21,False,0
+0520425,Armin Ronacher,2011-08-10 14:00:57+02:00,Fixed a typo,1,1,1,False,654,22,False,0
+175d43b,Armin Ronacher,2011-08-10 17:46:20+02:00,Instance paths are now moved into virtualenv/share/appname-instance if installed,3,93,9,True,655,252,False,1
+e328eba,Armin Ronacher,2011-08-10 17:51:24+02:00,Corrected prefix detection,2,5,3,True,656,204,True,1
+74f4af5,Armin Ronacher,2011-08-10 17:51:49+02:00,Added comments for two branches in the instance detection,1,2,0,False,657,93,False,0
+fb1a673,Armin Ronacher,2011-08-10 18:00:16+02:00,Leave eggs when finding the instance path,2,22,1,True,658,207,False,1
+b3aaf6d,Armin Ronacher,2011-08-10 23:19:33+02:00,Refactored package finding,3,46,33,True,659,260,False,1
+c3844d1,Armin Ronacher,2011-08-10 23:21:43+02:00,Rename _get_package_path to get_root_path to avoid confusion,1,7,3,False,660,52,False,0
+1d6f86b,Armin Ronacher,2011-08-10 23:25:33+02:00,Updated docstring,1,10,4,False,661,53,False,0
+eb9a14e,Armin Ronacher,2011-08-10 23:40:53+02:00,Split up a test into two,1,9,7,True,662,115,False,1
+45d963d,Armin Ronacher,2011-08-10 23:50:43+02:00,The session interface is new in 0.8 not 0.7,1,1,1,False,663,96,False,0
+77492f8,Alexis Metaireau,2011-08-13 01:22:10+03:00,typo,1,1,1,False,0,8,False,0
+713ced6,Priit Laes,2011-08-17 08:38:34+03:00,Improve configuration docs a bit,1,20,18,False,1,23,False,0
+b209cd9,Ron DuPlain,2011-08-17 06:05:57-07:00,Merge pull request #304 from plaes/config-docs,0,20,18,False,26,0,False,0
+1bca65d,Armin Ronacher,2011-08-24 15:57:32-07:00,Merge pull request #267 from LuitvD/patch-1,0,1,1,False,664,0,False,0
+68ec5a3,Pedro Algarvio,2011-08-25 11:46:05+01:00,Allow passing the endpoint to the route decorators on Flask's `application` and `blueprints`.,3,64,2,True,2,225,False,0
+04e87a9,Pedro Algarvio,2011-08-25 12:01:41+01:00,Add endpoint parameter documentation to the route decorator.,1,3,0,False,3,98,False,1
+c844d02,Armin Ronacher,2011-08-25 12:13:55+01:00,Added the APPLICATION_ROOT configuration variable which is used by session backends.,5,43,3,True,665,342,False,1
+a5da2c9,Armin Ronacher,2011-08-25 15:18:39+01:00,Implemented flask.testing.TestClient.session_transaction for quick session modifications in test environments.,5,112,4,True,666,367,False,1
+f0c089f,Armin Ronacher,2011-08-25 15:19:13+01:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,21,19,False,667,0,False,0
+001a512,Armin Ronacher,2011-08-25 15:20:40+01:00,Refactored tests to use a different subclass,1,19,15,True,668,119,False,1
+f051939,Armin Ronacher,2011-08-25 15:24:10+01:00,"Test that we're not leaking a request context in the testsuite, fixed a leak",1,25,17,True,669,120,True,1
+311ac0f,Armin Ronacher,2011-08-25 15:33:03+01:00,Ensure that nobody can nest test client invocations,1,2,0,True,670,6,False,0
+1ea3d4e,Armin Ronacher,2011-08-25 16:13:43+01:00,Updated documentation regarding the session transactions,1,32,0,True,671,22,False,0
+03a71e0,Pedro Algarvio,2011-08-25 17:26:57+01:00,Deny dot's in blueprint endpoints. Add tests for that too.,2,53,0,True,4,134,False,0
+e853a0f,Armin Ronacher,2011-08-25 20:47:50+01:00,The test client and test_request_context are now both using the same logic internally for creating the environ.  Also they use APPLICATION_ROOT now.,5,38,29,True,672,376,False,1
+8dbd71e,Armin Ronacher,2011-08-25 20:48:38+01:00,Added a testcase where SERVER_NAME and APPLICATION_ROOT are not set,1,13,0,True,673,123,False,1
+485a6c3,Armin Ronacher,2011-08-25 20:49:53+01:00,Moved testcase for test client context binding to the TestToolsTestCase,1,30,30,True,674,124,False,1
+d3ca551,Armin Ronacher,2011-08-25 20:56:43+01:00,Updated the docs and examples to non-failing teardown handlers,5,24,5,False,675,55,False,0
+a43f73c,Daniel Neuhäuser,2011-08-26 10:13:54+03:00,s/Ify ou/If you/ typo,1,1,1,True,0,23,False,0
+e28e146,Armin Ronacher,2011-08-25 13:15:31-07:00,Merge pull request #308 from DasIch/patch-1,0,1,1,False,676,0,False,0
+314f920,Armin Ronacher,2011-08-25 21:16:06+01:00,Updated instance path documentation to explain the $PREFIX lookup,1,20,8,False,677,25,False,0
+9070c5c,Armin Ronacher,2011-08-25 21:16:27+01:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,1,1,False,678,0,False,0
+8340d3c,Armin Ronacher,2011-08-25 21:49:50+01:00,Updated docstring on make_response,1,7,0,False,679,54,False,0
+ef0f626,Armin Ronacher,2011-08-25 22:09:48+01:00,Added flask.views.View.decorators to automatically decorate class based views.,3,58,0,True,680,226,False,1
+85ed1bf,Armin Ronacher,2011-08-26 08:32:36+01:00,Mentioned View.decorators in the views docs,1,21,0,False,681,2,False,0
+4cb6eea,Armin Ronacher,2011-08-26 11:21:26+01:00,Split up testsuite and moved it to flask.testsuite.  This fixes #246,42,2575,2336,True,682,149,True,1
+12d74be,Armin Ronacher,2011-08-26 11:24:10+01:00,Added better test runner,1,57,0,True,683,0,False,0
+2b830af,Armin Ronacher,2011-08-26 11:24:42+01:00,Use the better test runner in the makefile,1,1,1,False,684,15,False,0
+3069e2d,Armin Ronacher,2011-08-26 11:38:43+01:00,Fight the generic asserts!,8,212,212,True,685,8,False,1
+fc2caa4,Armin Ronacher,2011-08-26 11:43:27+01:00,Changed assert to self.assert_ where it was still in place,8,86,86,True,686,16,False,1
+d5cd4f8,Armin Ronacher,2011-08-26 11:48:09+01:00,Updated manifests,2,8,2,False,687,28,False,1
+fbd6776,Armin Ronacher,2011-08-26 11:48:33+01:00,Fixed a bug in the testsuite that caused problems when dots where in directory names,2,3,3,True,688,6,True,0
+0851d95,Armin Ronacher,2011-08-26 11:55:11+01:00,Updated README,1,25,8,False,689,10,False,0
+29b7efa,Armin Ronacher,2011-08-26 11:59:52+01:00,Improved the logic in which tests are found,1,14,14,True,690,1,False,0
+f30b117,Armin Ronacher,2011-08-26 12:00:26+01:00,Also support full qualified test names,1,2,1,True,691,2,False,0
+5a49688,Armin Ronacher,2011-08-26 12:02:40+01:00,Moved loader code into the testsuite and out of the runner,2,53,56,True,692,4,False,0
+a082a5e,Armin Ronacher,2011-08-26 12:07:49+01:00,Cleanup in the test finder,1,27,24,True,693,2,False,0
+5235c3e,Armin Ronacher,2011-08-26 12:09:55+01:00,Make BetterLoader() have a better api :),2,5,3,True,694,7,False,0
+c8ec453,Armin Ronacher,2011-08-26 13:47:01+01:00,Require that cookies are enabled in the test client for session transactions,2,18,5,True,695,11,False,0
+d49221b,Armin Ronacher,2011-08-26 14:01:46+01:00,The test client now properly pops response contexts on __exit__,4,48,4,True,696,137,False,1
+b256e9f,Armin Ronacher,2011-08-26 14:05:08+01:00,make_default_options_response now tries to use Werkzeug 0.7 functionality before falling back.,1,12,11,False,697,102,False,0
+67101c8,Armin Ronacher,2011-08-26 14:41:25+01:00,Fake signals no better follow the blinker api,1,1,1,False,698,4,False,0
+367b254,Armin Ronacher,2011-08-26 14:51:28+01:00,Make sure that there is a test for subdomain matching with ports,1,11,0,True,699,3,False,1
+e509d25,Armin Ronacher,2011-08-26 17:35:47+01:00,Some more cleanups in how the test runner is invoked,2,27,12,True,700,9,False,0
+c0f42a0,Armin Ronacher,2011-08-26 18:20:33+01:00,Added shebang to the test run file,1,1,0,True,701,6,False,0
+2e4c391,Armin Ronacher,2011-08-26 21:30:41+02:00,Refactored logging of internal server errors.  Can now be customized,1,14,4,False,702,103,True,0
+dc05722,Armin Ronacher,2011-08-26 21:42:17+02:00,Made the foreword less defensive.,1,25,29,False,703,18,False,0
+718ef4d,Armin Ronacher,2011-08-27 00:32:28+02:00,Added an XXX to a comment to not miss removing deprecated code later,1,1,1,False,704,15,False,0
+08bf538,Armin Ronacher,2011-08-27 00:36:53+02:00,Added a note on the behaviour of the routing system,1,16,0,False,705,7,False,0
+bb1567d,Armin Ronacher,2011-08-27 00:42:06+02:00,Explained why os.getcwd is used for path finding,1,3,0,False,706,55,False,0
+87f50fd,Armin Ronacher,2011-08-27 00:44:46+02:00,Don't lie to the user about POST redirects,1,2,1,False,707,6,False,0
+23bf263,Armin Ronacher,2011-08-29 12:18:25+02:00,Use the _request_ctx_stack instead of the proxy for consistency with the others.,1,2,2,False,708,104,False,0
+4dc1796,Michał Bartoszkiewicz,2011-08-29 21:37:52+02:00,Fixed session loading in flask.testing.TestClient.session_transaction(),2,4,1,True,1,15,True,0
+ccf4641,Armin Ronacher,2011-08-30 14:36:50+02:00,Added finer control over the session cookie parameters,5,69,6,True,709,243,False,0
+5f7f3b1,Christopher Currie,2011-08-30 15:09:56-07:00,Fix for d5cd4f8d which broke install on Windows,1,1,3,False,0,25,True,0
+a9e09ec,Pedro Algarvio,2011-08-31 10:32:59+01:00,Merge remote-tracking branch 'mitsuhiko/master',0,3262,2432,False,5,0,False,1
+e942a09,Armin Ronacher,2011-08-31 06:17:10-07:00,Merge pull request #311 from christophercurrie/master,0,1,3,False,710,0,False,0
+780297e,Ron DuPlain,2011-08-31 08:33:17-07:00,Merge pull request #307 from s0undt3ch/master,0,121,2,False,27,0,False,0
+ee8417d,Armin Ronacher,2011-09-01 16:57:00+02:00,Late but 2010 -> 2011 in some files,14,14,14,True,711,307,False,0
+37f9cb9,Ron DuPlain,2011-09-01 12:35:04-04:00,"Import with statement in testsuite, Python 2.5.",8,23,0,True,28,41,False,0
+f92a275,Armin Ronacher,2011-09-01 19:51:37+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,145,5,False,712,0,False,0
+7331ae3,Armin Ronacher,2011-09-03 17:13:01+02:00,Update the testsuite to not freak out about a change in Werkzeug 0.8 that changed the behavior of misconfigured hosts.,1,18,38,True,713,6,False,0
+b40af3c,Armin Ronacher,2011-09-05 18:51:47+02:00,Updated the documentation to show how to set cookies for not yet existing responses,3,78,0,False,714,67,False,0
+8861731,Armin Ronacher,2011-09-05 18:52:28+02:00,Added an testcase for subclassing of Flask to supress logging,1,46,0,True,715,0,False,1
+7b899c8,Armin Ronacher,2011-09-07 02:44:08-07:00,Merge pull request #309 from embe/master,0,4,1,False,716,0,False,0
+b1311bd,Armin Ronacher,2011-09-07 11:44:33+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,4,1,False,717,0,False,0
+f6edb31,Armin Ronacher,2011-09-07 02:44:52-07:00,Merge pull request #303 from ametaireau/patch-1,0,1,1,False,718,0,False,0
+4e12eb4,Armin Ronacher,2011-09-07 11:45:03+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,1,1,False,719,0,False,0
+7d7d810,Armin Ronacher,2011-09-10 23:20:58+02:00,Single quotes for consistency,1,1,1,False,720,107,False,0
+f679888,Ron DuPlain,2011-09-13 21:22:23-04:00,"Update create_global_jinja_loader docstring, #321.",1,1,1,False,29,108,False,0
+17a46a4,Joel Perras,2011-09-14 16:53:05-03:00,Fixed typo in docstring of `dispatch_request` method of `flask.views.View`.,1,1,1,False,0,3,False,0
+f8caa54,Michał Bartoszkiewicz,2011-09-17 00:31:09+02:00,Fixed Blueprint.app_url_value_preprocessor.,1,2,2,False,2,14,True,0
+32c7e43,Armin Ronacher,2011-09-17 19:39:10+02:00,Simplified HEAD handling for method views,3,42,1,True,721,107,False,1
+e68b34e,Armin Ronacher,2011-09-17 19:39:19+02:00,Added API example to the method view docs,1,69,0,False,722,3,False,0
+bd6ce4d,Armin Ronacher,2011-09-17 19:41:24+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,1,1,False,723,0,False,0
+8f85a3b,Armin Ronacher,2011-09-17 22:11:57+02:00,Experimental redirect importing for flask.ext to flask_ and flaskext.,1,54,0,False,724,0,False,1
+7044b4b,Ron DuPlain,2011-09-17 13:20:30-07:00,Merge pull request #324 from embe/master,0,2,2,False,30,0,False,0
+c72ca16,Armin Ronacher,2011-09-18 02:10:10+02:00,Added tests for the import hook and fixed a problem with it.,5,89,16,True,725,1,True,1
+80bd694,Armin Ronacher,2011-09-18 02:11:10+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,2,2,False,726,0,False,0
+f80bfca,Armin Ronacher,2011-09-18 03:26:46+02:00,Added tests for old imports,5,32,5,True,727,1,False,0
+e8020e2,Armin Ronacher,2011-09-18 12:22:15+02:00,Added comment to the importer wiping.,1,5,0,False,728,2,False,0
+9df2aef,Armin Ronacher,2011-09-18 12:22:42+02:00,Do not set dotted attributes on flask.ext,2,7,1,True,729,5,False,0
+8840973,Armin Ronacher,2011-09-18 12:50:56+02:00,Fixed a cross reference in the docs.,1,1,1,False,730,18,False,0
+1e6c5f0,Armin Ronacher,2011-09-18 12:51:10+02:00,Documented flask.ext.,2,18,0,False,731,152,False,0
+0719ad5,Armin Ronacher,2011-09-18 13:03:05+02:00,Documented new import system for extensions,1,42,38,False,732,17,False,0
+e944167,Armin Ronacher,2011-09-18 15:03:35+02:00,Added the flaskext_compat module to support flask.ext in 0.7 and earlier.,1,73,0,False,733,0,False,1
+933d203,Armin Ronacher,2011-09-18 15:10:50+02:00,Started extensions introduction document,2,49,0,False,734,19,False,0
+9c82840,Armin Ronacher,2011-09-18 18:16:50+02:00,Added more tests for the import hook,1,11,1,True,735,3,False,0
+d4d6cc8,Priit Laes,2011-09-18 13:05:15+03:00,Clean up auditing command,1,7,10,False,2,26,False,0
+899f8cd,Ron DuPlain,2011-09-18 12:20:40-07:00,Merge pull request #322 from jperras/patch-1,0,1,1,False,31,0,False,0
+907c24e,Simon Sapin,2011-07-23 11:32:59-07:00,"Document the debug param for Flask.run, it is not part of **options given to run_simple.",1,4,3,False,12,109,True,0
+90884a7,Ron DuPlain,2011-09-18 15:34:37-04:00,Cross-reference debug docs in run docstring.,1,1,0,False,32,110,True,0
+7997bae,Armin Ronacher,2011-09-19 21:00:28+02:00,Explicitly activate compat module,2,27,37,False,736,2,False,0
+2b8ea40,Armin Ronacher,2011-09-19 21:00:44+02:00,import -> activate,1,1,1,False,737,2,False,0
+81b4271,Armin Ronacher,2011-09-19 21:15:42+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,13,14,False,738,0,False,0
+54875e9,Armin Ronacher,2011-09-20 00:03:24+02:00,Direct passthrough is counter productive,1,3,8,False,739,2,False,0
+4573715,Armin Ronacher,2011-09-20 18:57:37+02:00,Reworded before 0.8 ext docs.,1,7,9,False,740,3,False,0
+9a70e62,Armin Ronacher,2011-09-21 03:47:36+02:00,No longer swallow important import errors.,2,35,3,False,741,6,True,0
+ee9b401,Armin Ronacher,2011-09-21 13:01:58+02:00,Added a comment on who the is_important_traceback seems to work.  It's only speculation,1,14,0,False,742,5,False,0
+9691b7f,Armin Ronacher,2011-09-21 21:34:47+02:00,Deal with partially setup packages in the redirect hook.,6,49,7,True,743,19,False,0
+0c75be1,Armin Ronacher,2011-09-22 14:08:03+02:00,Whitespace normalize,1,1,1,False,744,27,False,0
+d4d7570,Armin Ronacher,2011-09-22 14:08:52+02:00,Added ext to the packages,1,1,1,False,745,28,False,0
+56afafa,Armin Ronacher,2011-09-23 02:04:21+02:00,Do not break extension tests if tested with installed extensions.,3,14,9,True,746,19,False,0
+b8ef736,Simon Sapin,2011-09-23 10:34:41+03:00,"Add to sys.path, not sys.path_info",1,1,1,True,13,8,False,0
+436d24e,Ron DuPlain,2011-09-23 06:02:37-07:00,Merge pull request #327 from SimonSapin/patch-2,0,1,1,False,33,0,False,0
+d2eefe2,Armin Ronacher,2011-09-24 20:25:28+02:00,app.name shall be __main__ for console apps,1,1,1,False,747,111,False,0
+c631613,Armin Ronacher,2011-09-24 20:27:38+02:00,Context preserving is now part of Flask and not the test client.  This fixes #326,5,65,22,True,748,146,True,1
+32cdb72,Armin Ronacher,2011-09-24 20:28:06+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,1,1,False,749,0,False,0
+df1dd57,Armin Ronacher,2011-09-25 18:49:00+02:00,Cleaned up url routing common docs.  This fixes #279,2,114,59,False,750,162,True,0
+142c9c3,Armin Ronacher,2011-09-25 18:56:15+02:00,Fixed typos in copy/pasted text,1,2,2,False,751,51,False,0
+83b1da8,Armin Ronacher,2011-09-25 19:01:30+02:00,Inserted verb,1,1,1,False,752,52,False,0
+6d0b326,Armin Ronacher,2011-09-25 19:02:47+02:00,Mention localhost:5000 being pointless in the docs.  It already says that down on the page but not on the key,1,3,1,False,753,27,False,0
+6dccf77,Armin Ronacher,2011-09-25 19:12:41+02:00,PERMANENT_SESSION_LIFETIME can now be an integer.  This fixes #310,3,35,9,False,754,194,True,0
+8da8a21,Armin Ronacher,2011-09-25 19:17:50+02:00,Moved the conversion thing into the ConfigAttribute.,3,27,28,True,755,131,False,0
+363d9ed,Armin Ronacher,2011-09-25 19:24:37+02:00,More doc typo fixes,1,2,2,False,756,54,False,0
+396c4bd,Armin Ronacher,2011-09-25 22:19:20+02:00,"Fixed a typo.  ""Does not"" of course",1,2,1,False,757,29,False,0
+f01b654,Armin Ronacher,2011-09-27 12:27:33+02:00,total_seconds -> seconds for 2.6 and earlier,1,1,1,True,758,5,False,0
+95c4dcb,Armin Ronacher,2011-09-27 13:33:23+02:00,Refactored flask.ext process to not swallow exceptions on weird Pythons.,4,210,108,True,759,17,False,1
+04b90f5,Armin Ronacher,2011-09-27 14:36:06+02:00,Parentheses are for Python3,1,2,2,False,760,29,False,0
+585ff1d,Armin Ronacher,2011-09-29 23:33:46+02:00,This will be Rakija,1,1,1,False,761,105,False,0
+d5e10e4,Armin Ronacher,2011-09-29 23:34:02+02:00,Bump version number to 0.8,2,2,2,False,762,56,False,0
+3765cc2,Armin Ronacher,2011-09-29 23:36:57+02:00,This is 0.9-dev,3,7,2,False,763,164,False,0
+766522c,Armin Ronacher,2011-10-02 01:06:22+02:00,Prepare for an 0.8.1 release,3,7,2,False,764,167,False,0
+0dd9dc3,Armin Ronacher,2011-10-02 01:08:54+02:00,Fixed an issue with an unused module for Python 2.5 (flask.session),2,5,1,False,765,114,True,0
+d04c9a6,Armin Ronacher,2011-10-02 01:09:36+02:00,Merge branch '0.8-maintenance',0,10,1,False,766,0,False,0
+b51fbdc,Armin Ronacher,2011-10-06 10:49:12-04:00,Removed a newline,1,0,1,False,767,5,False,0
+1759d8e,Armin Ronacher,2011-10-06 10:57:03-04:00,Added support for anchor link generation.,3,22,1,True,768,171,False,0
+a9f68dd,Armin Ronacher,2011-10-06 10:57:06-04:00,Merge branch '0.8-maintenance',0,0,1,False,769,0,False,0
+b115b38,kracekumar,2011-10-06 23:45:35+05:30,Added PasswordField in docs/patterns/wtforms.rst,1,1,1,False,0,11,False,0
+6dec92d,Armin Ronacher,2011-10-06 12:27:09-07:00,Merge pull request #333 from kracekumar/master,0,1,1,False,770,0,False,0
+ebd7468,Armin Ronacher,2011-10-07 15:09:02-04:00,Added a newline,1,1,0,False,771,58,False,0
+230e136,Armin Ronacher,2011-10-07 15:09:12-04:00,Subscribe to signals with extra kwargs in the docs,1,8,8,False,772,9,False,0
+174f322,Armin Ronacher,2011-10-07 15:19:03-04:00,Mention that people subscribe with **extra.,1,4,1,False,773,10,False,0
+583c5f7,Armin Ronacher,2011-10-07 15:19:42-04:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,1,1,False,774,0,False,0
+61a9519,Armin Ronacher,2011-10-11 19:09:37-07:00,Changed logic for debug level log settings,3,12,1,True,775,120,True,0
+4ab9704,Simon Sapin,2011-10-13 11:49:51+03:00,Typo fix,1,1,1,False,14,111,False,0
+d16c6ab,Armin Ronacher,2011-10-13 04:34:13-07:00,Merge pull request #334 from SimonSapin/patch-3,0,1,1,False,776,0,False,0
+11c9bf2,Ross Lawley,2011-10-17 13:12:12+00:00,Api fix status_code => status,1,1,1,False,0,55,False,0
+eb6a244,Armin Ronacher,2011-10-17 06:30:42-07:00,Merge pull request #337 from rozza/master,0,1,1,False,777,0,False,0
+e4d9ccd,Cory Li,2011-11-02 01:45:39-03:00,Changing instance_root to instance_path,1,1,1,False,0,30,False,0
+5a7c02b,Ron DuPlain,2011-11-02 06:13:14-07:00,Merge pull request #342 from Cixelyn/master,0,1,1,False,34,0,False,0
+f52e7a9,Armin Ronacher,2011-11-04 02:46:22+01:00,Added support for _method to url_for(),3,33,2,True,778,178,False,0
+11c7b1d,Armin Ronacher,2011-11-04 02:46:44+01:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,3,3,False,779,0,False,0
+51e4a58,Jim Rollenhagen,2011-11-05 09:02:05-04:00,Fix flask issue #338,1,4,2,False,0,4,False,0
+e345a3a,Jim Rollenhagen,2011-11-05 09:03:18-04:00,Fix string format error while we're in here.,1,1,1,False,1,5,False,0
+7f4c12b,Armin Ronacher,2011-11-05 17:43:40+01:00,Break up a circular dependency on shutdown,3,93,0,True,780,131,False,1
+9dd61ee,Priit Laes,2011-11-08 10:31:45+02:00,Added testcase for redirect and session keeparound bug,1,26,0,True,3,7,True,0
+d628df6,Armin Ronacher,2011-11-20 16:54:40+01:00,Store session after callbacks.  This fixes #351,3,22,2,True,781,237,True,1
+8ae6ced,Armin Ronacher,2011-11-20 08:00:14-08:00,Merge pull request #345 from jimrollenhagen/master,0,5,3,False,782,0,False,0
+75050d4,Craig Dennis,2011-11-20 17:03:37+01:00,"Simple documentation corrections, mostly typos.",3,3,3,False,0,81,False,0
+b8866ae,Armin Ronacher,2011-11-20 17:06:37+01:00,Merge remote-tracking branch 'plaes/testing-redirects-session',0,26,0,False,783,0,False,0
+9c8f138,Armin Ronacher,2011-11-25 21:08:19+01:00,Improved test coverage for the test client,1,18,9,True,784,8,False,0
+4fe80c0,Armin Ronacher,2011-11-28 22:47:36+01:00,Not yet stable? Bollocks,1,1,3,False,785,6,False,0
+c90858a,Armin Ronacher,2011-11-28 22:48:14+01:00,Added a branch to test functionality enabled by new test client,1,3,5,True,786,9,False,0
+a9726c4,Armin Ronacher,2011-12-04 18:59:37-05:00,Updated mod_wsgi docs to reference the sys.path hackery,1,6,1,False,787,9,False,0
+7ccca13,FND,2011-12-24 10:55:52+01:00,Fixed various stylistic issues in documentation,3,79,80,False,0,90,False,0
+065afe5,Armin Ronacher,2011-12-27 19:08:44+01:00,Improved doc exaples.  This fixes #370 and #371.,1,4,4,False,788,53,False,0
+b6625ec,Armin Ronacher,2012-01-05 00:04:50+01:00,Fixed a wrong example in the view docs.  This fixes #374,1,1,1,False,789,6,False,0
+f64098c,Armin Ronacher,2012-01-04 15:05:16-08:00,Merge pull request #369 from FND/docs,0,79,80,False,790,0,False,0
+d50a0b4,awsum,2012-01-07 21:11:35+02:00,typo fix,1,1,1,False,0,10,False,0
+c824ffc,Ron DuPlain,2012-01-07 11:20:29-08:00,Merge pull request #375 from awsum/patch-1,0,1,1,False,35,0,False,0
+26a9c20,Ron DuPlain,2012-01-07 17:50:11-05:00,Add test to catch imports at Flask instantiation.,2,13,0,True,36,8,False,0
+d164911,Ron DuPlain,2012-01-06 11:48:14-05:00,Update module helpers to avoid Python imports.,1,16,15,False,37,60,False,1
+a3b30b7,Ron DuPlain,2012-01-07 17:54:37-05:00,Handle zip & interactive cases in module helpers.,1,24,16,False,38,61,False,0
+fde6e36,Ron DuPlain,2012-01-07 17:55:02-05:00,Update tests for new module helpers.,5,78,52,True,39,6,False,0
+970de5e,Ron DuPlain,2012-01-09 10:25:06-05:00,Add discussion to NoImportsTestCase.,1,9,1,True,40,9,False,0
+83189f2,Ron DuPlain,2012-01-16 09:05:42-05:00,Add .egg for zipimporter instance path test.,1,0,0,True,41,0,False,0
+1f20a11,Ron DuPlain,2012-01-16 09:23:40-05:00,"Fall back to imports w/exotic pkg loaders, #380.",1,8,1,False,42,62,False,0
+a59cbd4,Priit Laes,2011-12-08 14:41:29+02:00,Minor grammar fix,1,1,1,False,4,6,True,0
+d18868b,Priit Laes,2011-12-08 17:36:52+02:00,Add simple decorator example,1,10,2,False,5,7,False,0
+e2cb8d2,ThomasWaldmann,2011-09-30 14:03:01+03:00,"fixed typo, quote ""with"" statement",1,1,1,False,2,115,False,0
+9469260,Sundar Raman,2011-11-02 15:18:04-04:00,Documentation on how to use external debuggers like eclipse/aptana,1,34,2,False,0,54,False,0
+d620ea7,awsum,2012-01-13 01:36:15+02:00,Update docs/api.rst a bit to reflect code.,1,4,0,False,1,56,False,0
+4665165,Kyle Wild,2011-10-23 16:41:00-07:00,"Fix a typo (""is""->""if"") in the comments; clarify a bit",1,3,3,False,0,19,False,0
+8532bd5,Kyle Wild,2011-10-23 16:41:59-07:00,[docstring] Remove an extra `if` clause to clarify sentence,1,1,1,False,1,20,False,0
+2a4d3ef,Reisen,2011-07-08 15:46:16+01:00,Added a template filter decorator to blueprints.,1,11,0,False,0,15,False,0
+ce4d589,Ron DuPlain,2012-01-16 20:16:48-05:00,Add non-decorator template filter methods.,2,30,7,False,43,132,False,0
+820d099,Ron DuPlain,2012-01-16 20:21:26-05:00,Add tests for template filter methods/decorators.,2,149,0,True,44,8,False,1
+96f7beb,Ron DuPlain,2012-01-16 20:53:20-05:00,Document recent changes.,1,12,0,False,45,116,False,0
+e5161a7,Ori Livneh,2011-06-25 18:34:33-07:00,commas after introductory phrases,1,2,2,False,0,22,False,0
+1a9e082,Ori Livneh,2011-06-25 19:14:34-07:00,tweaks to style,1,54,56,False,1,19,False,0
+c34a870,Ori Livneh,2011-06-25 19:16:44-07:00,tweaks to style and structure,1,7,6,False,2,20,False,0
+593b003,Ori Livneh,2011-06-25 19:17:37-07:00,tweak to one sentence,1,1,1,False,3,21,False,0
+df19ee9,Ori Livneh,2011-06-25 19:55:01-07:00,more editorial work,1,77,78,False,4,55,False,0
+ed40eac,Ron DuPlain,2012-01-16 21:45:19-05:00,Add tiny doc touchups.,2,2,2,False,46,78,False,0
+b9907b4,Ron DuPlain,2012-01-16 22:22:04-05:00,Expand get_flashed_messages tests.,1,44,5,True,47,9,False,1
+676b3a4,Ron DuPlain,2012-01-16 22:44:06-05:00,Check status code in test client or fail silently.,1,27,15,True,48,10,False,0
+fa069f9,Steven Osborn,2011-10-16 19:44:37-07:00,Allow category filtering in get_flashed_messages to allow rending categories in separate html blocks,2,30,1,False,0,71,False,0
+81010bf,Ron DuPlain,2012-01-16 23:10:21-05:00,"Add get_flashed_messages to CHANGES, expand docs.",2,32,3,False,49,181,False,0
+c93ea55,Ron DuPlain,2012-01-16 23:16:43-05:00,Keep flashed message examples in one place.,2,13,35,False,50,74,False,0
+46e7bc7,Joe Esposito,2011-10-24 17:46:35-04:00,"In Flask.run, now when the host/port argument is None, it will use its default value.",1,4,0,False,0,117,False,0
+19d32cb,Ron DuPlain,2012-01-16 23:33:13-05:00,"Update Flask.run signature, note defaults.",1,5,4,False,51,118,False,0
+234ac19,Ron DuPlain,2012-01-16 23:38:36-05:00,Add updated Flask.run to CHANGES.,1,6,0,False,52,118,False,0
+49b77fb,Ron DuPlain,2012-01-17 11:38:00-05:00,Add missing colons to versionadded.,1,2,2,False,53,119,False,0
+2e5de98,Ron DuPlain,2012-01-17 19:33:48-05:00,Use app.testing=True for asserts in messages test.,1,13,12,True,54,11,False,0
+56177bc,Ron DuPlain,2012-01-17 19:43:11-05:00,"Document app.testing=True for test client, #381.",1,11,0,False,55,120,False,0
+b786eac,Ron DuPlain,2012-01-18 18:57:05-05:00,"Add test for limited imp loaders, #380.",1,87,0,True,56,7,False,0
+76c1a1f,FND,2012-01-23 20:12:56+01:00,"fixed spelling of ""instantiate""",3,4,4,False,1,21,True,0
+2792dcf,FND,2012-01-23 20:27:42+01:00,simplified as_view documentation,1,4,4,False,2,8,False,0
+fbbe147,Ron DuPlain,2012-01-23 11:51:15-08:00,Merge pull request #387 from FND/docs,0,7,7,False,57,0,False,0
+c5ebf9a,Jeffrey Finkelstein,2012-01-24 16:48:04-05:00,Added PATCH method to the list of HTTP method functions for use in the flask.views.MethodView class.,1,1,1,False,1,9,False,0
+476f8d5,Armin Ronacher,2012-01-24 14:01:27-08:00,Merge pull request #390 from jfinkels/patch-1,0,1,1,False,791,0,False,0
+92dbe31,Ron DuPlain,2012-01-24 18:00:14-05:00,"Export .epub with docs, #388.",2,3,1,False,58,23,False,0
+36f3184,Ron DuPlain,2012-01-26 13:24:15-05:00,"Automate .mobi generation of docs, #388.",2,7,0,False,59,25,False,0
+5cb50a4,Ron DuPlain,2012-01-31 05:46:18-05:00,"Fix Message Flashing doc, from SwashBuckla #pocoo.",1,10,2,False,60,10,False,0
+4aebc26,FND,2012-01-31 13:54:46+01:00,"Hyphenate ""class-based""",5,11,11,False,3,213,False,0
+7ba5196,Ron DuPlain,2012-01-31 07:05:03-08:00,Merge pull request #392 from FND/docs,0,11,11,False,61,0,False,0
+d33f999,Priit Laes,2012-02-01 14:49:46+02:00,Document context processors' variable functions,1,19,0,False,6,2,False,0
+8ef2ca9,Ron DuPlain,2012-02-01 18:03:29-05:00,Reword context processors for functions.,1,14,12,False,62,3,False,0
+5a1bef4,Ron DuPlain,2012-02-01 18:03:32-05:00,Demonstrate in docs how to use registered filters.,1,7,1,False,63,4,False,0
+dfd3ef6,Ron DuPlain,2012-02-03 13:19:04-05:00,Add cookie size limit note to sessions section.,1,7,0,False,64,57,False,0
+69e7a0a,Ron DuPlain,2012-02-03 18:11:14-05:00,"Move debugger details into a new section, #343.",2,70,38,False,65,68,False,0
+84b96ac,Ron DuPlain,2012-02-04 10:37:58-05:00,Add pypy to tox.ini.,1,1,1,False,66,1,False,0
+96d7f20,Ron DuPlain,2012-02-04 10:44:16-05:00,"Fix tox warning, test ""not installed in testenv"".",1,1,1,False,67,2,False,0
+3de8de1,Kenneth Reitz,2012-02-06 20:19:32-05:00,pip > easy_install,1,1,1,False,3,33,False,0
+4a75198,Kenneth Reitz,2012-02-06 20:28:17-05:00,pip and distribute installation,1,15,11,False,4,23,False,0
+73a8595,Kenneth Reitz,2012-02-06 20:41:13-05:00,vent and no more .,1,5,9,False,5,24,False,0
+60f7e3a,Kenneth Reitz,2012-02-06 20:41:13-05:00,vent and no more .,1,11,15,False,6,25,False,0
+deb03da,Kenneth Reitz,2012-02-06 21:04:13-05:00,Merge remote-tracking branch 'origin/pip' into pip,0,0,0,False,7,0,False,0
+5e84817,Kenneth Reitz,2012-02-06 21:05:51-05:00,typos and fixes,1,5,5,False,8,26,False,0
+e070ede,Ron DuPlain,2012-02-07 10:42:25-05:00,"Use ""."" not ""source"" for shell sourcing.",1,3,3,False,68,27,False,0
+04bb720,Ron DuPlain,2012-02-14 18:13:29-05:00,"Fix Blueprint example with template_folder, #403.",1,2,1,False,69,9,False,0
+0b33693,Dmitry Shevchenko,2012-02-24 00:46:20-06:00,Allow loading template from iterable,2,24,3,True,0,21,False,1
+fdad671,Ron DuPlain,2012-02-24 09:33:11-05:00,"Add updates to render_template to CHANGES, #409.",1,3,0,False,70,120,False,0
+fc7fe62,Andrew Ash,2012-02-22 22:50:26-08:00,Update docs/errorhandling.rst,1,1,1,False,0,11,False,0
+20a3281,awsum,2012-02-21 22:04:36+02:00,Update docs/patterns/wtforms.rst,1,5,3,False,2,12,False,0
+b9f4e0b,Paul McMillan,2012-02-26 12:43:50-08:00,Remove redundant words from quickstart.,1,3,3,False,0,59,False,0
+85ad4ff,Dmitry Shevchenko,2012-03-01 02:07:26-06:00,Blueprint example app,7,64,0,False,1,0,False,0
+62621cc,Dmitry Shevchenko,2012-03-01 02:24:56-06:00,Blueprint example tests,1,36,0,True,2,0,False,0
+76773e1,Dave Shawley,2012-03-01 08:34:08-05:00,Fixed silent keyword arg to config.from_envvar.,2,19,2,True,0,22,True,1
+8d7ca29,Dave Shawley,2012-03-01 08:53:58-05:00,Cleaned up test case for issue #414.,1,2,2,True,1,9,True,0
+8445f0d,Thiago de Arruda,2012-03-02 07:46:39-03:00,Fixed assumption made on session implementations.,1,3,1,False,0,66,True,0
+7ed3cba,Ron DuPlain,2012-03-08 09:14:14-08:00,Split ebook build process into own make target.,1,4,2,False,71,18,False,0
+9711fd4,Jeffrey Finkelstein,2012-03-08 16:41:39-05:00,"On JSON requests, the JSON response should have Content-Type: application/json and the body of the response should be a JSON object.",3,66,4,True,2,153,False,1
+6b9e6a5,Kevin Burke,2012-03-11 20:20:32-07:00,"add heroku/deploy options to quickstart, and add more clear links in tutorial setup.",2,46,10,False,0,68,False,0
+605d0ee,Kevin Burke,2012-03-11 20:33:43-07:00,update links,1,6,5,False,1,61,False,0
+075b6b1,James Saryerwinnie,2012-03-11 20:45:58-07:00,Fix issue 140,3,47,1,True,0,255,True,1
+2befab2,Kevin Burke,2012-03-11 23:17:40-07:00,remove localtunnel things that were added to snippets,1,1,22,False,2,62,False,0
+06b2246,Dave Shawley,2012-03-12 11:19:17-04:00,Added _PackageBoundObject.get_static_file_options.,2,34,3,True,2,78,False,1
+2d237f3,Matt Dawson,2012-03-12 10:57:00-07:00,Fix grammar in extension dev docs.,1,3,3,False,1,19,False,0
+8216e03,Thibaud Morel,2012-03-12 11:16:03-07:00,Specifying supported Python versions in setup.py metadata,1,3,0,False,0,34,False,0
+cb24646,Christoph Heer,2012-01-17 21:09:59+01:00,Add jsonp support inside of jsonify,2,35,0,True,0,80,False,1
+561775c,Ron DuPlain,2012-03-12 11:33:42-07:00,Merge pull request #435 from mattd/master,0,3,3,False,72,0,False,0
+cb3d0b9,Ron DuPlain,2012-03-12 11:34:07-07:00,Merge pull request #436 from teebes/master,0,3,0,False,73,0,False,0
+09370c3,Ned Jackson Lovely,2012-03-12 15:26:05-04:00,Clean up docs and review pull request #384,1,10,9,False,0,69,False,0
+12544c3,Ned Jackson Lovely,2012-03-12 15:27:41-04:00,Merge branch 'master' of git://github.com/mitsuhiko/flask,0,6,3,False,1,0,False,0
+27194a0,Ned Jackson Lovely,2012-03-12 16:02:53-04:00,Fix typo in docs.,1,2,2,False,2,63,False,0
+68f9363,Ned Jackson Lovely,2012-03-12 17:18:27-04:00,Second thoughts on mime type,1,2,2,False,3,70,False,0
+71b3511,Anton I. Sipos,2012-03-12 14:53:24-07:00,Move JSONHTTPException and JSONBadRequest to new module flask.exceptions.,2,50,38,False,0,23,False,0
+74a72e8,Max,2012-03-12 14:58:26-07:00,Changed some things in the foreward to diminish its discouragement.,1,2,2,False,0,21,False,0
+d8c2ec4,Max,2012-03-12 15:03:26-07:00,Fixed linebreaks.,1,79,75,False,1,22,False,0
+c78070d,Max,2012-03-12 15:08:52-07:00,Wrapped paragraphs; changed some words.,1,74,79,False,2,23,False,0
+756a556,wilsaj,2012-03-12 17:21:49-05:00,docfix: wrong converter name: unicode -> string,1,1,1,False,1,58,False,0
+a779388,wilsaj,2012-03-12 17:21:49-05:00,docfix: wrong converter name: unicode -> string fixes #364,1,1,1,False,2,59,False,0
+d4eb1af,wilsaj,2012-03-12 18:01:45-05:00,Merge branch 'docfix-route-converter-unicode-string' of github.com:wilsaj/flask into docfix-route-converter-unicode-string,0,0,0,False,3,0,False,0
+8d1546f,James Saryerwinnie,2012-03-12 16:28:39-07:00,Reword the docs for writing a flask extension,1,49,70,False,1,20,False,0
+8f568cf,Max,2012-03-12 17:12:55-07:00,Split foreword into two files; edited lots.,2,112,89,False,3,24,False,0
+4e9b786,Ron DuPlain,2012-03-13 11:43:13-07:00,Merge pull request #411 from PaulMcMillan/docs_fix,0,3,3,False,74,0,False,0
+1d1db80,Ron DuPlain,2012-03-13 11:47:04-07:00,Merge pull request #427 from kevinburke/fix-existing-tutorial,0,26,10,False,75,0,False,0
+3bf1750,Ron DuPlain,2012-03-13 12:12:47-07:00,Tighten quickstart deployment docs.,2,17,7,False,76,68,False,0
+c1a2e3c,Ron DuPlain,2012-03-13 13:41:03-07:00,Add Rule #0 to extension development.,1,4,0,False,77,21,False,0
+f7bb2b5,Ron DuPlain,2012-03-13 13:51:53-07:00,Merge pull request #430 from jamesls/issue140,0,47,1,False,78,0,False,0
+f4a31db,Ron DuPlain,2012-03-13 13:59:31-07:00,Merge pull request #433 from dave-shawley/master,0,34,3,False,79,0,False,0
+146088d,Ron DuPlain,2012-03-13 14:37:48-07:00,"Expand docs on send_file option hook, #433.",3,21,5,True,80,207,False,0
+d94efc6,Ron DuPlain,2012-03-13 16:34:16-07:00,"Expose send_file max-age as config value, #433.",6,55,14,True,81,368,False,0
+a5d1cf4,Ron DuPlain,2012-03-13 17:00:18-07:00,Merge pull request #440 from jamesls/extension-docs,0,49,70,False,82,0,False,0
+9601016,Ron DuPlain,2012-03-13 17:00:35-07:00,Merge pull request #441 from wilsaj/docfix-route-converter-unicode-string,0,1,1,False,83,0,False,0
+d626787,Ron DuPlain,2012-03-13 19:17:29-07:00,Merge pull request #438 from garbados/improve_foreword,0,112,90,False,84,0,False,0
+eac350d,Ron DuPlain,2012-03-13 19:27:24-07:00,Merge remote branch 'njl/master',0,36,0,False,85,0,False,0
+73cb15e,iammookli,2012-03-15 18:20:17-07:00,Update docs/patterns/mongokit.rst,1,1,1,False,0,4,False,0
+fe9f5a4,jtsoi,2012-03-16 09:38:40+01:00,"Added an example of how to configure debugging with run_simple, it has to be enabled both for the Flask app and the Werkzeug server.",1,17,0,False,0,7,False,0
+ee6ed49,Simon Sapin,2012-03-19 00:52:33+01:00,Have tox install simplejson for python 2.5,1,3,0,False,15,3,False,0
+bb99158,Jon Parise,2012-03-19 22:33:43-07:00,Remove an unused iteration variable.,1,1,1,False,0,11,False,0
+c2661dd,Filip Ristić,2012-03-20 22:07:58+01:00,Update docs/patterns/packages.rst,1,1,1,False,0,18,False,0
+079c5ef,Kenneth Reitz,2012-03-20 19:01:28-07:00,Merge pull request #445 from iammookli/patch-1,0,1,1,False,9,0,False,0
+36da8e4,Kenneth Reitz,2012-03-20 19:18:19-07:00,Merge pull request #450 from SimonSapin/simplejson_tox,0,3,0,False,10,0,False,0
+b29834d,Kamil Kisiel,2012-03-24 14:09:43-07:00,Fixed weird string quoting in setup.py,1,1,1,False,0,35,True,0
+e08028d,Simon Sapin,2012-03-27 17:08:55+03:00,pip vs. easy_install consistency,1,1,1,False,16,28,False,0
+6b4a86d,Kenneth Reitz,2012-03-27 07:12:01-07:00,Merge pull request #462 from SimonSapin/patch-4,0,1,1,False,11,0,False,0
+35383ee,Pascal Hartig,2012-03-28 10:33:27+03:00,Removed triple-quotes from print statement in setup.py,1,1,1,False,0,36,False,0
+38187bc,Armin Ronacher,2012-03-28 01:50:37-07:00,Merge pull request #464 from passy/patch-1,0,1,1,False,792,0,False,0
+85e2857,Armin Ronacher,2012-03-28 01:51:26-07:00,Merge pull request #455 from jparise/methodfuncs-iter,0,1,1,False,793,0,False,0
+437a1bf,Ron DuPlain,2012-03-28 05:56:59-07:00,Merge pull request #458 from kisielk/patch-1,0,0,0,False,86,0,False,0
+e76db15,Sergey,2012-03-31 10:11:12+03:00,Update docs/quickstart.rst,1,1,1,False,0,65,False,0
+c269841,Kenneth Reitz,2012-03-31 00:40:16-07:00,Merge pull request #467 from vorobiov/patch-1,0,1,1,False,12,0,False,0
+7e4b705,Ron DuPlain,2012-04-01 10:54:00-04:00,Move others.rst to wsgi-standalone.rst.,1,0,0,False,87,0,False,0
+976c957,Ron DuPlain,2012-04-01 10:54:27-04:00,Reorder deployment options.,4,40,39,False,88,17,False,0
+9a1d616,Ron DuPlain,2012-04-01 10:57:44-04:00,Add simple proxying nginx config to docs.,1,28,6,False,89,2,False,0
+9ab41ed,Ron DuPlain,2012-04-01 11:19:51-04:00,Touch up proxying docs.,1,11,6,False,90,3,False,0
+71a9766,Ron DuPlain,2012-04-01 08:23:26-07:00,Merge pull request #417 from tarruda/master,0,3,1,False,91,0,False,0
+0eb75b3,Ron DuPlain,2012-04-01 11:33:42-04:00,Add notes on mutable values & sessions.,2,9,1,False,92,198,False,0
+8740fff,Ron DuPlain,2012-04-01 08:37:44-07:00,Merge pull request #446 from jtsoi/patch-1,0,17,0,False,93,0,False,0
+df772df,Ron DuPlain,2012-04-01 11:40:37-04:00,"Touch up run_simple doc, #446.",1,5,4,False,94,8,False,0
+f430039,Ron DuPlain,2012-04-01 08:42:39-07:00,Merge pull request #439 from aisipos/jsonexceptions,0,78,4,False,95,0,False,0
+91efb90,jfinkels,2012-04-01 13:03:22-03:00,Removed extra blank line to fix ReST formatted documentation string in wrappers.py. Should have gone with pull request #439.,1,0,1,False,0,24,True,0
+f267f93,Ron DuPlain,2012-04-01 15:39:49-07:00,Merge pull request #469 from jfinkels/patch-2,0,0,1,False,96,0,False,0
+f46f715,Kenneth Reitz,2012-04-01 20:57:50-04:00,2012,2,2,2,False,13,25,False,0
+b16c988,Ron DuPlain,2012-04-03 20:55:58-04:00,Fix static endpoint name mention in quickstart.,1,1,2,False,97,66,False,0
+492ef06,Ron DuPlain,2012-04-04 11:39:07-04:00,Clarify use of context-locals with signals.,1,13,0,False,98,12,False,0
+f071990,Ron DuPlain,2012-04-04 11:41:40-04:00,Fix reqcontext ref in signals doc.,1,5,5,False,99,13,False,0
+9c48387,Dmitry Shevchenko,2012-04-08 18:09:12-05:00,Removed unneeded print statements form mongokit pattern doc,1,0,3,False,3,5,False,0
+a130597,Armin Ronacher,2012-04-09 14:19:13+01:00,Fixed a typo in a comment,1,1,1,False,794,21,False,0
+4728823,Armin Ronacher,2012-04-09 14:34:12+01:00,Implemented a separate application context.,3,78,3,False,795,151,False,0
+307d1bc,Armin Ronacher,2012-04-09 15:04:35+01:00,Added support for basic URL generation without request contexts.,4,87,21,True,796,221,False,1
+f8f2e2d,Armin Ronacher,2012-04-09 15:16:09+01:00,Added more tests for the new stack behavior.,3,33,2,True,797,105,False,1
+0207e90,Armin Ronacher,2012-04-09 15:22:36+01:00,Updated docs for the app context.,3,28,1,False,798,210,False,0
+ab110d8,Armin Ronacher,2012-04-09 15:24:43+01:00,Documented config changes,1,10,1,False,799,32,False,0
+3249eeb,Armin Ronacher,2012-04-09 15:26:09+01:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,616,249,False,800,0,False,0
+cf1641e,Armin Ronacher,2012-04-09 15:56:33+01:00,Changed the implementation of returning tuples from functions,5,61,33,True,801,357,False,0
+34bbd31,Armin Ronacher,2012-04-09 16:11:35+01:00,Fixed a failing testcase,1,3,1,False,802,76,True,0
+9bed20c,Armin Ronacher,2012-04-09 17:29:00+01:00,Added documentation for appcontext and teardown handlers,10,287,64,True,803,280,False,1
+cb54c46,Armin Ronacher,2012-04-09 17:32:37+01:00,Pass exc explicitly to the inner context.,1,1,1,False,804,26,False,0
+32f845e,Armin Ronacher,2012-04-09 17:33:14+01:00,Added an example for using the db connection without the request,1,11,0,False,805,23,False,0
+52f9cef,Armin Ronacher,2012-04-09 17:35:16+01:00,More documentation updates for 0.9,2,9,1,False,806,50,False,0
+d26af4f,Armin Ronacher,2012-04-09 17:38:08+01:00,Fixed some smaller things in the docs,3,3,3,False,807,36,True,0
+bcd00e5,Armin Ronacher,2012-04-09 17:56:37+01:00,Fixed a typo,1,1,1,False,808,27,False,0
+9d09632,Sean Vieira,2012-04-09 17:17:52-03:00,Fix spelling.,1,1,1,False,0,17,True,0
+989aabb,Ron DuPlain,2012-04-09 14:24:25-07:00,Merge pull request #483 from svieira/patch-1,0,1,1,False,100,0,False,0
+acb61ae,Paul McMillan,2012-04-10 13:14:38-07:00,Minor docs fix.,1,1,1,False,1,68,False,0
+1a19ddc,Ron DuPlain,2012-04-10 13:16:17-07:00,Merge pull request #486 from PaulMcMillan/docs_fix,0,1,1,False,101,0,False,0
+a2eb5ef,Florent Xicluna,2012-04-12 19:14:52+03:00,few typos,1,3,3,False,0,5,False,0
+2a6c80a,Kenneth Reitz,2012-04-12 12:45:22-07:00,Merge pull request #489 from florentx/patch-1,0,3,3,False,14,0,False,0
+ffbab00,Natan,2012-04-17 19:28:28-07:00,Rectified rampant 'roule'.,1,1,1,False,0,62,False,0
+fd62cd8,Ron DuPlain,2012-04-17 21:00:22-07:00,Merge pull request #493 from kuyanatan/patch-1,0,1,1,False,102,0,False,0
+0d2ffc0,Ron DuPlain,2012-04-18 15:44:07-04:00,Use 'venv' consistently for virtualenv directory.,1,1,1,False,103,29,False,0
+b885edf,Ron DuPlain,2012-04-18 15:54:04-04:00,Fix typo pointed out by tri on #pocoo.,1,1,1,False,104,9,False,0
+10c34e6,Ron DuPlain,2012-04-19 11:50:08-04:00,"Reword 0.9 upgrade doc, thanks to plaes on #pocoo.",1,6,5,False,105,27,False,0
+a3cb2a3,Ron DuPlain,2012-04-19 11:51:38-04:00,"Use American English for ""behavior"" in docs.",10,18,18,False,106,467,False,0
+34380b9,Vadim Pestovnikov,2012-04-20 09:07:58-04:00,Add detailed Apache httpd fastcgi configuration.,1,57,3,False,0,9,False,0
+fb01187,Ron DuPlain,2012-04-20 09:20:20-04:00,Touch up fastcgi doc.,1,16,14,False,107,10,False,0
+0333c82,Alex Vykalyuk,2012-04-21 22:27:24+03:00,Removed link to ep.io from quickstart,1,0,1,False,0,70,False,0
+2ae2338,Kenneth Reitz,2012-04-21 13:11:30-07:00,Merge pull request #496 from alekzvik/master,0,0,1,False,15,0,False,0
+d90f0af,Ron DuPlain,2012-04-21 18:40:02-04:00,"Add test for jsonify padded=False, #495.",1,5,2,True,108,15,False,0
+3619469,ekoka,2012-04-21 23:36:08-03:00,Update flask/app.py,1,1,1,False,0,128,False,0
+bb31188,Ron DuPlain,2012-04-22 12:30:15-04:00,"Add a BuildError hook to url_for, #456.",3,46,0,True,109,221,True,1
+8c8c524,Ron DuPlain,2012-04-22 12:51:31-04:00,Re-raise BuildError with traceback.,2,20,1,True,110,145,True,1
+028229d,Alex Vykalyuk,2012-04-23 00:32:48+03:00,Fixed typo in docs/quickstart,1,1,1,False,1,71,False,0
+ccc6816,Kenneth Reitz,2012-04-22 14:33:57-07:00,Merge pull request #498 from alekzvik/master,0,1,1,False,16,0,False,0
+148c50a,Ron DuPlain,2012-04-23 21:20:47-04:00,Document url_for BuildError hook.,2,35,0,False,111,210,True,0
+2262ce4,Ron DuPlain,2012-04-23 21:36:28-04:00,"Skip template leak test when not CPython2.7, #452.",1,6,3,True,112,1,False,0
+b31f2d9,Ron DuPlain,2012-04-23 21:46:53-04:00,"Require Werkzeug>=0.7, #449.",2,6,5,False,113,48,False,0
+ff5ee03,Ron DuPlain,2012-04-23 21:47:28-04:00,Touch up README.,1,3,1,False,114,12,False,0
+7c79ce6,Ron DuPlain,2012-04-23 23:42:58-04:00,"Revise foreword and Becoming Big docs, #484.",4,129,113,False,115,57,False,0
+26da6a5,Ron DuPlain,2012-04-24 01:48:05-04:00,Use default send_file max-age consistently.,6,88,45,True,116,396,False,0
+33bae1a,Ron DuPlain,2012-04-18 20:46:07-04:00,Add Flask.request_globals_class to customize g.,4,20,2,True,117,294,False,0
+e78e2a1,Ron DuPlain,2012-04-24 02:10:16-04:00,Document example request_globals_class use cases.,1,7,0,False,118,134,False,0
+12dcba8,ekoka,2012-04-24 05:32:52-03:00,Update flask/testsuite/basic.py,1,23,0,True,1,16,False,0
+2053d04,Armin Ronacher,2012-05-08 11:56:11+01:00,Improved interface for the URL build error handler,3,29,25,True,809,233,True,0
+dbfd406,Armin Ronacher,2012-05-08 12:51:26+01:00,Added required_methods,3,14,1,False,810,330,False,0
+086348e,Armin Ronacher,2012-05-08 13:14:32+01:00,Added after_this_request decorator.,6,51,2,True,811,411,False,1
+444698d,Alex Vykalyuk,2012-05-14 23:39:27+03:00,Changed docstring according to docs.,1,1,0,False,2,6,False,0
+447afc3,Marc Abramowitz,2012-05-27 18:02:54-07:00,"Fix failing test: ""AssertionError: 'application/javascript' != 'application/json'"" in flask/testsuite/helpers.py"", line 88",1,7,3,False,0,82,True,0
+2c8cbeb,Marc Abramowitz,2012-05-27 18:31:07-07:00,Add .travis.yml,1,11,0,False,1,0,False,0
+9f05510,Kenneth Reitz,2012-05-29 17:04:23-07:00,Merge pull request #515 from msabramo/travis,0,18,3,False,17,0,False,0
+99aaacb,Natan L,2012-05-30 20:23:02-07:00,Emended extensiondev.rst.,1,4,4,False,0,26,False,0
+5c2aa7a,Ben Rousch,2012-06-12 14:26:10-03:00,"Added link to extensions in ""Hook. Extend."" section.",1,3,2,False,0,11,False,0
+4b21e2d,Massimo Santini,2012-06-13 16:43:34+03:00,I think it should check that cache_timeout is not None to allow for a (I hope legale) value of 0 for such parameter.,1,1,1,False,0,83,False,0
+5bbf8bd,Ramiro Gómez,2012-06-17 02:22:02+03:00,Update master,1,1,1,False,0,11,False,0
+35312be,Armin Ronacher,2012-06-17 05:56:02-07:00,Merge pull request #527 from mapio/patch-1,0,1,1,False,812,0,False,0
+9034461,Armin Ronacher,2012-06-17 06:00:28-07:00,Merge pull request #525 from brousch/patch-1,0,3,2,False,813,0,False,0
+9cce327,Armin Ronacher,2012-06-17 06:07:29-07:00,Merge pull request #529 from yaph/master,0,1,1,False,814,0,False,0
+6809ffc,Armin Ronacher,2012-06-17 14:13:53+01:00,Don't build websites with travis,1,4,0,False,815,1,False,0
+b048272,Armin Ronacher,2012-06-17 14:17:22+01:00,Removed padded JSON (JSONP) again.,2,1,44,True,816,101,False,0
+7b1c8fd,Armin Ronacher,2012-06-17 14:22:15+01:00,Added #522 in modified version,1,12,1,False,817,6,False,0
+24e0131,Armin Ronacher,2012-06-17 06:22:54-07:00,Merge pull request #517 from kuyan/patch-1,0,4,4,False,818,0,False,0
+a9e753f,Armin Ronacher,2012-06-17 06:24:35-07:00,Merge pull request #497 from ekoka/master,0,24,1,False,819,0,False,0
+9be47f5,Armin Ronacher,2012-06-17 06:25:10-07:00,Merge pull request #479 from dmishe/patch-1,0,0,3,False,820,0,False,0
+1f3e667,Matt Wright,2012-06-18 18:33:17-03:00,Fix documention for `after_this_request`,1,1,1,False,0,30,True,0
+1f82d02,bev-a-tron,2012-06-25 13:31:11-04:00,Fixes #519 by adding return statement,1,3,2,False,0,72,False,0
+7bc6eea,Kenneth Reitz,2012-06-25 10:35:46-07:00,Merge pull request #531 from bev-a-tron/master,0,3,2,False,18,0,False,0
+274d1a8,Kenneth Reitz,2012-06-25 10:36:14-07:00,Merge pull request #530 from mattupstate/master,0,1,1,False,19,0,False,0
+ddeeca7,Kenneth Reitz,2012-06-25 10:37:40-07:00,Merge pull request #509 from alekzvik/master,0,1,0,False,20,0,False,0
+0ba758d,Kenneth Reitz,2012-06-25 10:49:11-07:00,Merge pull request #413 from dmishe/master,0,100,0,False,21,0,False,0
+8071f11,Armin Ronacher,2012-06-26 17:18:59+02:00,Fixed an issue with the new path finding logic,1,13,1,False,821,85,True,0
+5587504,Armin Ronacher,2012-06-27 12:08:01+01:00,Removed unnecessary import,1,0,1,False,822,31,False,0
+43c6a1e,Armin Ronacher,2012-06-27 12:22:39+01:00,Fixed a comment,1,2,1,False,823,32,True,0
+2e816f5,Armin Ronacher,2012-06-27 12:25:21+01:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,166,56,False,824,0,False,0
+d521899,Armin Ronacher,2012-06-27 15:06:39+01:00,Added flask.stream_with_context,8,222,27,True,825,374,False,1
+19def96,Armin Ronacher,2012-07-01 12:08:38+01:00,This is 0.8.1,3,3,3,False,826,205,False,0
+bea5858,Armin Ronacher,2012-07-01 12:10:50+01:00,Merge branch '0.8-maintenance' and push to 0.9,0,3,3,False,827,0,False,0
+ee3e251,Armin Ronacher,2012-07-01 12:12:36+01:00,Updated CHANGES,1,1,1,False,828,135,False,0
+d4415dd,Armin Ronacher,2012-07-01 12:26:45+01:00,Fixed an rst syntax error,1,1,1,False,829,87,True,0
+56f5224,Laurens Van Houtven,2012-07-01 19:31:53+03:00,CHANGES: July 1th should be July 1st,1,1,1,False,0,136,False,0
+e32de73,Armin Ronacher,2012-07-01 09:32:36-07:00,Merge pull request #536 from lvh/patch-1,0,1,1,False,830,0,False,0
+d8e5a37,esaurito,2012-07-02 00:38:27+03:00,Fixed codename,1,1,1,False,0,137,False,0
+0787872,Kenneth Reitz,2012-07-01 15:07:39-07:00,Merge pull request #537 from esaurito/patch-1,0,1,1,False,22,0,False,0
+1beb0f2,Armin Ronacher,2012-07-02 09:11:24+01:00,Fixed a syntax error,1,1,1,False,831,88,True,0
+0553bbd,Sven-Hendrik Haase,2012-07-04 21:12:41+02:00,Made it explicitly clear where changes should go in the tutorial,1,5,2,False,0,4,False,0
+7003fe6,Ron DuPlain,2012-07-04 12:18:28-07:00,Merge pull request #539 from svenstaro/master,0,5,2,False,119,0,False,0
+690b0c3,Sven-Hendrik Haase,2012-07-04 21:19:41+02:00,Fix chose -> choose typo,1,1,1,False,1,4,False,0
+c7cdb2f,Ron DuPlain,2012-07-04 12:20:15-07:00,Merge pull request #540 from svenstaro/master,0,1,1,False,120,0,False,0
+ea2a062,Ron DuPlain,2012-07-04 15:27:15-04:00,Touch up dbinit tutorial doc.,1,1,2,False,121,5,False,0
+c3f651d,Simon Sapin,2012-07-12 16:31:53+03:00,Remove the unused `ScriptNameStripper.to_strip` in the FastCGI doc example.,1,0,2,False,17,12,False,0
+b9df128,Akai Kitsune,2012-07-16 21:08:02+03:00,Added directions for mod_wsgi vhost configuration under Apache on Windows,1,14,0,False,0,10,False,0
+40ccc0a,Randall Degges,2012-07-20 14:29:10-07:00,Fixing some wording in the design documentation.,1,3,3,False,0,9,False,0
+9d9f240,Kenneth Reitz,2012-07-20 14:31:55-07:00,Merge pull request #559 from rdegges/master,0,3,3,False,23,0,False,0
+3800c73,Ramiro Gomez,2012-07-21 13:55:45+02:00,Try to correct confusing sentence in doc and fixed word duplication.,2,2,3,False,0,75,False,0
+0f3bc38,Kenneth Reitz,2012-07-21 04:57:39-07:00,Merge pull request #562 from yaph/master,0,2,3,False,24,0,False,0
+b0fdae4,Sven Slootweg,2012-07-21 21:00:44+02:00,"Fix regex in lighttpd example config to only match static/ and sub-items, and not all directories that start with 'static'",1,1,1,False,0,13,False,0
+20a542f,Paul McMillan,2012-07-26 09:56:01-07:00,docstring typo,1,1,1,False,2,138,False,0
+50dc240,Kenneth Reitz,2012-07-26 12:32:03-07:00,Merge pull request #567 from PaulMcMillan/docs_fix,0,1,1,False,25,0,False,0
+ed1619a,Priit Laes,2012-08-01 11:27:28+03:00,Docs: Mention SERVER_NAME in the url_for() docstring,1,3,1,False,7,89,False,0
+e3b3e05,Priit Laes,2012-08-01 11:29:40+03:00,Docs: Fix docstring formatting,1,1,1,False,8,90,True,0
+9a0f651,Kenneth Reitz,2012-08-01 09:34:49-07:00,Merge pull request #571 from plaes/doc-improvements,0,4,2,False,26,0,False,0
+4df3bf2,Armin Ronacher,2012-08-11 02:36:14+01:00,Implemented experimental JSON based sessions,5,172,1,True,832,260,False,1
+ee28dcf,Armin Ronacher,2012-08-11 02:36:29+01:00,Added changelog entry for 0.10,1,5,0,False,833,139,False,0
+b879193,Armin Ronacher,2012-08-11 02:37:03+01:00,Set current dev version number to 0.10,2,2,2,False,834,73,False,0
+1740d7c,Armin Ronacher,2012-08-11 02:37:21+01:00,Merge branch 'master' into json-sessions,0,2,2,False,835,0,False,0
+43f4120,Armin Ronacher,2012-08-11 02:37:43+01:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,16,13,False,836,0,False,0
+704d94d,Armin Ronacher,2012-08-11 02:37:52+01:00,Merge branch 'master' into json-sessions,0,16,13,False,837,0,False,0
+3f82d1b,Armin Ronacher,2012-08-11 03:09:14+01:00,Switch to itsdangerous,2,44,59,False,838,50,False,0
+c3d38a2,Armin Ronacher,2012-08-11 03:11:40+01:00,Removed json_available hack,3,8,33,False,839,151,False,1
+a4977cf,Armin Ronacher,2012-08-11 03:13:16+01:00,Removed outdated section in the docs,2,2,43,False,840,96,False,0
+fe85970,Armin Ronacher,2012-08-11 03:38:46+01:00,"Various improvements in regards to the itsdangerous usage, bumped to 0.17",2,41,16,False,841,52,False,1
+77c2c3b,Ben Rousch,2012-08-17 16:45:04-03:00,Added _ to fix link to extensions in Hook. Extend.,1,1,1,False,1,12,False,0
+11c7461,Alex Morega,2012-08-20 16:57:18+03:00,Fix code example in pluggable views documentation,1,1,1,False,0,10,False,0
+ad30470,Kenneth Reitz,2012-08-26 09:49:52-07:00,Merge pull request #579 from alex-morega/fix-doc-views,0,1,1,False,27,0,False,0
+1dde7b8,Kenneth Reitz,2012-08-26 10:20:54-07:00,Merge pull request #563 from joepie91/master,0,1,1,False,28,0,False,0
+80b2689,Kenneth Reitz,2012-08-26 10:25:56-07:00,Merge pull request #577 from brousch/patch-2,0,1,1,False,29,0,False,0
+8d330a3,d1ffuz0r,2012-08-29 22:26:39+04:00,fixed issue #524,1,1,1,False,0,7,True,1
+69e419e,pinchsp,2012-09-04 00:51:45-03:00,Fixed small mistake in sqlalchemy pattern,1,3,3,False,0,11,False,0
+48f7cdd,Finbarr O'Callaghan,2012-09-06 18:04:51+01:00,various typo fixes,6,18,18,True,0,200,False,1
+e8d50a7,Finbarr O'Callaghan,2012-09-06 18:19:50+01:00,fixed spelling but not the grammar!,1,1,1,False,1,31,False,0
+e93447f,Finbarr O'Callaghan,2012-09-06 18:30:41+01:00,"actually to actual, again, fixed spelling, not grammar",1,1,1,False,2,140,True,0
+9ecbd20,Ralph Bean,2012-09-13 15:16:38-03:00,Update flask/templating.py,1,2,2,False,0,17,False,0
+7fc0ddb,Armin Ronacher,2012-09-16 08:52:51+09:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,24,16,False,842,0,False,0
+22af78a,Armin Ronacher,2012-09-21 01:02:42+09:00,Removed outdated sentence in the testing docs,1,0,4,True,843,24,False,0
+ee76129,Kenneth Reitz,2012-09-22 18:50:11-07:00,Merge pull request #594 from ralphbean/patch-1,0,2,2,False,30,0,False,0
+7233a3e,Ryan Macy,2012-10-01 14:45:02-05:00,Fixed typo occours to occurs,1,1,1,False,0,141,False,0
+3b9fe7c,Kenneth Reitz,2012-10-01 12:46:42-07:00,Merge pull request #603 from rmacy/patch-1,0,1,1,False,31,0,False,0
+639817b,jfinkels,2012-10-05 02:49:55-03:00,Update docs/quickstart.rst,1,3,3,False,1,74,False,0
+e1a5761,Armin Ronacher,2012-10-07 10:33:37+02:00,Merge branch 'json-sessions',0,163,53,False,844,0,False,0
+261c4a6,Armin Ronacher,2012-10-07 12:40:59+02:00,Updated documentation for the new sessions,2,9,5,False,845,44,False,0
+4f1cb42,Armin Ronacher,2012-10-07 12:48:19+02:00,"make_test_environ_builder when used with subdomains was not working correctly, now it uses urlparse module for detecting full URL and changing path and base_url correctly",2,44,1,True,846,24,False,1
+62c0c67,Armin Ronacher,2012-10-07 12:49:03+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,3,3,False,847,0,False,0
+b2fc9fe,Armin Ronacher,2012-10-07 03:49:36-07:00,Merge pull request #607 from jfinkels/patch-3,0,3,3,False,848,0,False,0
+f034d8d,Armin Ronacher,2012-10-07 12:51:46+02:00,"Add @template_test() decorator for creating custom jinja2 tests, like existing @template_filter() for filters.  Fixes #332",5,265,11,True,849,173,True,0
+c9a7fdf,Armin Ronacher,2012-10-07 12:53:36+02:00,Documented latest commit in changelog,1,2,0,False,850,140,False,0
+39329bf,Armin Ronacher,2012-10-07 03:54:58-07:00,Merge pull request #591 from finbarrocallaghan/master,0,17,17,False,851,0,False,0
+c5f938b,Armin Ronacher,2012-10-07 03:55:55-07:00,Merge pull request #583 from d1ffuz0r/issue_524,0,1,1,False,852,0,False,0
+b2cf9e7,Armin Ronacher,2012-10-07 03:56:35-07:00,Merge pull request #590 from pinchsp/master,0,3,3,False,853,0,False,0
+18413ed,Armin Ronacher,2012-10-07 13:02:05+02:00,Added HTTP override middleware to docs.  This fixes #582,2,44,0,False,854,19,False,0
+5b462dd,Armin Ronacher,2012-10-07 14:50:21+02:00,Fixed a typo in the docs.  This fixes #576 and #575,1,1,1,False,855,15,False,0
+7f87091,Armin Ronacher,2012-10-07 14:51:26+02:00,Added a missing exposed import.  This fixes #575,1,2,1,False,856,36,True,0
+de5038f,Armin Ronacher,2012-10-07 14:56:02+02:00,Added total_seconds() helper for pythons before 2.7,1,5,1,False,857,13,False,0
+aecb760,Armin Ronacher,2012-10-07 06:06:23-07:00,Merge pull request #550 from AkaiKitsune/master,0,14,0,False,858,0,False,0
+c01d36a,Armin Ronacher,2012-10-07 06:06:45-07:00,Merge pull request #548 from SimonSapin/patch-6,0,0,2,False,859,0,False,0
+3bec75d,Armin Ronacher,2012-10-07 15:24:03+02:00,Set the content-length header for sendfile.  Fixes #447,2,2,0,False,860,233,True,0
+01ac057,Armin Ronacher,2012-10-07 15:24:28+02:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,14,2,False,861,0,False,0
+c4f2075,Armin Ronacher,2012-10-07 15:33:25+02:00,tojson no longer escapes script blocks in HTML5 parsers.  Fixed #605,3,10,5,True,862,254,True,0
+b5bb49d,Armin Ronacher,2012-10-07 15:46:21+02:00,Added a new example for checksums on input data.  This fixes #601,2,56,0,False,863,20,False,0
+3c1d775,Armin Ronacher,2012-10-07 15:58:21+02:00,Removed dev tag from setup.cfg.  Fixes #596,1,0,1,False,864,1,False,0
+f8b6033,Armin Ronacher,2012-10-07 16:04:31+02:00,Added a workaround for samefile.  This fixes #600,1,4,1,True,865,9,True,0
+b6f37c4,Armin Ronacher,2012-10-07 16:08:00+02:00,Updated travis config for notifications,1,10,0,False,866,2,False,0
+6e4015d,Armin Ronacher,2012-10-07 16:08:13+02:00,Removed tox file,2,0,11,False,867,23,False,0
+e2b3f07,Armin Ronacher,2012-10-07 16:16:21+02:00,Stop the joinspam,1,2,0,False,868,3,False,0
+661ee54,Armin Ronacher,2012-10-07 17:12:16+02:00,Raise exceptions if a function is overridden by a new endpoint.  This fixes #570,3,23,1,True,869,165,True,0
+f701f69,Armin Ronacher,2012-10-07 17:13:12+02:00,Documented new error case,1,2,0,False,870,143,False,0
+3afcbf1,Armin Ronacher,2012-10-07 22:58:41+02:00,Extra safety for safe_join.  Does not look exploitable but better safe than sorry.  Fixes #501,2,9,1,True,871,96,True,0
+301e244,Armin Ronacher,2012-10-07 22:59:52+02:00,Consistent use of encoding naming,1,1,1,False,872,95,False,0
+b146d82,Armin Ronacher,2012-10-07 23:31:48+02:00,Added wrapper module around simplejson/json for much simplified customization.,9,224,81,False,873,531,False,1
+05c6502,Armin Ronacher,2012-10-07 23:41:41+02:00,Let json.* work even without app on the stack and added tests,2,42,6,True,874,21,False,1
+5e88c81,Armin Ronacher,2012-10-08 06:48:13+02:00,Removed deprecated and awkward flask.session module,2,3,19,False,875,152,False,0
+f34c028,Armin Ronacher,2012-10-08 07:01:49+02:00,Added template tests and made config a true global,5,43,11,True,876,322,False,0
+3e9f4e2,Armin Ronacher,2012-10-08 07:05:32+02:00,Updated a comment that was misleading with recent flask sqlalchemy installations,1,3,2,False,877,34,False,0
+c2e5799,Armin Ronacher,2012-10-09 14:02:32-05:00,Updated examples to new sqlite patterns and added new section to appcontext docs,4,169,104,False,878,36,False,0
+f6a5a7a,Corbin Simpson,2012-10-11 14:05:01-07:00,docs/deploying/wsgi-standalone: Add Twisted Web.,1,23,0,False,0,4,False,0
+7ee40e9,Markus Unterwaditzer,2012-10-16 21:56:51+02:00,Fix #611,1,1,1,False,0,6,False,0
+a15c6c5,Mitchell Peabody,2012-10-16 16:57:57-04:00,"The builder on github is using python 2.5, the views.py testsuite uses the with",1,1,1,True,0,3,False,0
+275f830,Mitchell Peabody,2012-10-17 11:56:39-04:00,There was a duplicated call to url_adapter.build(...),1,0,2,False,1,97,False,0
+f06c80a,Armin Ronacher,2012-10-17 16:36:48-07:00,Merge pull request #614 from mizhi/master,0,1,3,False,879,0,False,0
+5583fe8,Armin Ronacher,2012-10-17 16:37:16-07:00,Merge pull request #613 from untitaker/issue611,0,1,1,False,880,0,False,0
+8339cb3,Armin Ronacher,2012-10-18 00:48:15+01:00,Added support for unicode json dumping.  This fixes #535,5,52,9,True,881,350,True,0
+af76dd0,Tony Narlock,2012-10-19 11:50:59-04:00,"Highlight first field on page load, enter sends submit request, double quote to single quote. Submission focuses first field again",1,17,5,False,0,2,False,0
+1e39871,Quentin Roy,2012-10-20 18:18:42+02:00,Add back path=None argument into find_module. This fixes #618 and revert #524.,1,1,1,False,0,8,True,0
+2b885ce,Armin Ronacher,2012-10-30 14:47:17+00:00,Added better error reporting for unicode errors in sessions,2,17,0,False,882,22,True,1
+3c54f30,soulseekah,2012-11-03 18:06:23+06:00,missing ' in example,1,1,1,False,0,7,False,0
+82b29c0,Gennady Kovshenin,2012-11-05 06:00:46+06:00,Use sqlite3.Row factory in Flaskr,2,9,2,False,0,17,False,0
+caefb67,Max Countryman,2012-11-05 15:31:07-08:00,correcting typo,1,1,1,False,0,4,False,0
+692a5c2,Kenneth Reitz,2012-11-05 15:51:04-08:00,Merge pull request #626 from maxcountryman/patch-1,0,1,1,False,32,0,False,0
+30a51f2,Max Countryman,2012-11-12 16:58:38-08:00,correcting typo,1,1,1,False,1,5,False,0
+b6dac38,Max Countryman,2012-11-12 17:00:51-08:00,really fixing it this time,1,1,1,False,2,6,False,0
+4515b83,Kenneth Reitz,2012-11-15 17:56:45-08:00,Merge pull request #634 from maxcountryman/master,0,1,1,False,33,0,False,0
+2fabc65,Kenneth Reitz,2012-11-15 17:58:36-08:00,Merge pull request #624 from soulseekah/patch-1,0,1,1,False,34,0,False,0
+fedc96c,Kenneth Reitz,2012-11-15 18:37:35-08:00,Merge pull request #609 from MostAwesomeDude/master,0,23,0,False,35,0,False,0
+be1ed33,Iyra Gaura,2012-11-17 18:13:14+00:00,Ended your paragraph tag.,1,1,1,False,0,2,False,0
+160aa80,Markus Unterwaditzer,2012-12-10 18:37:03+01:00,Added hint about print statements in CGI.,1,4,0,False,1,7,False,0
+a319516,Erik Rose,2012-12-11 14:11:27-08:00,Fix a typo in the deferred-callbacks docs.,1,1,1,False,0,1,False,0
+8131496,Kenneth Reitz,2012-12-12 16:06:18-08:00,Merge pull request #647 from untitaker/print_in_cgi,0,4,0,False,36,0,False,0
+823bebf,Kenneth Reitz,2012-12-12 16:18:25-08:00,Merge pull request #636 from ghost/patch-1,0,1,1,False,37,0,False,0
+be0b519,INADA Naoki,2012-12-13 19:03:54+09:00,Update docs/extensiondev.rst,1,4,5,False,0,27,False,0
+61d43c7,Armin Ronacher,2012-12-19 15:46:18+01:00,Removed unnecessary end-tags and fixed some broken html,5,20,26,False,883,7,False,0
+c549e58,Markus Unterwaditzer,2012-12-17 21:32:59+01:00,Fixing my own pull request #647,1,1,1,False,2,8,False,0
+1949c4a,Armin Ronacher,2012-12-21 11:45:42+01:00,flask.g is now on the app context and not the request context,9,71,20,True,884,484,False,0
+2af0ffa,Armin Ronacher,2012-12-21 11:47:27+01:00,Added proxies to template context,2,12,2,False,885,297,False,0
+cc82feb,oliversong,2012-12-26 00:05:18-05:00,Changing string to text in schema files,3,8,8,False,0,4,False,0
+7ec45c2,Armin Ronacher,2012-12-27 07:20:39-08:00,Merge pull request #654 from untitaker/print_in_cgi2,0,1,1,False,886,0,False,0
+dfdbc00,Armin Ronacher,2012-12-27 07:22:05-08:00,Merge pull request #653 from methane/patch-1,0,4,5,False,887,0,False,0
+e101655,Armin Ronacher,2012-12-27 07:22:25-08:00,Merge pull request #649 from erikrose/doc-typos,0,1,1,False,888,0,False,0
+ab3d9d1,Armin Ronacher,2012-12-27 07:23:30-08:00,Merge pull request #655 from oliversong/master,0,8,8,False,889,0,False,0
+e3e4f4c,Kenneth Reitz,2012-12-31 17:55:39-05:00,2013,1,1,1,False,38,4,False,0
+ff2e844,Kenneth Reitz,2012-12-31 18:00:58-05:00,2013,1,1,1,False,39,23,False,0
+7a3d74f,Baiju Muthukadan,2013-01-04 14:37:13+05:30,WSGI specification has finalized for Python 3,1,1,3,False,0,30,False,0
+2b30900,Markus Unterwaditzer,2012-11-08 20:57:17+01:00,Fix #623,1,3,2,False,3,98,True,0
+b4fc441,Trung Ly,2013-01-14 14:53:06-08:00,Update docs/patterns/deferredcallbacks.rst,1,1,1,False,0,2,False,0
+f1537a9,Armin Ronacher,2013-01-21 17:44:32+00:00,Always trap proxy exceptions,2,8,2,False,890,299,False,1
+61d3bbf,Armin Ronacher,2013-01-21 17:55:07+00:00,Fixed last commit and added test,2,31,6,True,891,153,True,1
+b5069d0,Max Countryman,2013-01-17 15:08:45-08:00,adding `_scheme` parameter to `url_for`,2,34,0,True,3,121,False,0
+fb6dee3,schneems,2013-01-24 17:49:55-06:00,update README to markdown,2,56,55,False,0,13,False,0
+6fa449d,Kenneth Reitz,2013-01-24 18:55:21-08:00,Merge pull request #669 from schneems/master,0,56,55,False,40,0,False,0
+b975dd4,Kenneth Reitz,2013-01-24 18:57:45-08:00,Merge pull request #667 from maxcountryman/secure-url-for,0,34,0,False,41,0,False,0
+94a9b96,Kenneth Reitz,2013-01-24 19:01:43-08:00,Merge pull request #660 from baijum/docs,0,1,3,False,42,0,False,0
+1e14783,Kenneth Reitz,2013-01-24 19:02:30-08:00,Merge pull request #665 from trungly/deferred_callbacks_fix,0,1,1,False,43,0,False,0
+777c0c5,Kenneth Reitz,2013-01-24 20:13:30-08:00,Merge pull request #630 from untitaker/doc_fix_appctx,0,3,2,False,44,0,False,0
+17fc38c,Kenneth Reitz,2013-01-24 20:21:31-08:00,Merge pull request #617 from tony/jquery-example-iteration1,0,17,5,False,45,0,False,0
+3fdcefb,Kenneth Reitz,2013-01-24 20:22:02-08:00,Merge pull request #625 from soulseekah/master,0,9,2,False,46,0,False,0
+05f1623,Armin Ronacher,2013-01-27 00:38:25+00:00,Added celery pattern,2,93,0,False,892,21,False,0
+3b393f8,Armin Ronacher,2013-01-27 00:46:19+00:00,"Added template_global, fixes #657",4,74,0,True,893,329,True,1
+6ab569b,Armin Ronacher,2013-01-27 00:56:01+00:00,Added note on teardown in debug mode.  Fixes #661,1,7,0,False,894,152,True,0
+6bd0080,Armin Ronacher,2013-01-28 15:08:54+00:00,Added workaround for Chrome cookies,2,9,1,False,895,168,False,0
+bfeee75,Armin Ronacher,2013-01-29 19:31:45+00:00,Changed session cookie defaults to work better with google chrome,3,28,0,True,896,192,False,0
+a754d28,lambdadi,2013-02-11 18:55:24+05:30,Database improperly closed in example code,1,1,1,True,0,25,False,0
+c999c17,Devon Mizelle,2013-02-17 11:04:20-05:00,fixes #677 - mistype in docs/quickstart,1,1,1,False,0,75,False,0
+a92588f,Alex Couper,2013-02-22 11:15:40+00:00,Add closing html tag,1,9,8,False,0,2,False,0
+cc8a85d,Alex Couper,2013-02-22 11:21:17+00:00,Move docs explaining instantiating Flask,1,8,9,False,1,76,False,0
+8ee01ad,Alex Couper,2013-02-22 15:33:20+00:00,Put the link to Flask class docs at the end.,1,3,3,False,2,77,False,0
+1be1329,Alex Couper,2013-02-22 15:34:16+00:00,Remove comma.,1,1,1,False,3,78,False,0
+b2aae04,Paulo Poiati,2013-02-27 23:46:17-03:00,Flash messages signals,4,32,1,True,0,148,False,0
+cc5d613,OrangeTux,2013-02-28 11:12:16+01:00,Update css.rst,1,4,4,False,0,3,False,0
+8a968a9,Kenneth Reitz,2013-03-06 09:49:23-08:00,Merge pull request #689 from OrangeTux/patch-2,0,4,4,False,47,0,False,0
+aa83d91,Kenneth Reitz,2013-03-06 09:52:47-08:00,Merge pull request #683 from alexcouper/master,0,17,17,False,48,0,False,0
+b9118ca,Kenneth Reitz,2013-03-06 09:53:36-08:00,Merge pull request #681 from dmizelle/docs-quickstart,0,1,1,False,49,0,False,0
+8a6cba9,Michael N. Gagnon,2013-03-15 07:31:00-07:00,fix typo in quickstart guide,1,1,1,False,0,79,False,0
+9d8674d,Markus Unterwaditzer,2013-03-16 11:13:07+01:00,Added more information about app factories.,1,18,0,False,4,6,False,0
+ac9d8b0,Armin Ronacher,2013-03-21 13:57:29-07:00,Merge pull request #693 from untitaker/factory_docs,0,18,0,False,897,0,False,0
+0a29c29,Armin Ronacher,2013-03-21 13:57:47-07:00,Merge pull request #692 from mikegagnon/patch-1,0,1,1,False,898,0,False,0
+5997890,Armin Ronacher,2013-03-21 13:58:52-07:00,Merge pull request #687 from poiati/flash-signal,0,32,1,False,899,0,False,0
+4366bb3,Armin Ronacher,2013-03-21 21:04:06+00:00,Documented new signal message_flashed,3,27,0,False,900,240,False,0
+78ae0ec,Tomasz Kalkosiński,2013-03-25 12:29:28+01:00,Add import to jsonify example.,1,2,0,False,0,3,False,0
+1723990,=,2013-03-26 21:23:55+00:00,Fixed a few typos on quickstart,1,7,7,False,0,80,False,0
+0a5d62f,Ed Burnett,2013-03-26 16:56:05-07:00,Updated jquery.rst with the current Google Developer hosted libraries URL and jquery version,1,2,2,False,0,14,False,0
+02150c0,Ed Burnett,2013-03-26 16:57:16-07:00,Added self to AUTHORS file,1,1,0,False,1,9,False,0
+84958e5,Kenneth Reitz,2013-03-31 20:05:02-07:00,Merge pull request #700 from SpOOnman/master,0,2,0,False,50,0,False,0
+6309987,Kenneth Reitz,2013-03-31 20:05:57-07:00,Merge pull request #701 from bruston/quickstart-typod,0,7,7,False,51,0,False,0
+b9355a7,Steve Leonard,2013-04-04 06:56:24-03:00,Mention register_error_handler in errorhandler doc,1,5,0,False,0,153,True,0
+f74f446,Trey Long,2013-04-04 12:31:42-03:00,fixing process_response,1,1,1,False,0,154,True,0
+8ca7fc4,Alexander Thaller,2013-04-05 13:48:08+03:00,Update README,1,1,6,False,0,3,False,0
+0faed95,Armin Ronacher,2013-03-21 21:04:06+00:00,Documented new signal message_flashed,3,27,0,False,901,243,False,0
+d1bf82b,Jason Moon,2013-04-14 00:10:38-07:00,Fixed typo in URL Processor documentation,1,1,1,False,0,2,False,0
+1358fd9,Cenk Altı,2013-04-24 09:42:52+03:00,Syntax highlighting for PyPI long description,1,2,2,False,0,42,False,0
+a9b22af,Akshar Raaj,2013-05-03 17:41:43+05:30,Fixed documentation in 'Design Decisions in Flask',1,1,1,False,0,10,False,0
+9abe26c,Kenneth Reitz,2013-05-03 10:11:18-07:00,Merge pull request #723 from akshar-raaj/fix_docs_design,0,1,1,False,52,0,False,0
+34433cf,Kenneth Reitz,2013-05-03 10:11:40-07:00,Merge pull request #719 from cenkalti/master,0,2,2,False,53,0,False,0
+1441e02,Kenneth Reitz,2013-05-03 10:12:00-07:00,Merge pull request #714 from jsnmoon/master,0,1,1,False,54,0,False,0
+0973536,Armin Ronacher,2013-05-14 11:00:04+01:00,Added flask.copy_current_request_context which simplies working with greenlets,7,272,114,True,902,481,False,1
+30d9efb,Armin Ronacher,2013-05-14 11:00:45+01:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,13,11,False,903,0,False,0
+833198c,Armin Ronacher,2013-05-14 11:23:31+01:00,Added a missing comma,1,1,1,False,904,8,False,0
+6a8acc1,Armin Ronacher,2013-05-14 03:25:33-07:00,Merge pull request #709 from halexus/patch-1,0,1,6,False,905,0,False,0
+ef62e84,Armin Ronacher,2013-05-14 03:25:49-07:00,Merge pull request #702 from edburnett/master,0,3,2,False,906,0,False,0
+2ba37d2,Armin Ronacher,2013-05-14 11:33:13+01:00,Fixed some rst markup problems,1,5,5,False,907,156,True,0
+38eed27,Armin Ronacher,2013-05-14 11:33:18+01:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,4,8,False,908,0,False,0
+18673ba,Armin Ronacher,2013-05-14 11:33:36+01:00,Added uuid support for new session serialization and documented it,3,21,0,True,909,115,False,0
+c349c91,Armin Ronacher,2013-05-14 11:35:45+01:00,Added support for UUID objects to JSON serializer as well,1,6,3,False,910,4,False,0
+335e0af,Armin Ronacher,2013-05-14 03:36:29-07:00,Merge pull request #708 from xealot/master,0,1,1,False,911,0,False,0
+7265bb7,Armin Ronacher,2013-05-14 03:49:50-07:00,Merge pull request #676 from lambdadi/master,0,1,1,False,912,0,False,0
+574a97c,Armin Ronacher,2013-05-14 11:51:38+01:00,Disabled memory tests by default,2,7,3,True,913,24,False,0
+1c2dddb,Armin Ronacher,2013-05-14 11:51:46+01:00,Merge branch 'master' of github.com:mitsuhiko/flask,0,1,1,False,914,0,False,0
+b89af66,Armin Ronacher,2013-05-14 14:05:34+01:00,"Revert ""update README to markdown""",2,55,56,False,915,15,False,0
+521398d,Armin Ronacher,2013-05-14 14:06:11+01:00,Added missing newlines to readme,1,4,0,False,916,15,False,0
+6caaa8a,Thomas Waldmann,2013-05-18 16:24:40+02:00,automated change using python-modernize: use 'as' in except,12,32,32,True,0,411,False,1
+b52b7b1,Thomas Waldmann,2013-05-18 16:31:40+02:00,automated change using python-modernize: replace execfile,1,1,1,False,1,16,False,0
+b8b769a,Thomas Waldmann,2013-05-18 16:39:39+02:00,automated change using python-modernize: fix methodattrs,1,1,1,False,2,158,True,0
+40fad2e,Thomas Waldmann,2013-05-18 17:06:25+02:00,"document python 2.6 minimum requirement, remove all stuff that refers to 2.5",10,8,20,False,3,333,False,0
+c87735f,Daniel Neuhäuser,2013-05-18 08:18:05-07:00,Merge pull request #731 from ThomasWaldmann/docs,0,8,20,False,1,0,False,0
+bbdfc83,Daniel Neuhäuser,2013-05-18 08:24:00-07:00,Merge pull request #732 from ThomasWaldmann/exceptions_as,0,32,32,False,2,0,False,0
+26a9e90,Daniel Neuhäuser,2013-05-18 08:24:45-07:00,Merge pull request #734 from ThomasWaldmann/methodattrs,0,1,1,False,3,0,False,0
+05923f7,Daniel Neuhäuser,2013-05-18 17:32:38+02:00,Merge branch 'exec' of github.com:ThomasWaldmann/flask into sprint-branch,0,1,1,False,0,0,False,0
+1b753cb,Thomas Waldmann,2013-05-18 17:47:40+02:00,"require 'six' in setup.py, add flask._compat for stuff not yet in 'six'",2,14,0,False,4,44,False,0
+cfbfff2,Thomas Waldmann,2013-05-18 17:57:43+02:00,python-modernize automated changes: misc. minor stuff,2,3,2,True,5,22,False,0
+0f8c47c,Thomas Waldmann,2013-05-18 18:00:15+02:00,python-modernize automated changes: fix_dict,2,5,3,False,6,39,True,1
+dcd0523,Thomas Waldmann,2013-05-18 18:03:37+02:00,python-modernize automated changes: fix_next,3,5,3,True,7,145,True,1
+522cd00,Thomas Waldmann,2013-05-18 18:12:30+02:00,python-modernize automated changes: fix_unicode (but without six.u()),6,13,9,True,8,98,True,1
+323a840,Daniel Neuhäuser,2013-05-18 18:27:49+02:00,Add tox.ini,1,5,0,False,1,5,False,0
+aba1d3a,Daniel Neuhäuser,2013-05-18 18:28:59+02:00,Test on 3.3 on travis,1,1,0,False,2,5,False,0
+287905e,Thomas Waldmann,2013-05-18 18:39:10+02:00,py3 compat: use six.reload_module,1,2,2,True,9,7,False,0
+8494574,Daniel Neuhäuser,2013-05-18 18:54:45+02:00,Merge branch 'six' of github.com:ThomasWaldmann/flask into ThomasWaldmann-six,0,42,19,False,3,0,False,0
+c618db9,Daniel Neuhäuser,2013-05-18 18:55:36+02:00,reload_module is in six.moves,1,1,1,True,4,8,False,0
+506db0e,Daniel Neuhäuser,2013-05-18 19:00:06+02:00,Use print_function,1,4,3,False,5,45,False,0
+ceb7c7f,Daniel Neuhäuser,2013-05-18 19:05:10+02:00,Don't notify IRC for this branch,1,0,6,False,6,6,False,0
+81c9b35,Armin Ronacher,2013-05-20 09:44:05+01:00,Removed 2.5 from travis,1,0,1,False,917,7,False,0
+aecc41d,Armin Ronacher,2013-05-20 09:47:07+01:00,Restore 2.5 support for the time being,2,3,0,False,918,46,False,0
+a503520,Thomas Waldmann,2013-05-21 23:34:25+02:00,copy _compat.py from flask in here (and adapt docstring),1,100,4,False,10,1,False,0
+e1d356f,Thomas Waldmann,2013-05-22 01:33:04+02:00,ported some more stuff to py 3.3,24,36,87,True,11,471,False,1
+da5edad,Daniel Neuhäuser,2013-05-22 16:19:57+02:00,Use werkzeug@sprint-branch in tox,1,1,0,False,7,6,False,0
+ee013e0,Daniel Neuhäuser,2013-05-22 07:20:41-07:00,Merge pull request #736 from ThomasWaldmann/sprint-branch,0,136,91,False,4,0,False,0
+884aad8,Daniel Neuhäuser,2013-05-22 16:33:05+02:00,Test using itsdangerous with 3.x support,1,1,0,False,8,7,False,0
+3f51a09,Daniel Neuhäuser,2013-05-22 16:33:50+02:00,itsdangerous uses json instead of simplejson now,1,1,1,False,9,7,False,0
+05f66ad,Markus Unterwaditzer,2013-05-22 17:05:48+02:00,Fix some literals,9,125,126,True,5,108,True,0
+97815b9,Daniel Neuhäuser,2013-05-22 08:11:46-07:00,Merge pull request #737 from untitaker/sprint-branch,0,125,126,False,5,0,False,0
+5b89355,Daniel Neuhäuser,2013-05-22 17:14:07+02:00,Response data is bytes,6,41,41,True,10,97,False,0
+239780b,Daniel Neuhäuser,2013-05-22 17:23:38+02:00,Use assert_true instead of assert_,12,147,144,True,11,156,False,1
+8e9f0bd,Daniel Neuhäuser,2013-05-22 17:30:37+02:00,Use assert_equal instead of assertEquals,1,4,4,True,12,17,False,0
+4d73ef1,Daniel Neuhäuser,2013-05-22 19:19:46+02:00,Add missing msg argument to assert_true(),1,2,2,True,13,14,False,0
+9f8a207,Daniel Neuhäuser,2013-05-22 20:12:50+02:00,Use assert_in where appropriate,9,82,76,True,14,150,False,1
+62e7275,Daniel Neuhäuser,2013-05-22 20:17:29+02:00,Use assert_false where appropriate,5,15,12,True,15,87,False,0
+8f73c55,Daniel Neuhäuser,2013-05-22 20:53:32+02:00,"Add missing assertIn, assertNotIn methods on 2.6",1,7,0,True,16,17,False,0
+3f80b0f,Daniel Neuhäuser,2013-05-22 21:03:01+02:00,module name is quoted in ImportErrors on 3.x,1,6,1,True,17,12,True,0
+4bea6bb,Daniel Neuhäuser,2013-05-22 21:07:53+02:00,Make DebugFilesKeyError.__str__ return str on 3.x,1,3,1,False,18,9,True,0
+3d36d6e,Markus Unterwaditzer,2013-05-22 21:09:32+02:00,Fix leak in leak detection code,1,4,1,True,6,18,True,0
+d395d36,Daniel Neuhäuser,2013-05-22 12:16:25-07:00,Merge pull request #739 from untitaker/sprint-branch,0,4,1,False,6,0,False,0
+135c53a,Daniel Neuhäuser,2013-05-22 21:30:45+02:00,Fix .iteritems() access in flask.sessions,1,5,5,False,19,22,True,0
+a080171,Daniel Neuhäuser,2013-05-22 21:40:30+02:00,Remove six dependency,9,21,21,True,20,290,False,1
+43b6d0a,Daniel Neuhäuser,2013-05-22 22:49:25+02:00,Ensure that config file is closed immediately,1,2,1,False,21,18,False,0
+79ec3d8,Daniel Neuhäuser,2013-05-22 22:58:12+02:00,Prevent UnboundLocalError in test_build_error_handler,1,2,2,True,22,34,True,0
+eb023bc,Armin Ronacher,2013-05-23 13:46:51+01:00,Support old and new name for json,1,5,2,False,919,9,False,0
+4c27f7a,Armin Ronacher,2013-05-23 13:59:10+01:00,Removed incorrect JSON exception subclasses,4,11,73,True,920,221,False,0
+16df96c,Armin Ronacher,2013-05-23 14:01:33+01:00,Merge branch 'master' into sprint-branch,0,17,74,False,921,0,False,0
+85ba8c9,Armin Ronacher,2013-05-23 14:07:25+01:00,Fixed a broken test,1,2,1,True,922,14,True,0
+22816b1,Armin Ronacher,2013-05-23 14:09:22+01:00,Removed 2.5 support in master,1,0,3,False,923,9,False,0
+df5890a,Armin Ronacher,2013-05-23 14:15:27+01:00,Change travis test command,1,1,1,False,924,10,False,0
+250247d,Armin Ronacher,2013-05-23 14:17:51+01:00,Added install section,1,2,0,False,925,11,False,0
+12c08c0,Tobias Bieniek,2013-05-25 09:10:41+03:00,Fixed typo in app.blueprints docstring,1,1,1,False,0,160,False,0
+8bb972e,Thomas Waldmann,2013-05-25 19:13:48+02:00,"fix minitwit/flaskr test errors, improve docs about file open mode",8,42,40,True,12,324,True,0
+ffbcad1,Daniel Neuhäuser,2013-05-25 10:35:08-07:00,Merge pull request #742 from ThomasWaldmann/sprint-branch,0,42,40,False,7,0,False,0
+da10fb4,Daniel Neuhäuser,2013-05-25 10:36:10-07:00,Merge pull request #741 from Turbo87/patch-1,0,1,1,False,8,0,False,0
+af5576a,Thomas Waldmann,2013-05-25 19:46:26+02:00,fix iterator in testsuite helpers,1,3,2,True,13,32,True,0
+3c5d7ba,Daniel Neuhäuser,2013-05-25 10:49:25-07:00,Merge pull request #743 from ThomasWaldmann/sprint-branch,0,3,2,False,9,0,False,0
+83f7658,Thomas Waldmann,2013-05-25 20:19:17+02:00,fix metaclass usage for py3,1,2,3,False,14,12,True,0
+96b8ffb,Thomas Waldmann,2013-05-25 20:24:14+02:00,always import from ._compat,6,6,6,True,15,316,False,1
+1fe20d3,Daniel Neuhäuser,2013-05-25 11:28:16-07:00,Merge pull request #744 from ThomasWaldmann/sprint-branch,0,8,9,False,10,0,False,0
+f9e9e77,Thomas Waldmann,2013-05-25 20:58:12+02:00,fix data types in after_request test,1,2,2,True,16,35,True,0
+4baeac0,Daniel Neuhäuser,2013-05-25 12:01:49-07:00,Merge pull request #745 from ThomasWaldmann/sprint-branch,0,2,2,False,11,0,False,0
+13cc699,Thomas Waldmann,2013-05-25 22:01:14+02:00,fix typos,5,10,10,True,17,328,False,0
+f4f4c35,Thomas Waldmann,2013-05-25 22:04:37+02:00,Merge branch 'sprint-branch' of https://github.com/mitsuhiko/flask into sprint-branch,0,0,0,False,18,0,False,0
+77753e9,Daniel Neuhäuser,2013-05-25 13:06:43-07:00,Merge pull request #746 from ThomasWaldmann/sprint-branch,0,10,10,False,12,0,False,0
+bb2e20f,Daniel Neuhäuser,2013-05-26 15:37:52+02:00,Depends on itsdangerous>=0.12 now,2,1,2,False,23,55,False,0
+0f5d8c2,Thomas Waldmann,2013-05-26 19:15:53+02:00,Merge branch 'sprint-branch' of https://github.com/mitsuhiko/flask into sprint-branch,0,1,2,False,19,0,False,0
+ac04bc7,Thomas Waldmann,2013-05-26 20:33:22+02:00,replace 1/0 by 1 // 0 to get rid of DeprecationWarning (and PEP8 issue),6,13,13,True,20,109,True,0
+915d718,Daniel Neuhäuser,2013-05-26 11:41:28-07:00,Merge pull request #747 from ThomasWaldmann/sprint-branch,0,13,13,False,13,0,False,0
+4042651,Daniel Neuhäuser,2013-05-26 21:46:22+02:00,Always return a list from get_flashed_messages,1,1,1,False,24,108,False,0
+775c76a,Armin Ronacher,2013-05-30 12:48:04+01:00,Enabled test mode for an app,1,1,0,True,926,34,False,0
+ffd9296,Armin Ronacher,2013-05-30 12:51:12+01:00,Close request objects if they support closing.,1,3,0,False,927,40,False,0
+47572c5,Armin Ronacher,2013-05-30 14:24:29+01:00,Set the content length automatically before calling wrap_file,2,2,0,True,928,146,False,1
+eb622fb,Armin Ronacher,2013-05-30 14:31:36+01:00,Fixed a whole bunch of resource warnings in the flask testsuite,3,22,0,True,929,90,True,0
+8aaf302,Armin Ronacher,2013-05-30 14:35:23+01:00,Disable direct passthrough for accessing the data attribute on newer Werkzeugs,1,2,0,True,930,36,False,0
+51042f4,Thomas Waldmann,2013-05-30 16:00:43+02:00,fix issues in test_context_refcounts that were unnoticed yet as they did not make the test fail,1,2,1,True,21,8,True,0
+bbfef4c,Thomas Waldmann,2013-05-30 16:02:28+02:00,flask view function may return bytes/str/unicode,1,1,1,False,22,164,False,0
+abc1505,Armin Ronacher,2013-05-30 15:07:18+01:00,Fixed various issues on the Python 3 port,3,36,10,True,931,31,True,0
+7f35fc2,Armin Ronacher,2013-05-30 07:08:17-07:00,Merge pull request #751 from ThomasWaldmann/sprint-branch,0,3,2,False,932,0,False,0
+9ae8487,Armin Ronacher,2013-05-30 16:16:39+01:00,Fixed a broekn testcase,1,1,1,False,933,110,True,0
+90e3906,Armin Ronacher,2013-05-30 17:58:27+01:00,Fixed some test failures,3,7,2,True,934,94,True,0
+f191809,Armin Ronacher,2013-05-30 18:15:17+01:00,Changed teardown error handling to be more reliable.,3,30,6,False,935,365,True,0
